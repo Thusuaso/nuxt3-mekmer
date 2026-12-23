@@ -1,0 +1,14 @@
+Bu klasor bir KATEGORI klasorudur. Icine dogrudan dosya atilmaz.
+
+Urun eklemek icin burada bir klasor ac ve icine urun.json koy:
+
+  traverten/
+    bej-traverten/        <- urun klasoru, adi URL'de gorunur
+      urun.json
+
+Sablon: ../_ornek-sablon/urun.json dosyasini kopyala.
+Tam anlatim: ../NASIL-URUN-EKLENIR.md
+
+Klasor adinda Turkce harf, bosluk ve buyuk harf kullanma:
+  dogru  -> bej-traverten
+  yanlis -> Bej Traverten, bej_travertén

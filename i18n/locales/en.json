@@ -1,0 +1,997 @@
+{
+  "brand": {
+    "name": "MEKMER",
+    "tagline": "Marble & Natural Stone Factory"
+  },
+  "meta": {
+    "title": "MEKMER — Marble & Natural Stone Factory",
+    "description": "Sizing, surface finishing and edge work at our own plant: finished natural stone shipped worldwide, plus contract processing. Pamukkale, Denizli, Türkiye."
+  },
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "production": "Production",
+    "corporate": "Company",
+    "projects": "Projects",
+    "contact": "Contact",
+    "cta": "Get a Quote",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "langLabel": "Language selection",
+    "supply": "Sourcing"
+  },
+  "hero": {
+    "eyebrow": "EST. 2002 — DENİZLİ, TÜRKİYE",
+    "line1": "We Turn",
+    "line2": "Stone Into",
+    "line3": "Production",
+    "lede": "We source stone from selected quarries, then size it and apply surface and edge work at our own plant, shipping the finished product worldwide. The same lines also run contract processing.",
+    "ctaPrimary": "Product Catalogue",
+    "ctaSecondary": "Tour the Plant",
+    "imageAlt": "Macro view of white marble veining",
+    "scrollCue": "Scroll",
+    "stats": {
+      "capacity": {
+        "value": "120,000 m²",
+        "label": "Annual Capacity"
+      },
+      "products": {
+        "value": "6",
+        "label": "Product Categories"
+      },
+      "tolerance": {
+        "value": "±1 mm",
+        "label": "Dimensional Tolerance"
+      },
+      "area": {
+        "value": "4,000 m²",
+        "label": "Covered Area"
+      }
+    }
+  },
+  "marquee": {
+    "ce": "CE Certified",
+    "iso9001": "ISO 9001",
+    "iso14001": "ISO 14001",
+    "tse": "TSE",
+    "birlik": "Turkish Marble Association",
+    "export": "International Shipping"
+  },
+  "capability": {
+    "eyebrow": "01 — Production Capability",
+    "title": "Sizing, Surface Finishing and Edge Work",
+    "body": "Our plant provides sizing, surface finishing and edge work. Whether the strip is one we sourced or one sent to us for contract processing, our own line brings it to the dimension and finish each project calls for.",
+    "cta": "Explore the Plant",
+    "items": {
+      "ebatlama": {
+        "title": "Sizing",
+        "body": "Automated cutting and calibration produce standard dimensions or any project-specific size, with tight tolerances, clean edges and square-cut sizing.",
+        "specs": {
+          "thickness": {
+            "value": "1–5 cm",
+            "label": "Thickness"
+          },
+          "sizes": {
+            "value": "Any Size",
+            "label": "Dimensions"
+          },
+          "tolerance": {
+            "value": "±1 mm",
+            "label": "Tolerance"
+          }
+        }
+      },
+      "fason": {
+        "title": "Contract Processing",
+        "body": "Send us your own material and we process it. We cut the incoming strip to the dimension your project calls for, apply the surface and edge work you specify, then select, pack and deliver it.",
+        "specs": {
+          "input": {
+            "value": "Strip",
+            "label": "Incoming Material"
+          },
+          "scope": {
+            "value": "Size · Surface · Edge",
+            "label": "Scope"
+          },
+          "tolerance": {
+            "value": "±1 mm",
+            "label": "Tolerance"
+          }
+        }
+      },
+      "yuzey": {
+        "title": "Surface Finishing and Edge Work",
+        "body": "Fill — cement. Surface — polished, honed, brushed, bush-hammered. Edge — tumbled, split, straight, chiseled, beveled, bullnose. Finishes matched to each stone category meet architectural requirements in full.",
+        "specs": {
+          "finishes": {
+            "value": "Cement",
+            "label": "Fill"
+          },
+          "polish": {
+            "value": "4 Finishes",
+            "label": "Surface"
+          },
+          "edge": {
+            "value": "6 Profiles",
+            "label": "Edge"
+          }
+        }
+      }
+    }
+  },
+  "products": {
+    "eyebrow": "02 — Product Categories",
+    "title": "Natural Stone Collection",
+    "items": {
+      "traverten": {
+        "title": "Travertine",
+        "spec": "Beige · Noce · Yellow · Grey",
+        "thumbSpec": "Beige · Noce · Yellow · Grey",
+        "alt": "Beige travertine surface texture"
+      },
+      "mermer": {
+        "title": "Marble",
+        "spec": "White marble · finished product",
+        "thumbSpec": "White marble",
+        "alt": "White marble vein detail"
+      },
+      "limestone": {
+        "title": "Limestone - Myra",
+        "spec": "Limestone-Myra · finished product",
+        "thumbSpec": "Limestone-Myra",
+        "alt": "Limestone-Myra surface texture"
+      },
+      "slabs": {
+        "title": "Slabs",
+        "spec": "Strips and slabs",
+        "thumbSpec": "Strips and slabs",
+        "alt": "Natural stone slab surface"
+      },
+      "cnc": {
+        "title": "3D CNC",
+        "spec": "3D surface work on CNC",
+        "thumbSpec": "3D surface on CNC",
+        "alt": "Stone surface worked on 3D CNC"
+      }
+    }
+  },
+  "process": {
+    "eyebrow": "03 — Production Process",
+    "title": "From Quarry to Shipment",
+    "steps": {
+      "tedarik": {
+        "title": "Sourcing",
+        "body": "Blocks, strips and slabs are sourced from selected quarries for vein and colour consistency."
+      },
+      "fason": {
+        "title": "Sawing",
+        "body": "Blocks are sawn into strips and slabs at our facilities, to the thickness and cutting plan we set."
+      },
+      "ebatlama": {
+        "title": "Sizing",
+        "body": "Precise sizing at our own plant, to standard and project-specific dimensions."
+      },
+      "yuzey": {
+        "title": "Surface Finishing",
+        "body": "Fill — cement; surface — polished, honed, brushed, bush-hammered; edge — tumbled, split, straight, chiseled, beveled, bullnose."
+      },
+      "seleksiyon": {
+        "title": "Selection",
+        "body": "Stones are picked one by one according to hole and fill size, colour entry and vein movement."
+      },
+      "sevkiyat": {
+        "title": "Packing & Shipment",
+        "body": "Packed in order on heat-treated wooden crates and/or pallets, then shipped worldwide by truck and by container on vessel."
+      }
+    }
+  },
+  "showcase": {
+    "eyebrow": "04 — Sourcing & Processing",
+    "supply": {
+      "title": "Sourced at the Quarry",
+      "body": "We source stone from selected quarries in and around Denizli, chosen for vein and colour consistency.",
+      "alt": "General view of a marble quarry"
+    },
+    "processing": {
+      "title": "Processed In-House",
+      "body": "Within 4,000 m² of covered area, our finishing and sizing lines bring strips to project-ready condition.",
+      "alt": "Sizing line inside the plant"
+    }
+  },
+  "counters": {
+    "eyebrow": "— Mekmer in Numbers",
+    "items": {
+      "production": "m² Strips Processed Annually",
+      "stones": "Stones in the Catalogue",
+      "products": "Product Categories",
+      "years": "Years of Experience"
+    }
+  },
+  "projects": {
+    "eyebrow": "REFERENCES",
+    "title": "COMPLETED PROJECTS",
+    "lede": "From hotels to residences, office towers to cultural centres — a selection of projects where the stone we sized and finished has been installed.",
+    "imageAlt": "Interior finished in marble",
+    "meta": "{total} PROJECTS",
+    "count": "{shown} / {total} PROJECTS",
+    "empty": "No projects match this filter.",
+    "all": "All",
+    "typeLabel": "Project Type",
+    "types": {
+      "otel": "Hotel",
+      "rezidans": "Residence",
+      "ticari": "Commercial",
+      "konut": "Housing",
+      "kamu": "Public"
+    },
+    "cta": {
+      "eyebrow": "— THE NEXT PROJECT",
+      "title": "Let’s Talk About Yours",
+      "body": "If you have a project in hand, send us the square metres and your size and finish preferences; we will propose suitable stones together with samples.",
+      "primary": "Get a Quote",
+      "secondary": "Browse the Catalogue"
+    },
+    "items": {
+      "otel": {
+        "meta": "Hotel · Denizli",
+        "title": "Thermal Hotel Project",
+        "body": "Honed travertine in the lobby and wet areas.",
+        "alt": "Travertine in a hotel lobby"
+      },
+      "havalimani": {
+        "meta": "Commercial · Istanbul",
+        "title": "Office Tower",
+        "body": "White marble flooring with a black border in the entrance lobby.",
+        "alt": "Marble flooring in an office tower lobby"
+      },
+      "rezidans": {
+        "meta": "Residence · Izmir",
+        "title": "Seaside Residence",
+        "body": "Beige travertine for interior flooring and terrace cladding.",
+        "alt": "Travertine in a residence interior"
+      }
+    },
+    "countryLabel": "Country",
+    "photoCount": "{n} photo | {n} photos",
+    "selectionMeta": "{selection} selection from {country}",
+    "backToList": "All projects",
+    "selectionCount": "{n} selection | {n} selections"
+  },
+  "closing": {
+    "eyebrow": "— For Your Project",
+    "title": "Let's Choose Your Stone",
+    "body": "Let's decide together on the surface and edge work your project needs, at the optimum size and thickness. Send us your sample request and our team will come back to you within 48 hours.",
+    "ctaPrimary": "Get a Quote",
+    "ctaSecondary": "Request a Sample"
+  },
+  "footer": {
+    "address": "Akhan, Cafer Sadık Abalıoğlu Blv. No: 119",
+    "city": "20180 Pamukkale / Denizli, Türkiye",
+    "phone": "+90 542 660 80 85",
+    "email": "info{'@'}mekmer.com",
+    "newsletterPlaceholder": "Your e-mail address",
+    "newsletterLabel": "E-mail address",
+    "newsletterSubmit": "Subscribe to the newsletter",
+    "copyright": "© {year} Mekmer Marble",
+    "kvkk": "Data Protection",
+    "cookies": "Cookie Policy",
+    "columns": {
+      "products": {
+        "title": "Products",
+        "links": {
+          "traverten": "Travertine",
+          "mermer": "Marble",
+          "limestone": "Limestone-Myra",
+          "slabs": "Slabs",
+          "cnc": "3D CNC"
+        }
+      },
+      "corporate": {
+        "title": "Company",
+        "links": {
+          "about": "About Us",
+          "certificates": "Certificates",
+          "projects": "Projects",
+          "career": "Careers"
+        }
+      },
+      "production": {
+        "title": "Production",
+        "links": {
+          "ebatlama": "Sizing",
+          "yuzey": "Surface Finishing",
+          "fason": "Contract Processing",
+          "supply": "Sourcing"
+        }
+      },
+      "contact": {
+        "title": "Contact",
+        "links": {
+          "quote": "Get a Quote",
+          "sample": "Request a Sample",
+          "export": "Shipping",
+          "location": "Location"
+        }
+      }
+    },
+    "phoneHref": "+905426608085",
+    "hoursLabel": "Opening Hours",
+    "hoursOpen": "Open",
+    "hoursClosed": "Closed",
+    "hoursClosesAt": "Closes at {time}",
+    "hoursOpensAt": "Opens at {time}",
+    "hoursOpensOn": "Opens {day} at {time}",
+    "hoursWeekdays": "Weekdays {open} – {close}",
+    "days": {
+      "mon": "Monday",
+      "tue": "Tuesday",
+      "wed": "Wednesday",
+      "thu": "Thursday",
+      "fri": "Friday",
+      "sat": "Saturday",
+      "sun": "Sunday"
+    }
+  },
+  "cursor": {
+    "view": "View"
+  },
+  "catalog": {
+    "eyebrow": "CATALOGUE",
+    "title": "NATURAL STONE COLLECTION",
+    "lede": "We source stone from selected quarries and size and surface-finish it at our own plant. Every stone below is delivered in project-ready dimensions.",
+    "imageAlt": "Vein detail of a natural stone strip",
+    "count": "{shown} / {total} PRODUCTS",
+    "countShort": "{total} PRODUCTS",
+    "empty": "No products match these filters.",
+    "emptyAction": "Clear filters",
+    "clearAll": "Clear filters",
+    "all": "All",
+    "sortLabel": "Sort",
+    "detailLink": "View product",
+    "groups": {
+      "type": "Stone Type",
+      "color": "Colour",
+      "finish": "Finish"
+    },
+    "sort": {
+      "recommended": "Recommended",
+      "name": "Name (A-Z)",
+      "type": "Stone Type"
+    },
+    "cta": {
+      "eyebrow": "— CAN’T FIND WHAT YOU NEED?",
+      "title": "Custom Sizes and Samples",
+      "body": "Need a stone that is not in our catalogue, or a non-standard dimension? Because sizing is done at our own plant, we can cut to project-specific measurements. Send us your sample request and we will come back within 48 hours.",
+      "primary": "Request a Sample",
+      "secondary": "Get a Quote"
+    }
+  },
+  "stone": {
+    "type": {
+      "mermer": "Marble",
+      "traverten": "Travertine",
+      "oniks": "Onyx",
+      "granit": "Granite"
+    },
+    "color": {
+      "beyaz": "White",
+      "bej": "Beige",
+      "gri": "Grey & Anthracite",
+      "koyu": "Dark",
+      "cokrenkli": "Multicolour"
+    },
+    "finish": {
+      "polished": "Polished",
+      "honed": "Honed",
+      "brushed": "Brushed",
+      "split": "Split",
+      "filled": "Filled",
+      "unfilled": "Unfilled",
+      "bushhammered": "Bush-hammered"
+    },
+    "stock": {
+      "instock": "In Stock",
+      "onrequest": "On Request"
+    }
+  },
+  "product": {
+    "breadcrumbHome": "Home",
+    "breadcrumbCatalog": "Products",
+    "galleryNote": "Images are representative; variation in vein and tone is natural in stone.",
+    "galleryThumbLabel": "{name} image {n}",
+    "bodyFallback": "{name} is a {type} sourced from the {region} region. It is sized at our own plant and given the requested surface finish before project-ready delivery.",
+    "bodyByType": {
+      "traverten": "With its warm beige tone and even texture, travertine is chosen for both flooring and cladding, and is among the most requested stone groups in Denizli-region projects.",
+      "mermer": "Dense and with low water absorption, marble suits everything from high-traffic flooring to wet areas.",
+      "oniks": "Translucent by nature, onyx creates a decorative effect in backlit wall and countertop applications.",
+      "granit": "With high compressive and abrasion resistance, granite suits heavy-traffic flooring and exterior applications."
+    },
+    "specsEyebrow": "01 — TECHNICAL PROPERTIES",
+    "specsTitle": "Technical Properties",
+    "specsDisclaimer": "Figures are representative ranges for natural stone; batch-specific test reports are shared on request.",
+    "specs": {
+      "density": "Density",
+      "compressive": "Compressive strength",
+      "flexural": "Flexural strength",
+      "absorption": "Water absorption",
+      "frost": "Strength loss after frost",
+      "abrasion": "Abrasion resistance"
+    },
+    "sizesEyebrow": "01 — SIZES AND FINISHES",
+    "sizesTitle": "Sizes and Finishes",
+    "sizesHeading": "Available Sizes",
+    "sizesNote": "Sizing is done at our own factory, so project-specific measurements are possible.",
+    "sizes": {
+      "thickness": "1–5 cm thickness"
+    },
+    "finishHeading": "Finish Options",
+    "edgeHeading": "Edge Profiles",
+    "finishDesc": {
+      "polished": "Glossy, reflective",
+      "honed": "Matte, smooth",
+      "brushed": "Lightly textured, matte",
+      "split": "Natural broken face",
+      "bushhammered": "Coarse, pitted, slip-resistant"
+    },
+    "finishAlt": "{finish} surface texture",
+    "usageEyebrow": "02 — APPLICATIONS",
+    "usageTitle": "Applications",
+    "usage": {
+      "floor": "Interior Flooring",
+      "wall": "Wall Cladding",
+      "bath": "Bathrooms & Wet Areas",
+      "facade": "Facade",
+      "pool": "Poolside"
+    },
+    "projectsEyebrow": "03 — REFERENCES",
+    "projectsTitle": "Projects With This Stone",
+    "similarEyebrow": "SIMILAR PRODUCTS",
+    "similarTitle": "Similar Products",
+    "panel": {
+      "thickness": "Thickness",
+      "availableSize": "Available Size",
+      "finishes": "Finishes",
+      "edges": "Edges",
+      "lead": "Lead time",
+      "leadValue": "10 – 15 days",
+      "primary": "Request a Sample",
+      "secondary": "Get a Quote",
+      "note": "Samples are free of charge, shipping is on us."
+    },
+    "notFound": "Product not found",
+    "notFoundBody": "The product you are looking for may have been removed or its address changed.",
+    "backToCatalog": "Back to the catalogue"
+  },
+  "production": {
+    "eyebrow": "PRODUCTION & PLANT",
+    "title": "SURFACE FINISHING AND SIZING",
+    "lede": "Our plant is built on sizing and surface finishing lines. We bring the incoming strip to the dimension, surface and edge a project calls for — the same lines run for our own product and for material sent in for contract processing.",
+    "imageAlt": "General view of the sizing line",
+    "meta": "4,000 m² COVERED AREA",
+    "flowEyebrow": "01 — PRODUCTION FLOW",
+    "flowTitle": "What the Stone Goes Through",
+    "flowBody": "The flow below follows the stone through our facilities step by step, from sourcing to dispatch, so you know what happens at each stage.",
+    "owner": {
+      "inhouse": "In-House",
+      "outsourced": "Our Plant",
+      "supply": "Sourcing"
+    },
+    "ownerNote": {
+      "inhouse": "At our own plant, with our own team.",
+      "outsourced": "At our facilities, with our own team.",
+      "supply": "Sourced from selected quarries."
+    },
+    "linesEyebrow": "02 — OUR LINES",
+    "linesTitle": "Our Production Line",
+    "lines": {
+      "ebatlama": {
+        "title": "Sizing Line",
+        "body": "Automated cutting and calibration bring strips to standard dimensions or project-specific sizes. Edge trueness and dimensional tolerance are checked on every batch.",
+        "specs": {
+          "thickness": {
+            "value": "1–5 cm",
+            "label": "Thickness"
+          },
+          "sizes": {
+            "value": "Any Size",
+            "label": "Dimensions"
+          },
+          "tolerance": {
+            "value": "±1 mm",
+            "label": "Tolerance"
+          }
+        },
+        "imageAlt": "Sizing line in operation"
+      },
+      "yuzey": {
+        "title": "Surface Finishing Line",
+        "body": "Fill (cement), surface (polished, honed, brushed, bush-hammered) and edge (tumbled, split, straight, chiseled, beveled, bullnose) work are all applied at the same plant. Abrasive grade and speed are matched to each stone category and to the texture the project asks for.",
+        "specs": {
+          "finishes": {
+            "value": "4",
+            "label": "Finish Options"
+          },
+          "lines": {
+            "value": "2",
+            "label": "Polishing Lines"
+          },
+          "capacity": {
+            "value": "120,000 m²",
+            "label": "Annual Capacity"
+          },
+          "calibration": {
+            "value": "Yes",
+            "label": "Calibration"
+          }
+        },
+        "imageAlt": "Polishing applied on the finishing bench"
+      }
+    },
+    "finishEyebrow": "03 — FINISH OPTIONS",
+    "finishTitle": "Four Finishes",
+    "finishBody": "The same stone looks entirely different depending on the finish. If you are unsure which suits your project, we send all four as samples together.",
+    "edgeEyebrow": "03b — EDGE PROFILES",
+    "edgeTitle": "Six Edge Profiles",
+    "edgeBody": "The edge changes how a tile reads underfoot and at a wall junction as much as the surface does. We work all six profiles on our own line, to the same ±1 mm tolerance.",
+    "edgeAlt": "{edge} edge profile",
+    "edge": {
+      "tumbled": "Tumbled",
+      "split": "Split",
+      "straight": "Straight",
+      "chipped": "Chiseled",
+      "beveled": "Beveled",
+      "bullnose": "Bullnose"
+    },
+    "edgeDesc": {
+      "tumbled": "Tumbled, softened corners",
+      "split": "Natural broken face",
+      "straight": "Square-cut, sharp arris",
+      "chipped": "Hand-chiseled, rustic edge",
+      "beveled": "Angled, bevelled arris",
+      "bullnose": "Rounded, full radius"
+    },
+    "qualityEyebrow": "04 — QUALITY CONTROL",
+    "qualityTitle": "Every Batch Is Checked",
+    "quality": {
+      "measure": {
+        "title": "Dimensional Check",
+        "body": "Size and thickness are sample-measured on every batch; any strip outside the ±1 mm tolerance goes back to the line."
+      },
+      "surface": {
+        "title": "Surface Check",
+        "body": "Gloss level, honing uniformity and crack/void inspection are done visually in daylight."
+      },
+      "packing": {
+        "title": "Packing Standard",
+        "body": "Heat-treated wooden crates and pallets, corner protection and separators suited to container transport, with photographic records before shipment."
+      }
+    },
+    "galleryEyebrow": "03 — INSIDE THE PLANT",
+    "galleryTitle": "From the Shop Floor",
+    "galleryBody": "Seventeen frames from our own plant: sawing, surface finishing, edge work, selection and packing — the stone as it actually moves through the building.",
+    "galleryOpen": "Open photo full screen",
+    "galleryClose": "Close",
+    "galleryHint": "Click to zoom · drag to pan · Esc to close",
+    "galleryPrev": "Previous photo",
+    "galleryNext": "Next photo",
+    "gallery": {
+      "s01": "Packed crates waiting in the dispatch bay",
+      "s02": "General view of the processing hall",
+      "s03": "Multi-head surface finishing line at work",
+      "s04": "Calibration rollers carrying a strip through the line",
+      "s05": "Polishing line — an operator taking a finished tile off the belt",
+      "s06": "Edge work: sized tiles leaving the machine, strapped and stacked",
+      "s07": "The long polishing line, motor by motor",
+      "s08": "Final check before packing: a travertine tile inspected by hand",
+      "s09": "Edge profiling machine with dust extraction",
+      "s10": "Sorting and crating area",
+      "s11": "Twin-disc machine trimming tiles to size",
+      "s12": "Block sawing under water cooling",
+      "s13": "Bridge saw cutting a strip to length",
+      "s14": "A block opened into slabs on the saw",
+      "s15": "Covered warehouse, crates ready for dispatch",
+      "s16": "Loading in the yard — a truck taking on packed pallets",
+      "s17": "Wide view of the sizing and finishing hall"
+    },
+    "statsEyebrow": "— THE PLANT",
+    "stats": {
+      "area": {
+        "value": "4,000 m²",
+        "label": "Covered Area"
+      },
+      "lines": {
+        "value": "2",
+        "label": "Production Lines"
+      },
+      "capacity": {
+        "value": "120,000 m²",
+        "label": "Annual Capacity"
+      },
+      "tolerance": {
+        "value": "±1 mm",
+        "label": "Dimensional Tolerance"
+      }
+    },
+    "ctaEyebrow": "— SEE OUR PLANT",
+    "ctaTitle": "Come and Tour the Factory",
+    "ctaBody": "Seeing the line in person, holding the sample and checking the tolerance yourself is always best. Book a visit and we will show you the plant.",
+    "ctaPrimary": "Book a Visit",
+    "ctaSecondary": "Request a Sample"
+  },
+  "supply": {
+    "eyebrow": "SOURCING",
+    "title": "FROM SELECTED QUARRIES",
+    "lede": "We source stone from selected quarries across different regions of Türkiye. That keeps us from being tied to a single reserve: we buy the vein a project asks for from whichever quarry actually yields it.",
+    "imageAlt": "Block stacks at a marble quarry",
+    "meta": "{count} REGIONS · {products} STONES",
+    "criteriaEyebrow": "01 — QUARRY SELECTION",
+    "criteriaTitle": "What We Look For",
+    "criteriaBody": "We do not work with every quarry. Four things decide whether one is right for us — if any is missing, we do not buy from it.",
+    "criteria": {
+      "vein": {
+        "title": "Vein and Colour Consistency",
+        "body": "It must be able to yield a comparable vein when you ask for the same stone six months later. Wide batch variation causes trouble on large projects."
+      },
+      "reserve": {
+        "title": "Reserve Continuity",
+        "body": "Visible reserves must be enough to finish a project once it has started. Supply that stops halfway is the most expensive problem there is."
+      },
+      "block": {
+        "title": "Block Quality",
+        "body": "Cracks, voids and iron content must be within acceptable limits. We assess block by block rather than trusting a quarry average."
+      },
+      "delivery": {
+        "title": "Delivery Reliability",
+        "body": "We work with quarries that can extract on the promised date, and build the sourcing schedule together with our own production plan."
+      }
+    },
+    "regionsEyebrow": "02 — SOURCING REGIONS",
+    "regionsTitle": "Where Each Stone Comes From",
+    "regionsBody": "We state openly which region each stone in our catalogue is sourced from. Quarry names are treated as commercially confidential, so we share at region level; more detail is available on a project basis.",
+    "regionCount": "{n} stones",
+    "imported": "Imported",
+    "importedNote": "For stones not quarried in Türkiye, or where the domestic equivalent does not suit the project, we source through import.",
+    "processEyebrow": "03 — SOURCING PROCESS",
+    "processTitle": "From Enquiry to Plant",
+    "steps": {
+      "brief": {
+        "title": "Project Analysis",
+        "body": "Which stone, which dimensions, what quantity and by what date — we settle this first."
+      },
+      "select": {
+        "title": "Quarry Selection and Block Assessment",
+        "body": "We identify suitable quarries and assess the blocks on site, extracting a small batch for samples where needed."
+      },
+      "coordinate": {
+        "title": "Sawing at Our Plant",
+        "body": "Blocks are sawn into strips and slabs at our facilities, to the thickness and cutting plan we set."
+      },
+      "intake": {
+        "title": "Intake and Inspection",
+        "body": "Blocks and strips arriving at the plant go through counting and surface inspection; those that pass move on to the surface finishing and sizing lines."
+      }
+    },
+    "whyEyebrow": "04 — SOURCING FROM SELECTED QUARRIES",
+    "whyTitle": "The Advantages of Working With Selected Quarries",
+    "why": {
+      "variety": {
+        "title": "Wider Range",
+        "body": "We source natural stone from different regions of Türkiye, from white marble through to travertine. Whichever stone a project calls for, we find it and produce it."
+      },
+      "flexibility": {
+        "title": "Flexibility on Vein",
+        "body": "If a project wants a dark vein we go to the quarry that yields it; if it wants a calm texture, to another. The project decides, not the stock on hand."
+      },
+      "risk": {
+        "title": "Uninterrupted Supply",
+        "body": "Stone intake, sawing sequence and the sizing schedule are planned against your delivery date from the outset, so we keep to the lead time we quote."
+      }
+    },
+    "whyImageAlt": "Block assessment at the quarry",
+    "ctaEyebrow": "— STONE SOURCING",
+    "ctaTitle": "Let Us Source the Stone You Need",
+    "ctaBody": "A sample, a photograph or the name of the stone is enough for us to begin. We research where it can be sourced and come back to you with availability, size and surface options, and lead time.",
+    "ctaPrimary": "Request a Stone Search",
+    "ctaSecondary": "Browse the Catalogue"
+  },
+  "corporate": {
+    "eyebrow": "COMPANY",
+    "title": "ABOUT MEKMER",
+    "lede": "We are a natural stone processing and sales company based in Pamukkale, Denizli. We source stone from selected quarries, size it and apply surface and edge work at our own plant, and sell the finished product worldwide; we also offer contract processing on the same lines.",
+    "imageAlt": "General view inside the plant",
+    "meta": "PAMUKKALE · DENİZLİ, TÜRKİYE",
+    "whoEyebrow": "01 — WHO WE ARE",
+    "whoTitle": "What We Do",
+    "whoBody1": "Work in the natural stone trade is fragmented: running a quarry, sawing blocks, sizing and selling are separate specialities. We specialise in the link closest to the finished product — sizing, surface finishing and edge work. The dimension, texture and edge an architect sees in the project take shape here.",
+    "whoBody2": "We source blocks, strips and slabs from selected quarries for vein and colour consistency, and set the thickness and cutting plan ourselves. Sizing, surface finishing and edge work are done at our own plant; stone is then selected piece by piece, packed and shipped to customers worldwide. The same lines run for contract processing: we take the strip a customer sends us and return it at the size, surface and edge they specify.",
+    "facts": {
+      "what": {
+        "label": "What we do",
+        "value": "Sizing and surface finishing"
+      },
+      "where": {
+        "label": "Where we are",
+        "value": "Pamukkale, Denizli"
+      },
+      "model": {
+        "label": "Model",
+        "value": "Product sales + contract processing"
+      },
+      "scale": {
+        "label": "Plant",
+        "value": "4,000 m² covered area"
+      }
+    },
+    "principlesEyebrow": "02 — HOW WE WORK",
+    "principlesTitle": "Our Working Principles",
+    "principles": {
+      "transparency": {
+        "title": "Transparency",
+        "body": "Price, dimensional tolerance and the delivery schedule are stated plainly in the quotation. Throughout the process you know exactly which stage your order is at."
+      },
+      "tolerance": {
+        "title": "Dimensional Discipline",
+        "body": "±1 mm dimensional tolerance is our acceptance criterion. Every batch is sample-checked for size, thickness and squareness, and only product that meets the criterion goes to shipping."
+      },
+      "single": {
+        "title": "One Point of Contact",
+        "body": "From quotation to shipment you work with a single project contact. We handle the coordination between sourcing, production and dispatch."
+      },
+      "deadline": {
+        "title": "Lead Times",
+        "body": "Lead times are set against production capacity and the shipping plan, and we track the date we commit to. You can plan with full visibility of where the work stands at every stage."
+      }
+    },
+    "certEyebrow": "03 — CERTIFICATES",
+    "certTitle": "Our Certification",
+    "certBody": "All of the certificates below are current. We share copies with the quotation or on request.",
+    "cert": {
+      "ce": {
+        "name": "CE Marking",
+        "body": "Declaration of conformity to European Union technical legislation, certifying that the product meets construction material standards."
+      },
+      "iso9001": {
+        "name": "ISO 9001",
+        "body": "Quality management system. Our dimensional checks, surface checks and record keeping run according to it."
+      },
+      "iso14001": {
+        "name": "ISO 14001",
+        "body": "Environmental management system. Cutting and processing waste, water recovery and dust management are tracked under it."
+      },
+      "tse": {
+        "name": "TSE",
+        "body": "Turkish Standards Institution certificate. Required on domestic public and large-scale private projects."
+      }
+    },
+    "certNo": "Certificate no.",
+    "certValid": "Valid until",
+    "certOnRequest": "Shared on request",
+    "exportEyebrow": "04 — SHIPPING",
+    "exportTitle": "How We Ship",
+    "exportBody": "Finished product is packed on heat-treated wooden crates and pallets and shipped by truck, or by container on vessel. The loading plan, dispatch and customs paperwork and transport arrangements are ours; only unloading is left to the buyer.",
+    "exportStats": {
+      "countries": {
+        "value": "International",
+        "label": "Shipping Network"
+      },
+      "continents": {
+        "value": "Crate & Pallet",
+        "label": "Packing"
+      },
+      "container": {
+        "value": "Truck · Container · Vessel",
+        "label": "Transport"
+      }
+    },
+    "careerEyebrow": "— CAREERS",
+    "careerTitle": "Would You Like to Join the Team",
+    "careerBody": "We consider applications for experienced operators on the sizing and finishing lines, and for quality control and shipping planning roles. You are welcome to send your CV by e-mail.",
+    "careerCta": "Send Your CV",
+    "ctaEyebrow": "— LET’S MEET",
+    "ctaTitle": "Come and See the Plant",
+    "ctaBody": "The quickest way to understand a supplier is to see the line in person. Book a visit and we will show you round and send you off with samples.",
+    "ctaPrimary": "Book a Visit",
+    "ctaSecondary": "Get in Touch"
+  },
+  "project": {
+    "breadcrumbHome": "Home",
+    "breadcrumbProjects": "Projects",
+    "aboutEyebrow": "01 — ABOUT THE PROJECT",
+    "factType": "Project type",
+    "factCity": "Location",
+    "factYear": "Year",
+    "factArea": "Installed area",
+    "stonesEyebrow": "02 — STONES USED",
+    "stonesTitle": "Stones Used on This Project",
+    "stonesBody": "Click a stone to see its available sizes and finish options.",
+    "appEyebrow": "03 — APPLICATION",
+    "appTitle": "What Was Used Where",
+    "app": {
+      "floor": {
+        "label": "Interior Flooring",
+        "value": "60×60 cm · Honed"
+      },
+      "wall": {
+        "label": "Wall Cladding",
+        "value": "60×120 cm · Polished"
+      },
+      "bath": {
+        "label": "Bathrooms & Wet Areas",
+        "value": "30×60 cm · Honed"
+      },
+      "facade": {
+        "label": "Facade",
+        "value": "Custom size · Tumbled"
+      }
+    },
+    "appNote": "Sizes and finishes vary by project; the figures here are the selection made for this one.",
+    "galleryEyebrow": "04 — GALLERY",
+    "galleryTitle": "Project Images",
+    "galleryNote": "Images are representative; variation in vein and tone is natural in stone.",
+    "similarEyebrow": "05 — SIMILAR PROJECTS",
+    "similarTitle": "Similar Projects",
+    "notFound": "Project not found",
+    "backToProjects": "Back to projects",
+    "bodyFallback": "On this {type} project completed in {city} we worked across {area} of installed area. Stone sourcing, sizing and surface finishing were ours, as were packing and shipment."
+  },
+  "projectCopy": {
+    "termal-otel-denizli": {
+      "name": "Thermal Hotel Project",
+      "body": "Honed travertine was installed in the lobby, corridors and wet areas of a thermal hotel in Denizli. Because slip resistance is critical in thermal facilities, a honed rather than polished finish was chosen."
+    },
+    "sahil-rezidansi-izmir": {
+      "name": "Seaside Residence",
+      "body": "Interior flooring and terrace cladding in a residence near the coast in Izmir. Batches with low water absorption were selected for salt-air durability."
+    },
+    "ofis-kulesi-istanbul": {
+      "name": "Office Tower",
+      "body": "Entrance lobby and lift halls of an office tower in Istanbul, combining a white marble floor with a black marble border."
+    },
+    "butik-otel-mugla": {
+      "name": "Boutique Hotel Bathrooms",
+      "body": "Bathrooms and spa areas of a boutique hotel in Muğla. Onyx was used as backlit wall panelling."
+    },
+    "villa-bodrum": {
+      "name": "Villa Project",
+      "body": "Poolside and interior flooring at a private villa in Bodrum — tumbled around the pool, honed indoors."
+    },
+    "kultur-merkezi-ankara": {
+      "name": "Cultural Centre",
+      "body": "Foyer and staircase of a cultural centre in Ankara. Batches with high abrasion resistance were selected for heavy pedestrian traffic."
+    }
+  },
+  "contact": {
+    "eyebrow": "CONTACT",
+    "title": "GET IN TOUCH",
+    "lede": "Fill in the form for a quotation, a sample or a contract processing enquiry and our team will come back to you within 48 hours. For urgent matters the phone is quickest.",
+    "imageAlt": "Exterior view of the plant",
+    "meta": "MONDAY – FRIDAY · 08:00 – 17:00",
+    "channels": {
+      "phone": {
+        "label": "Phone",
+        "value": "+90 542 660 80 85",
+        "note": "Weekdays 08:00 – 17:00"
+      },
+      "email": {
+        "label": "E-mail",
+        "value": "info{'@'}mekmer.com",
+        "note": "Reply within 48 hours"
+      },
+      "address": {
+        "label": "Address",
+        "value": "Akhan, Cafer Sadık Abalıoğlu Blv. No: 119",
+        "note": "20180 Pamukkale / Denizli, Türkiye"
+      }
+    },
+    "formEyebrow": "01 — FORM",
+    "formTitle": "Send Us Your Enquiry",
+    "form": {
+      "name": "Full name",
+      "company": "Company",
+      "email": "E-mail",
+      "phone": "Phone",
+      "location": "Country / city",
+      "subject": "Subject",
+      "subjectPlaceholder": "Please select",
+      "stone": "Stone of interest",
+      "stonePlaceholder": "If you would like to specify",
+      "message": "Your message",
+      "messageHint": "Telling us the square metres and your size and finish preferences lets us quote faster and more precisely.",
+      "optional": "optional",
+      "consent": "I consent to my personal data being processed in order to answer my enquiry.",
+      "consentLink": "Privacy Notice",
+      "submit": "Send",
+      "sending": "Sending…",
+      "honeypotLabel": "Leave this field empty"
+    },
+    "subjects": {
+      "quote": "Quotation request",
+      "sample": "Sample request",
+      "contract": "Contract processing",
+      "visit": "Plant visit",
+      "career": "Careers",
+      "other": "Other"
+    },
+    "errors": {
+      "required": "This field is required.",
+      "email": "Please enter a valid e-mail address.",
+      "invalid": "Invalid selection.",
+      "network": "Could not connect. Please check your connection and try again.",
+      "ratelimit": "Too many attempts. Please try again in 15 minutes.",
+      "unconfigured": "The form is currently unavailable. Please reach us directly by e-mail or phone.",
+      "server": "Something went wrong. Please call us instead."
+    },
+    "success": {
+      "title": "Your enquiry has been received",
+      "body": "We will come back to you as soon as possible, within 48 hours at the latest. If it is urgent you can reach us on +90 542 660 80 85.",
+      "again": "Send another message"
+    },
+    "deptEyebrow": "02 — WHO TO CONTACT",
+    "deptTitle": "Write Directly to the Right Desk",
+    "deptBody": "If you already know what you need, writing to the relevant desk is the quickest route.",
+    "dept": {
+      "sales": {
+        "title": "Sales and Quotations",
+        "body": "Domestic sales, pricing and size/finish advice."
+      },
+      "export": {
+        "title": "Shipping and Logistics",
+        "body": "Loading plans, transport and customs paperwork, delivery tracking."
+      },
+      "sample": {
+        "title": "Samples",
+        "body": "Sample requests and shipment tracking. Samples are free, shipping is on us."
+      }
+    },
+    "mapEyebrow": "03 — LOCATION",
+    "mapTitle": "Our Plant",
+    "mapBody": "We are in Pamukkale, Denizli. Booking ahead is worth it — a tour means more while the line is running.",
+    "directions": "Get Directions",
+    "mapFrameTitle": "Map of the MEKMER plant location",
+    "mapUnverified": "The marker shows an approximate location."
+  },
+  "privacy": {
+    "eyebrow": "PRIVACY",
+    "title": "PRIVACY NOTICE",
+    "lede": "Information on how the personal data you submit through the contact form on this website is processed, under Turkish Personal Data Protection Law No. 6698 (KVKK).",
+    "updated": "Last updated: November 2026",
+    "sections": [
+      {
+        "title": "Data Controller",
+        "body": "The data controller is MEKMER, operating at Akhan, Cafer Sadık Abalıoğlu Blv. No: 119, 20180 Pamukkale / Denizli, Türkiye. You may address requests to info{'@'}mekmer.com or +90 542 660 80 85."
+      },
+      {
+        "title": "Personal Data Processed",
+        "body": "Only the data you enter is processed through the contact form: full name and e-mail address (required); company name, phone number, country/city, subject of enquiry, stone of interest and message text (optional). Technically, your IP address and the time of submission are also recorded."
+      },
+      {
+        "title": "Purpose of Processing",
+        "body": "Your data is processed solely to answer your enquiry, send a quotation or samples, and follow up on that process. IP address and submission time are kept to prevent automated abuse of the form (spam protection and rate limiting). Your data is not used for marketing and is not sold to third parties."
+      },
+      {
+        "title": "Legal Basis",
+        "body": "Processing relies on KVKK art. 5/2-c (directly related to the conclusion or performance of a contract) and art. 5/2-f (legitimate interest of the data controller). The explicit consent checkbox on the form records the consent you give for your enquiry to be answered."
+      },
+      {
+        "title": "Transfers",
+        "body": "Form submissions are routed to the relevant desk through the company’s own e-mail infrastructure. Where your enquiry requires coordination with a quarry, only the minimum information needed to carry out the work is shared; your contact details are not shared in that context. If the e-mail provider’s servers are located abroad, this constitutes an international transfer and is subject to your explicit consent."
+      },
+      {
+        "title": "Retention Period",
+        "body": "Data submitted through the form is retained for a maximum of 2 years from the conclusion of your enquiry where no commercial relationship is established, and for the statutory retention periods set out in applicable legislation where one is. At the end of that period it is deleted or anonymised."
+      },
+      {
+        "title": "Your Rights",
+        "body": "Under KVKK art. 11 you have the right to learn whether your personal data is processed, to request information where it is, to learn the purpose of processing, to know the third parties to whom it is transferred in Türkiye or abroad, to request correction where it is incomplete or inaccurate, to request erasure or destruction, and to claim compensation for damage arising from unlawful processing."
+      },
+      {
+        "title": "How to Apply",
+        "body": "To exercise your rights you may apply in writing to the address above or to info{'@'}mekmer.com. Your application will be concluded free of charge as soon as possible and within 30 days at the latest."
+      },
+      {
+        "title": "Cookies",
+        "body": "This site uses no marketing or tracking cookies. Your language preference is stored in a cookie in your browser solely to show the site in the language you chose. The map on the contact page is embedded via OpenStreetMap."
+      }
+    ]
+  }
+}

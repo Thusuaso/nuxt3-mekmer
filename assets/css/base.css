@@ -1,0 +1,225 @@
+/* ──────────────────────────────────────────────────────────────
+   MEKMAR — reset, tipografi, paylaşılan yardımcı sınıflar
+   Sadece BİRDEN FAZLA component'in kullandığı stiller burada.
+   Tek bir component'e ait stiller kendi .vue dosyasında.
+   ────────────────────────────────────────────────────────────── */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--ink-900);
+}
+
+body {
+  background: var(--ink-900);
+  color: var(--text-1);
+  font-family: 'Inter', sans-serif;
+  font-weight: 300;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--bronze-400);
+  color: var(--ink-900);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--bronze-400);
+  outline-offset: 3px;
+}
+
+img {
+  display: block;
+}
+
+/* ── düzen ───────────────────────────────────────────────────── */
+
+.cont {
+  max-width: var(--cont);
+  margin: 0 auto;
+  padding-inline: var(--pad);
+}
+
+section {
+  padding-block: clamp(5rem, 11vw, 11rem);
+}
+
+/* ── tipografi ───────────────────────────────────────────────── */
+
+h1,
+h2,
+h3 {
+  font-family: 'Archivo', sans-serif;
+  color: var(--text-0);
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+  font-weight: 800;
+}
+
+/* teknik etiket / eyebrow / sayı birimi */
+.mono {
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  font-size: 0.6875rem;
+  text-transform: uppercase;
+  color: var(--text-2);
+}
+
+.sec-h2 {
+  font-size: clamp(2.25rem, 5vw, 5rem);
+  line-height: 0.92;
+}
+
+.body-lg {
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  max-width: 62ch;
+  font-weight: 300;
+  color: var(--text-1);
+}
+
+/* her bölümün başındaki "01 — ÜRETİM KABİLİYETİ" + çizgi */
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.eyebrow .line {
+  height: 1px;
+  width: 3rem;
+  background: var(--hairline-strong);
+}
+
+/* ── butonlar ────────────────────────────────────────────────── */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  border-radius: 999px;
+  font-family: 'Archivo', sans-serif;
+  text-transform: uppercase;
+  font-size: 0.8125rem;
+  letter-spacing: 0.08em;
+  font-weight: 600;
+  padding: 1rem 2rem;
+  cursor: pointer;
+  transition: all 0.35s var(--ease-out);
+  border: none;
+}
+
+.btn-pri {
+  background: var(--grad);
+  color: var(--ink-900);
+}
+
+.btn-pri:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 40px -10px rgba(217, 168, 104, 0.45);
+}
+
+.btn-sec {
+  background: transparent;
+  border: 1px solid var(--hairline-strong);
+  color: var(--text-0);
+}
+
+.btn-sec:hover {
+  border-color: var(--bronze-400);
+  color: var(--bronze-400);
+}
+
+/* buton içindeki ok, hover'da sağa kayar */
+.btn-pri .arw,
+.btn-sec .arw {
+  transition: transform 0.35s var(--ease-out);
+}
+
+.btn-pri:hover .arw,
+.btn-sec:hover .arw {
+  transform: translateX(4px);
+}
+
+/* ── kartlar & görsel davranışı ──────────────────────────────── */
+
+.card {
+  background: var(--ink-700);
+  border: 1px solid var(--hairline);
+  border-radius: 2px;
+  transition: all 0.35s var(--ease-out);
+}
+
+.card:hover {
+  border-color: var(--hairline-strong);
+  background: var(--ink-600);
+  transform: translateY(-4px);
+}
+
+/* ters Ken Burns: görsel 1.06'dan 1'e iner + gri tonu açılır */
+.img-wrap {
+  overflow: hidden;
+  position: relative;
+}
+
+.img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.06);
+  filter: grayscale(0.25) contrast(1.05);
+  transition:
+    transform 0.7s var(--ease-out),
+    filter 0.7s var(--ease-out);
+}
+
+.card:hover .img-wrap img {
+  transform: scale(1);
+  filter: grayscale(0);
+}
+
+/* ── scroll reveal (useScrollReveal composable'ı .in ekler) ──── */
+
+.rev {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.9s var(--ease-out),
+    transform 0.9s var(--ease-out);
+}
+
+.rev.in {
+  opacity: 1;
+  transform: none;
+}
+
+/* ── hareket azaltma tercihi ─────────────────────────────────── */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .rev {
+    opacity: 1;
+    transform: none;
+  }
+
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

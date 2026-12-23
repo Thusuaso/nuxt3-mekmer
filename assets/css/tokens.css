@@ -1,0 +1,42 @@
+/* ──────────────────────────────────────────────────────────────
+   MEKMAR — Tasarım token'ları
+   Tek kaynak. Renk/ölçü değiştirmek istersen SADECE burayı değiştir.
+   ────────────────────────────────────────────────────────────── */
+
+:root {
+  /* yüzeyler */
+  --ink-900: #070707;
+  --ink-800: #0c0c0d;
+  --ink-700: #121213;
+  --ink-600: #1a1a1c;
+
+  /* çizgiler — gölge yerine bunlar kullanılır */
+  --hairline: rgba(255, 255, 255, 0.1);
+  --hairline-strong: rgba(255, 255, 255, 0.18);
+
+  /* yazı */
+  --text-0: #ffffff;
+  --text-1: #b8b6b2;
+  --text-2: #6e6c68;
+
+  /* tek aksan rengi: traverten bronzu */
+  --bronze-400: #d9a868;
+  --bronze-500: #be8a4a;
+  --bronze-600: #8e6531;
+
+  /* açık mermer tonları (kapanış bandı) */
+  --marble-50: #f4f1ec;
+  --marble-100: #e7e2d9;
+
+  --success: #7fa37a;
+
+  --grad: linear-gradient(100deg, #d9a868 0%, #8e6531 100%);
+
+  /* hareket */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+
+  /* düzen */
+  --cont: 86rem;
+  --pad: clamp(1.25rem, 4vw, 4rem);
+}

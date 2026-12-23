@@ -1,0 +1,963 @@
+{
+  "brand": {
+    "name": "MEKMER",
+    "tagline": "Mermer & Doğal Taş Fabrikası"
+  },
+  "meta": {
+    "title": "MEKMER — Mermer & Doğal Taş Fabrikası",
+    "description": "Kendi tesisimizde ebatlama, yüzey işleme ve kenar işlem: ebatlı doğal taş satışı ve fason işlem hizmeti. Pamukkale, Denizli."
+  },
+  "nav": {
+    "home": "Ana Sayfa",
+    "products": "Ürünler",
+    "production": "Üretim",
+    "corporate": "Kurumsal",
+    "projects": "Projeler",
+    "contact": "İletişim",
+    "cta": "Teklif Al",
+    "openMenu": "Menüyü aç",
+    "closeMenu": "Menüyü kapat",
+    "langLabel": "Dil seçimi",
+    "supply": "Tedarik"
+  },
+  "hero": {
+    "eyebrow": "EST. 2002 — DENİZLİ, TÜRKİYE",
+    "line1": "Taşı",
+    "line2": "Üretime",
+    "line3": "Dönüştürüyoruz",
+    "lede": "Seçilmiş ocaklardan temin ettiğimiz taşı kendi tesisimizde ebatlayıp yüzey ve kenar işlemesini yapıyor, ebatlı ürün olarak Türkiye genelinde sevk ediyoruz. Aynı hatları fason işlem için de çalıştırıyoruz.",
+    "ctaPrimary": "Ürün Kataloğu",
+    "ctaSecondary": "Fabrikayı Gezin",
+    "imageAlt": "Beyaz mermer damar makro görünümü",
+    "scrollCue": "Kaydır",
+    "stats": {
+      "capacity": {
+        "value": "180.000 m²",
+        "label": "Yıllık Kapasite"
+      },
+      "products": {
+        "value": "6",
+        "label": "Ürün Kategorisi"
+      },
+      "tolerance": {
+        "value": "±1 mm",
+        "label": "Ölçü Toleransı"
+      },
+      "area": {
+        "value": "38.000 m²",
+        "label": "Kapalı Alan"
+      }
+    }
+  },
+  "marquee": {
+    "ce": "CE Belgesi",
+    "iso9001": "ISO 9001",
+    "iso14001": "ISO 14001",
+    "tse": "TSE",
+    "birlik": "Türkiye Mermer Birliği",
+    "export": "Türkiye Geneli Sevkiyat"
+  },
+  "capability": {
+    "eyebrow": "01 — Üretim Kabiliyeti",
+    "title": "Ebatlama, Yüzey İşleme ve Kenar İşlem",
+    "body": "Tesisimiz ebatlama, yüzey işleme ve kenar işlem üzerine hizmet vermektedir. Gelen stripleri — kendi temin ettiğimiz ya da fason işlem için gönderilen — kendi hattımızda projenin istediği ölçü ve bitişe getiririz.",
+    "cta": "Tesisi İncele",
+    "items": {
+      "ebatlama": {
+        "title": "Ebatlama",
+        "body": "Otomatik ebatlama köprüleri ve kalibrasyon ile stripler 10 cm'den 150 cm'ye kadar standart ya da projeye uygun ölçülerde üretilir. Hassas tolerans, düzgün kenar, gönyeli ebatlama.",
+        "specs": {
+          "thickness": {
+            "value": "1,2 cm",
+            "label": "Std. Kalınlık"
+          },
+          "minSize": {
+            "value": "10 cm",
+            "label": "Min. Ebat"
+          },
+          "maxSize": {
+            "value": "150 cm",
+            "label": "Maks. Ebat"
+          },
+          "tolerance": {
+            "value": "±1 mm",
+            "label": "Tolerans"
+          }
+        }
+      },
+      "fason": {
+        "title": "Fason İşlem",
+        "body": "Kendi malzemenizi gönderin, biz işleyelim. Gelen stripi projenin istediği ebata keser, yüzey ve kenar işlemlerini talep ettiğiniz şekilde uygular, seleksiyondan geçirip paketleyerek teslim ederiz.",
+        "specs": {
+          "input": {
+            "value": "Strip",
+            "label": "Gelen Malzeme"
+          },
+          "scope": {
+            "value": "Ebat · Yüzey · Kenar",
+            "label": "Kapsam"
+          },
+          "tolerance": {
+            "value": "±1 mm",
+            "label": "Tolerans"
+          }
+        }
+      },
+      "yuzey": {
+        "title": "Yüzey İşleme ve Kenar İşlem",
+        "body": "Dolgu — çimento. Yüzey — cila, polisaj, honlu, patinato. Kenar — eskitme, kırma, düz, pah, bulnoz. Her taş kategorisine uygun bitişlerle mimari gereksinimleri tam karşılar.",
+        "specs": {
+          "finishes": {
+            "value": "Çimento",
+            "label": "Dolgu"
+          },
+          "polish": {
+            "value": "4 Bitiş",
+            "label": "Yüzey"
+          },
+          "antique": {
+            "value": "5 Profil",
+            "label": "Kenar"
+          }
+        }
+      }
+    }
+  },
+  "products": {
+    "eyebrow": "02 — Ürün Kategorileri",
+    "title": "Doğal Taş Koleksiyonu",
+    "items": {
+      "traverten": {
+        "title": "Travertine",
+        "spec": "Bej · Noce · Sarı · Gri",
+        "thumbSpec": "Bej · Noce · Sarı · Gri",
+        "alt": "Bej traverten yüzey dokusu"
+      },
+      "mermer": {
+        "title": "Mermer",
+        "spec": "Beyaz mermer · ebatlı ürün",
+        "thumbSpec": "Beyaz mermer",
+        "alt": "Beyaz mermer damar detayı"
+      },
+      "limestone": {
+        "title": "Limestone-Myra",
+        "spec": "Limestone-Myra · ebatlı ürün",
+        "thumbSpec": "Limestone-Myra",
+        "alt": "Limestone-Myra yüzey dokusu"
+      },
+      "slabs": {
+        "title": "Slabs",
+        "spec": "Strip ve plaka",
+        "thumbSpec": "Strip ve plaka",
+        "alt": "Doğal taş plaka yüzeyi"
+      },
+      "cnc": {
+        "title": "3D CNC",
+        "spec": "CNC ile 3B yüzey işleme",
+        "thumbSpec": "CNC ile 3B yüzey",
+        "alt": "3D CNC ile işlenmiş taş yüzey"
+      }
+    }
+  },
+  "process": {
+    "eyebrow": "03 — Üretim Süreci",
+    "title": "Ocaktan Sevkiyata",
+    "steps": {
+      "tedarik": {
+        "title": "Tedarik",
+        "body": "Seçilmiş ocaklardan, damar ve renk tutarlılığına göre blok, strip ve plaka temin edilir."
+      },
+      "fason": {
+        "title": "Anlaşmalı Tesiste Kesim",
+        "body": "Blokların strip ve plakaya kesimi anlaşmalı tesislerde yapılır; kalınlık ve kesim planını biz veririz."
+      },
+      "ebatlama": {
+        "title": "Ebatlama",
+        "body": "Kendi tesisimizde standart ve projeye özel ölçülerde hassas toleranslı ebatlama."
+      },
+      "yuzey": {
+        "title": "Yüzey İşleme",
+        "body": "Dolgu — çimento; yüzey — cila, polisaj, honlu, patinato; kenar — eskitme, kırma, düz, pah, bulnoz."
+      },
+      "seleksiyon": {
+        "title": "Seleksiyon",
+        "body": "Delikli-dolgu büyüklükleri, renk girişleri ve damar hareketlerine göre taşlar tek tek seçilir."
+      },
+      "sevkiyat": {
+        "title": "Paketleme & Sevkiyat",
+        "body": "Isıl işlem görmüş ahşap kasa ve/veya palet üzerine sıralı ve düzgün şekilde paketlenir; tır ile Türkiye genelinde sevk edilir."
+      }
+    }
+  },
+  "showcase": {
+    "eyebrow": "04 — Tedarik & İşleme",
+    "supply": {
+      "title": "Ocaktan Tedarik",
+      "body": "Denizli ve çevresindeki seçilmiş ocaklardan, damar ve renk tutarlılığına göre taş temin ediyoruz.",
+      "alt": "Mermer ocağı genel görünüm"
+    },
+    "processing": {
+      "title": "Tesiste İşleme",
+      "body": "38.000 m² kapalı alanda ebatlama ve yüzey işleme hatlarımızda stripler projeye hazır hâle getiriliyor.",
+      "alt": "Fabrika iç mekan ebatlama hattı"
+    }
+  },
+  "counters": {
+    "eyebrow": "— Sayılarla Mekmer",
+    "items": {
+      "production": "m² Yıllık İşlenen Strip",
+      "stones": "Katalogdaki Taş",
+      "products": "Ürün Kategorisi",
+      "years": "Yıl Tecrübe"
+    }
+  },
+  "projects": {
+    "eyebrow": "REFERANSLAR",
+    "title": "TAMAMLANAN PROJELER",
+    "lede": "Otelden rezidansa, ofis kulesinden kültür merkezine; ebatlayıp yüzey işlemesini yaptığımız taşın uygulandığı projelerden bir seçki.",
+    "imageAlt": "Mermer uygulanmış iç mekân",
+    "meta": "{total} PROJE",
+    "count": "{shown} / {total} PROJE",
+    "empty": "Bu filtreyle eşleşen proje yok.",
+    "all": "Tümü",
+    "typeLabel": "Proje Tipi",
+    "types": {
+      "otel": "Otel",
+      "rezidans": "Rezidans",
+      "ticari": "Ticari",
+      "konut": "Konut",
+      "kamu": "Kamu"
+    },
+    "cta": {
+      "eyebrow": "— SIRADAKİ PROJE",
+      "title": "Projenizi Konuşalım",
+      "body": "Elinizde proje varsa metrekare, ebat ve yüzey tercihinizi iletin; uygun taşları numune ile birlikte önerelim.",
+      "primary": "Teklif Alın",
+      "secondary": "Kataloğa Bakın"
+    },
+    "items": {
+      "otel": {
+        "meta": "Otel · Denizli",
+        "title": "Termal Otel Projesi",
+        "body": "Lobi ve ıslak hacimlerde honlu traverten uygulaması.",
+        "alt": "Otel lobisinde traverten uygulaması"
+      },
+      "havalimani": {
+        "meta": "Ticari · İstanbul",
+        "title": "Ofis Kulesi",
+        "body": "Giriş lobisinde beyaz mermer zemin, siyah bordür.",
+        "alt": "Ofis kulesi lobisinde mermer zemin"
+      },
+      "rezidans": {
+        "meta": "Rezidans · İzmir",
+        "title": "Sahil Rezidansı",
+        "body": "İç zemin ve teras kaplamasında bej traverten.",
+        "alt": "Rezidans iç mekânda traverten"
+      }
+    },
+    "countryLabel": "Ülke",
+    "photoCount": "{n} fotoğraf",
+    "selectionMeta": "{country} için {selection} seleksiyonu",
+    "backToList": "Tüm projeler",
+    "selectionCount": "{n} seleksiyon"
+  },
+  "closing": {
+    "eyebrow": "— Projeniz İçin",
+    "title": "Taşınızı Birlikte Seçelim",
+    "body": "Projeniz için en uygun yüzey ve kenar işlemine, optimum ebat ve kalınlıkta birlikte karar verelim. Numune talebinizi iletin, uzman ekibimiz 48 saat içinde dönüş yapsın.",
+    "ctaPrimary": "Teklif Alın",
+    "ctaSecondary": "Numune İsteyin"
+  },
+  "footer": {
+    "address": "Akhan, Cafer Sadık Abalıoğlu Blv. No: 119",
+    "city": "20180 Pamukkale / Denizli",
+    "phone": "+90 542 660 80 85",
+    "email": "info{'@'}mekmer.com",
+    "newsletterPlaceholder": "E-posta adresiniz",
+    "newsletterLabel": "E-posta adresi",
+    "newsletterSubmit": "Bültene abone ol",
+    "copyright": "© {year} Mekmer Mermer",
+    "kvkk": "KVKK",
+    "cookies": "Çerez Politikası",
+    "columns": {
+      "products": {
+        "title": "Ürünler",
+        "links": {
+          "traverten": "Travertine",
+          "mermer": "Mermer",
+          "limestone": "Limestone-Myra",
+          "slabs": "Slabs",
+          "cnc": "3D CNC"
+        }
+      },
+      "corporate": {
+        "title": "Kurumsal",
+        "links": {
+          "about": "Hakkımızda",
+          "certificates": "Sertifikalar",
+          "projects": "Projeler",
+          "career": "Kariyer"
+        }
+      },
+      "production": {
+        "title": "Üretim",
+        "links": {
+          "ebatlama": "Ebatlama",
+          "yuzey": "Yüzey İşleme",
+          "fason": "Fason İşlem",
+          "supply": "Tedarik"
+        }
+      },
+      "contact": {
+        "title": "İletişim",
+        "links": {
+          "quote": "Teklif Al",
+          "sample": "Numune İste",
+          "export": "Sevkiyat",
+          "location": "Konum"
+        }
+      }
+    },
+    "phoneHref": "+905426608085",
+    "hoursLabel": "Çalışma Saatleri",
+    "hoursOpen": "Açık",
+    "hoursClosed": "Kapalı",
+    "hoursClosesAt": "Kapanış saati: {time}",
+    "hoursOpensAt": "Açılış saati: {time}",
+    "hoursOpensOn": "{day} {time}’de açılıyor",
+    "hoursWeekdays": "Hafta içi {open} – {close}",
+    "days": {
+      "mon": "Pazartesi",
+      "tue": "Salı",
+      "wed": "Çarşamba",
+      "thu": "Perşembe",
+      "fri": "Cuma",
+      "sat": "Cumartesi",
+      "sun": "Pazar"
+    }
+  },
+  "cursor": {
+    "view": "Görüntüle"
+  },
+  "catalog": {
+    "eyebrow": "KATALOG",
+    "title": "DOĞAL TAŞ KOLEKSİYONU",
+    "lede": "Seçilmiş ocaklardan temin ettiğimiz taşı kendi tesisimizde ebatlayıp yüzey işlemesinden geçiriyoruz. Aşağıdaki taşların tamamı projeye hazır ölçülerde teslim edilir.",
+    "imageAlt": "Doğal taş strip damar detayı",
+    "count": "{shown} / {total} ÜRÜN",
+    "countShort": "{total} ÜRÜN",
+    "empty": "Bu filtrelerle eşleşen ürün yok.",
+    "emptyAction": "Filtreleri temizle",
+    "clearAll": "Filtreleri temizle",
+    "all": "Tümü",
+    "sortLabel": "Sırala",
+    "detailLink": "Ürünü incele",
+    "groups": {
+      "type": "Taş Tipi",
+      "color": "Renk",
+      "finish": "Yüzey"
+    },
+    "sort": {
+      "recommended": "Önerilen",
+      "name": "İsim (A-Z)",
+      "type": "Taş Tipi"
+    },
+    "cta": {
+      "eyebrow": "— ARADIĞINIZI BULAMADINIZ MI?",
+      "title": "Özel Ebat ve Numune",
+      "body": "Kataloğumuzda görmediğiniz bir taş ya da standart dışı bir ölçü mü gerekiyor? Ebatlama kendi tesisimizde yapıldığı için projeye özel ölçü verebiliyoruz. Numune talebinizi iletin, 48 saat içinde dönüş yapalım.",
+      "primary": "Numune İsteyin",
+      "secondary": "Teklif Alın"
+    }
+  },
+  "stone": {
+    "type": {
+      "mermer": "Mermer",
+      "traverten": "Traverten",
+      "oniks": "Oniks",
+      "granit": "Granit"
+    },
+    "color": {
+      "beyaz": "Beyaz",
+      "bej": "Bej",
+      "gri": "Gri & Antrasit",
+      "koyu": "Koyu",
+      "cokrenkli": "Çok Renkli"
+    },
+    "finish": {
+      "cilali": "Cilalı",
+      "honlu": "Honlu",
+      "patinato": "Patinato",
+      "eskitme": "Eskitme"
+    },
+    "stock": {
+      "instock": "Stokta",
+      "onrequest": "Temin Edilir"
+    }
+  },
+  "product": {
+    "breadcrumbHome": "Ana Sayfa",
+    "breadcrumbCatalog": "Ürünler",
+    "galleryNote": "Görseller temsilidir; doğal taşta damar ve ton farkı olağandır.",
+    "galleryThumbLabel": "{name} görsel {n}",
+    "bodyFallback": "{name}, {region} yöresinden temin edilen {type} grubunda bir doğal taştır. Kendi tesisimizde ebatlanıp istenen yüzey işlemesinden geçirilerek projeye hazır teslim edilir.",
+    "bodyByType": {
+      "traverten": "Sıcak bej tonu ve dengeli dokusuyla traverten, hem zemin hem duvar kaplamasında tercih edilir. Denizli yöresi projelerinde en çok talep edilen taş gruplarından biridir.",
+      "mermer": "Yoğun yapısı ve düşük su emme oranıyla mermer, yüksek trafikli zeminlerden ıslak hacimlere kadar geniş bir kullanım aralığına sahiptir.",
+      "oniks": "Işık geçiren yapısıyla oniks, arkadan aydınlatmalı duvar ve tezgâh uygulamalarında dekoratif bir etki yaratır.",
+      "granit": "Yüksek basınç ve aşınma dayanımıyla granit, ağır trafikli zeminler ve dış mekân uygulamaları için uygundur."
+    },
+    "specsEyebrow": "01 — TEKNİK ÖZELLİKLER",
+    "specsTitle": "Teknik Özellikler",
+    "specsDisclaimer": "Değerler doğal taş için temsili aralıklardır; parti bazlı deney raporları talep üzerine paylaşılır.",
+    "specs": {
+      "density": "Yoğunluk",
+      "compressive": "Basınç dayanımı",
+      "flexural": "Eğilme dayanımı",
+      "absorption": "Su emme oranı",
+      "frost": "Don sonrası basınç kaybı",
+      "abrasion": "Aşınma direnci"
+    },
+    "sizesEyebrow": "02 — EBATLAR VE YÜZEYLER",
+    "sizesTitle": "Ebatlar ve Yüzeyler",
+    "sizesHeading": "Ebatlar",
+    "sizesNote": "Ebatlama kendi tesisimizde yapılır, projeye özel ölçü verilebilir.",
+    "sizes": {
+      "slab": "Strip {max}",
+      "thickness": "1,2 cm / 2 cm / 3 cm",
+      "tile3060": "Fayans 30×60 cm",
+      "tile6060": "Fayans 60×60 cm",
+      "tile60120": "Fayans 60×120 cm",
+      "custom": "Özel ebat (projeye göre)"
+    },
+    "finishHeading": "Yüzey Seçenekleri",
+    "edgeHeading": "Kenar Profilleri",
+    "finishDesc": {
+      "cilali": "Parlak, yansımalı",
+      "honlu": "Mat, pürüzsüz",
+      "patinato": "Hafif dokulu, mat",
+      "eskitme": "Antik görünüm"
+    },
+    "finishAlt": "{finish} yüzey dokusu",
+    "usageEyebrow": "03 — KULLANIM ALANLARI",
+    "usageTitle": "Kullanım Alanları",
+    "usage": {
+      "floor": "İç Zemin",
+      "wall": "Duvar Kaplama",
+      "bath": "Banyo & Islak Hacim",
+      "facade": "Cephe",
+      "pool": "Havuz Çevresi"
+    },
+    "projectsEyebrow": "04 — REFERANSLAR",
+    "projectsTitle": "Bu Taşla Yapılan Projeler",
+    "similarEyebrow": "05 — BENZER ÜRÜNLER",
+    "similarTitle": "Benzer Ürünler",
+    "panel": {
+      "thickness": "Kalınlık",
+      "maxSlab": "Maks. strip",
+      "finishes": "Yüzey",
+      "edges": "Kenarlar",
+      "lead": "Temin süresi",
+      "leadValue": "10 – 15 gün",
+      "primary": "Numune İsteyin",
+      "secondary": "Teklif Alın",
+      "note": "Numune talebi ücretsizdir, kargo bize aittir."
+    },
+    "notFound": "Ürün bulunamadı",
+    "notFoundBody": "Aradığınız ürün kaldırılmış ya da adresi değişmiş olabilir.",
+    "backToCatalog": "Katalog’a dön"
+  },
+  "production": {
+    "eyebrow": "ÜRETİM & TESİS",
+    "title": "EBATLAMA VE YÜZEY İŞLEME",
+    "lede": "Tesisimiz ebatlama ve yüzey işleme hatları üzerine kurulu. Gelen stripi projenin istediği ölçü, yüzey ve kenara getiriyoruz — kendi ürünümüzde de, fason işlem için gönderilen malzemede de aynı hat çalışıyor.",
+    "imageAlt": "Ebatlama hattı genel görünüm",
+    "meta": "38.000 m² KAPALI ALAN",
+    "flowEyebrow": "01 — ÜRETİM AKIŞI",
+    "flowTitle": "Taş Hangi Aşamalardan Geçiyor",
+    "flowBody": "Aşağıdaki akışta hangi adımın kendi tesisimizde, hangisinin anlaşmalı tesislerde yapıldığını açıkça işaretledik. Süreci olduğu gibi anlatmayı tercih ediyoruz: her adımda işi kimin yaptığını baştan bilirsiniz.",
+    "owner": {
+      "inhouse": "Tesiste",
+      "outsourced": "Anlaşmalı Tesis",
+      "supply": "Tedarik"
+    },
+    "ownerNote": {
+      "inhouse": "Kendi tesisimizde, kendi ekibimizle.",
+      "outsourced": "Anlaşmalı tesislerde, bizim kontrolümüzde.",
+      "supply": "Seçilmiş ocaklardan temin edilir."
+    },
+    "linesEyebrow": "02 — HATLARIMIZ",
+    "linesTitle": "İki Üretim Hattı",
+    "lines": {
+      "ebatlama": {
+        "title": "Ebatlama Hattı",
+        "body": "Otomatik köprü kesme ve kalibrasyon ile stripler standart ölçülere ya da projeye özel ebatlara getirilir. Kenar düzgünlüğü ve ölçü toleransı her partide kontrol edilir.",
+        "specs": {
+          "bridges": {
+            "value": "4",
+            "label": "Ebatlama Köprüsü"
+          },
+          "thickness": {
+            "value": "1,2 / 2 / 3 cm",
+            "label": "Kalınlık"
+          },
+          "minSize": {
+            "value": "10 cm",
+            "label": "Min. Ebat"
+          },
+          "maxSize": {
+            "value": "150 cm",
+            "label": "Maks. Ebat"
+          },
+          "tolerance": {
+            "value": "±1 mm",
+            "label": "Tolerans"
+          }
+        },
+        "imageAlt": "Otomatik ebatlama köprüsü çalışırken"
+      },
+      "yuzey": {
+        "title": "Yüzey İşleme Hattı",
+        "body": "Dolgu (çimento), yüzey (cila, polisaj, honlu, patinato) ve kenar (eskitme, kırma, düz, pah, bulnoz) işlemleri aynı tesiste uygulanır. Her taş kategorisine uygun aşındırıcı ve devir ayarıyla, mimari projenin istediği dokuya göre çalışılır.",
+        "specs": {
+          "finishes": {
+            "value": "4",
+            "label": "Yüzey Seçeneği"
+          },
+          "lines": {
+            "value": "2",
+            "label": "Polisaj Hattı"
+          },
+          "capacity": {
+            "value": "180.000 m²",
+            "label": "Yıllık Kapasite"
+          },
+          "calibration": {
+            "value": "Var",
+            "label": "Kalibrasyon"
+          }
+        },
+        "imageAlt": "Yüzey işleme tezgâhında polisaj uygulaması"
+      }
+    },
+    "finishEyebrow": "03 — YÜZEY SEÇENEKLERİ",
+    "finishTitle": "Dört Bitiş",
+    "finishBody": "Aynı taş, yüzey işlemesine göre bambaşka görünür. Projenize hangisinin uyduğundan emin değilseniz dört bitişi birlikte numune olarak gönderiyoruz.",
+    "qualityEyebrow": "04 — KALİTE KONTROL",
+    "qualityTitle": "Her Parti Kontrol Edilir",
+    "quality": {
+      "measure": {
+        "title": "Ölçü Kontrolü",
+        "body": "Her partide ebat ve kalınlık örneklemeyle ölçülür, ±1 mm toleransın dışına çıkan strip hatta geri döner."
+      },
+      "surface": {
+        "title": "Yüzey Kontrolü",
+        "body": "Cila parlaklığı, honlama homojenliği ve çatlak-boşluk kontrolü gün ışığında gözle yapılır."
+      },
+      "packing": {
+        "title": "Paketleme Standardı",
+        "body": "Isıl işlem görmüş ahşap kasa ve palet, köşe koruma ve ara ayırıcı ile nakliyeye uygun paketleme; sevkiyat öncesi fotoğraflı kayıt."
+      }
+    },
+    "statsEyebrow": "— TESİS",
+    "stats": {
+      "area": {
+        "value": "38.000 m²",
+        "label": "Kapalı Alan"
+      },
+      "lines": {
+        "value": "2",
+        "label": "Üretim Hattı"
+      },
+      "capacity": {
+        "value": "180.000 m²",
+        "label": "Yıllık Kapasite"
+      },
+      "tolerance": {
+        "value": "±1 mm",
+        "label": "Ölçü Toleransı"
+      }
+    },
+    "ctaEyebrow": "— TESİSİMİZİ GÖRÜN",
+    "ctaTitle": "Fabrikayı Gezmeye Gelin",
+    "ctaBody": "Hattı yerinde görmek, numuneyi elinize almak ve ölçü toleransını kendi gözünüzle kontrol etmek en doğrusu. Randevu alın, size tesisi gezdirelim.",
+    "ctaPrimary": "Randevu Alın",
+    "ctaSecondary": "Numune İsteyin"
+  },
+  "supply": {
+    "eyebrow": "TEDARİK",
+    "title": "SEÇİLMİŞ OCAKLARDAN",
+    "lede": "Taşı Türkiye’nin farklı yörelerindeki seçilmiş ocaklardan temin ediyoruz. Bu bizi tek bir rezerve bağlı kalmaktan kurtarıyor; projenin istediği damarı hangi ocak veriyorsa oradan alıyoruz.",
+    "imageAlt": "Mermer ocağında blok istifi",
+    "meta": "{count} YÖRE · {products} TAŞ",
+    "criteriaEyebrow": "01 — OCAK SEÇİMİ",
+    "criteriaTitle": "Neye Bakarak Seçiyoruz",
+    "criteriaBody": "Her ocakla çalışmıyoruz. Bir ocağın bizim için uygun olması dört şeye bağlı — biri eksikse o ocaktan taş almıyoruz.",
+    "criteria": {
+      "vein": {
+        "title": "Damar ve Renk Tutarlılığı",
+        "body": "Aynı taşı altı ay sonra tekrar istediğinizde benzer damarı verebilmesi şart. Partiler arası fark büyükse büyük hacimli projede sorun çıkar."
+      },
+      "reserve": {
+        "title": "Rezerv Sürekliliği",
+        "body": "Ocağın görünür rezervi, başlanan bir projeyi bitirmeye yetecek kadar olmalı. Yarıda kalan tedarik en pahalı sorundur."
+      },
+      "block": {
+        "title": "Blok Kalitesi",
+        "body": "Çatlak, boşluk ve demir oranı kabul edilebilir seviyede olmalı. Blok bazında değerlendirme yapıyoruz, ocağın genel ortalamasına güvenmiyoruz."
+      },
+      "delivery": {
+        "title": "Teslim Güvenilirliği",
+        "body": "Söz verilen tarihte blok çıkarabilen ocaklarla çalışıyoruz; tedarik takvimini kendi üretim planımızla birlikte kurguluyoruz."
+      }
+    },
+    "regionsEyebrow": "02 — TEDARİK BÖLGELERİ",
+    "regionsTitle": "Hangi Taş Nereden Geliyor",
+    "regionsBody": "Kataloğumuzdaki her taşın hangi yöreden temin edildiğini açıkça yazıyoruz. Ocak adı ticari sır sayıldığı için yöre düzeyinde paylaşıyoruz; proje bazında daha detaylı bilgi verebiliyoruz.",
+    "regionCount": "{n} taş",
+    "imported": "İthal",
+    "importedNote": "Türkiye’de çıkmayan ya da yerli karşılığı projeye uymayan taşlarda ithal tedarik yapıyoruz.",
+    "processEyebrow": "03 — TEDARİK SÜRECİ",
+    "processTitle": "Talepten Tesise",
+    "steps": {
+      "brief": {
+        "title": "Proje Analizi",
+        "body": "Hangi taş, hangi ebat, ne kadar miktar ve hangi tarihte gerekiyor — önce bunu netleştiriyoruz."
+      },
+      "select": {
+        "title": "Ocak Seçimi ve Blok Değerlendirme",
+        "body": "Uygun ocakları belirleyip blokları yerinde değerlendiriyoruz. Gerekirse numune için küçük parti çıkarıyoruz."
+      },
+      "coordinate": {
+        "title": "Kesim Koordinasyonu",
+        "body": "Blokların strip ve plakaya kesimini anlaşmalı tesiste organize ediyor, kalınlık ve kesim planını biz veriyoruz."
+      },
+      "intake": {
+        "title": "Tesise Giriş ve Kontrol",
+        "body": "Gelen stripler tesisimizde sayım ve yüzey kontrolünden geçiyor; uygun olanlar ebatlama hattına alınıyor."
+      }
+    },
+    "whyEyebrow": "04 — SEÇİLMİŞ OCAKLARLA TEDARİK",
+    "whyTitle": "Seçilmiş Ocaklarla Çalışmanın Avantajları",
+    "why": {
+      "variety": {
+        "title": "Daha Geniş Çeşitlilik",
+        "body": "Beyaz mermerden travertene kadar Türkiye’nin farklı yörelerinden doğal taş tedarik ediyoruz. Proje hangi taşı istiyorsa onu bulup üretiyoruz."
+      },
+      "flexibility": {
+        "title": "Damar Seçiminde Esneklik",
+        "body": "Proje koyu damar istiyorsa koyu veren ocağa, sakin doku istiyorsa onu veren ocağa gidiyoruz. Seçimi stok değil, proje belirliyor."
+      },
+      "risk": {
+        "title": "Kesintisiz Tedarik",
+        "body": "Taş girişini, kesim sırasını ve ebatlama takvimini projenin teslim tarihine göre baştan planlıyoruz; böylece verdiğimiz termine sadık kalıyoruz."
+      }
+    },
+    "whyImageAlt": "Ocakta blok değerlendirme",
+    "ctaEyebrow": "— TAŞ ARAŞTIRMASI",
+    "ctaTitle": "Aradığınız Taşı Temin Edelim",
+    "ctaBody": "Bir numune, bir fotoğraf ya da taşın adı — başlamamız için yeterli. Taşın hangi yöreden temin edilebileceğini araştırır; ulaşılabilirlik, ebat ve yüzey seçenekleri ile termin bilgisini içeren bir geri dönüş sunarız.",
+    "ctaPrimary": "Taş Araştırması İsteyin",
+    "ctaSecondary": "Kataloğa Bakın"
+  },
+  "corporate": {
+    "eyebrow": "KURUMSAL",
+    "title": "MEKMER HAKKINDA",
+    "lede": "Pamukkale, Denizli’de kurulu bir doğal taş işleme ve satış firmasıyız. Seçilmiş ocaklardan temin ettiğimiz taşı kendi tesisimizde ebatlayıp yüzey ve kenar işlemesinden geçiriyor, ebatlı ürün olarak yurt içi pazara satıyoruz; aynı hatlarda fason işlem hizmeti veriyoruz.",
+    "imageAlt": "Tesis iç mekân genel görünüm",
+    "meta": "PAMUKKALE · DENİZLİ",
+    "whoEyebrow": "01 — BİZ KİMİZ",
+    "whoTitle": "Neler Yapıyoruz",
+    "whoBody1": "Doğal taş sektöründe iş parçalı yürür: ocak işletmek, blok kesmek, ebatlamak ve satmak birbirinden ayrı uzmanlıklar. Biz zincirin bitmiş ürüne en yakın halkasında uzmanlaştık — ebatlama, yüzey işleme ve kenar işlem. Mimarın projede gördüğü ölçü, doku ve kenar burada şekilleniyor.",
+    "whoBody2": "Seçilmiş ocaklardan damar ve renk tutarlılığına göre blok, strip ve plaka temin ediyor, kalınlık ve kesim planını kendimiz çıkarıyoruz. Kendi tesisimizde ebatlama, yüzey işleme ve kenar işlemlerini yapıyor; taşı tek tek seleksiyondan geçirip paketliyor ve yurt içine sevk ediyoruz. Aynı hattı fason işlem için de çalıştırıyoruz: müşterinin gönderdiği stripi istenen ebat, yüzey ve kenarda işleyip teslim ediyoruz.",
+    "facts": {
+      "what": {
+        "label": "Ne yapıyoruz",
+        "value": "Ebatlama ve yüzey işleme"
+      },
+      "where": {
+        "label": "Neredeyiz",
+        "value": "Pamukkale, Denizli"
+      },
+      "model": {
+        "label": "Model",
+        "value": "Fason işlem + ebatlı ürün satışı"
+      },
+      "scale": {
+        "label": "Tesis",
+        "value": "38.000 m² kapalı alan"
+      }
+    },
+    "principlesEyebrow": "02 — ÇALIŞMA İLKELERİMİZ",
+    "principlesTitle": "Nasıl Çalışıyoruz",
+    "principles": {
+      "transparency": {
+        "title": "Şeffaflık",
+        "body": "Fiyat, ölçü toleransı ve teslim takvimi teklifte açıkça yazılır. Süreç boyunca işinizin hangi aşamada olduğunu bilerek ilerlersiniz."
+      },
+      "tolerance": {
+        "title": "Ölçü Disiplini",
+        "body": "±1 mm ölçü toleransı kabul kriterimizdir. Her parti ebat, kalınlık ve gönye açısından örneklemeyle ölçülür; kriteri karşılayan ürün sevkiyata çıkar."
+      },
+      "single": {
+        "title": "Tek Muhatap",
+        "body": "Teklif aşamasından sevkiyata kadar tek bir proje sorumlusuyla çalışırsınız. Tedarik, üretim ve sevkiyat arasındaki koordinasyonu biz yürütürüz."
+      },
+      "deadline": {
+        "title": "Termin",
+        "body": "Termin tarihini üretim kapasitesi ve sevkiyat planına göre veriyor, verdiğimiz tarihi takip ediyoruz. Siz de her aşamada işin nerede olduğunu bilerek planlama yapabiliyorsunuz."
+      }
+    },
+    "certEyebrow": "03 — SERTİFİKALAR",
+    "certTitle": "Belgelerimiz",
+    "certBody": "Aşağıdaki belgelerin tamamı güncel olarak mevcuttur. Belge kopyalarını teklif ekinde ya da talep üzerine paylaşıyoruz.",
+    "cert": {
+      "ce": {
+        "name": "CE Belgesi",
+        "body": "Doğal taş ürünlerinin Avrupa Birliği teknik mevzuatına uygunluğunu gösteren beyan. Ürünün yapı malzemesi standartlarını karşıladığını belgeler."
+      },
+      "iso9001": {
+        "name": "ISO 9001",
+        "body": "Kalite yönetim sistemi. Ölçü kontrolü, yüzey kontrolü ve kayıt tutma süreçlerimiz bu sisteme göre yürütülür."
+      },
+      "iso14001": {
+        "name": "ISO 14001",
+        "body": "Çevre yönetim sistemi. Kesim ve işleme atığı, su geri kazanımı ve toz yönetimi bu kapsamda takip edilir."
+      },
+      "tse": {
+        "name": "TSE",
+        "body": "Türk Standartları Enstitüsü belgesi. Yurt içi kamu ve büyük ölçekli özel projelerde aranır."
+      }
+    },
+    "certNo": "Belge no",
+    "certValid": "Geçerlilik",
+    "certOnRequest": "Talep üzerine paylaşılır",
+    "exportEyebrow": "04 — SEVKİYAT",
+    "exportTitle": "Nasıl Sevk Ediyoruz",
+    "exportBody": "Ebatlı ürünü ısıl işlem görmüş ahşap kasa ve palet üzerinde paketleyip tır ile Türkiye genelinde sevk ediyoruz. Yükleme planı, sevk evrakı ve nakliye organizasyonu bizde; alıcı tarafta sadece boşaltma kalır.",
+    "exportStats": {
+      "countries": {
+        "value": "Türkiye",
+        "label": "Sevkiyat Ağı"
+      },
+      "continents": {
+        "value": "Kasa & Palet",
+        "label": "Paketleme"
+      },
+      "container": {
+        "value": "Tır",
+        "label": "Araç"
+      }
+    },
+    "careerEyebrow": "— KARİYER",
+    "careerTitle": "Ekibe Katılmak İster Misiniz",
+    "careerBody": "Ebatlama ve yüzey işleme hatlarında deneyimli operatör, kalite kontrol ve sevkiyat planlama pozisyonları için başvuruları değerlendiriyoruz. Özgeçmişinizi e-posta ile iletebilirsiniz.",
+    "careerCta": "Özgeçmiş Gönder",
+    "ctaEyebrow": "— TANIŞALIM",
+    "ctaTitle": "Tesisi Görmeye Gelin",
+    "ctaBody": "Bir tedarikçiyi anlamanın en hızlı yolu hattı yerinde görmek. Randevu alın, size tesisi gezdirip numune ile gönderelim.",
+    "ctaPrimary": "Randevu Alın",
+    "ctaSecondary": "İletişime Geçin"
+  },
+  "project": {
+    "breadcrumbHome": "Ana Sayfa",
+    "breadcrumbProjects": "Projeler",
+    "aboutEyebrow": "01 — PROJE HAKKINDA",
+    "factType": "Proje tipi",
+    "factCity": "Konum",
+    "factYear": "Yıl",
+    "factArea": "Uygulama alanı",
+    "stonesEyebrow": "02 — KULLANILAN TAŞLAR",
+    "stonesTitle": "Bu Projede Kullanılan Taşlar",
+    "stonesBody": "Taşa tıklayarak teknik özelliklerini, mevcut ebatlarını ve yüzey seçeneklerini görebilirsiniz.",
+    "appEyebrow": "03 — UYGULAMA",
+    "appTitle": "Nerede Ne Kullanıldı",
+    "app": {
+      "floor": {
+        "label": "İç Zemin",
+        "value": "60×60 cm · Honlu"
+      },
+      "wall": {
+        "label": "Duvar Kaplama",
+        "value": "60×120 cm · Cilalı"
+      },
+      "bath": {
+        "label": "Banyo & Islak Hacim",
+        "value": "30×60 cm · Honlu"
+      },
+      "facade": {
+        "label": "Cephe",
+        "value": "Özel ebat · Eskitme"
+      }
+    },
+    "appNote": "Ebat ve yüzey bilgileri proje bazında değişir; buradaki değerler bu proje için uygulanan seçimdir.",
+    "galleryEyebrow": "04 — GALERİ",
+    "galleryTitle": "Proje Görselleri",
+    "galleryNote": "Görseller temsilidir; doğal taşta damar ve ton farkı olağandır.",
+    "similarEyebrow": "05 — BENZER PROJELER",
+    "similarTitle": "Benzer Projeler",
+    "notFound": "Proje bulunamadı",
+    "backToProjects": "Projelere dön",
+    "bodyFallback": "{city}’de tamamlanan bu {type} projesinde {area} uygulama alanında çalıştık. Taş tedariki, ebatlama ve yüzey işlemesi tarafımızdan yapıldı; paketleme ve sevkiyat da bize aitti."
+  },
+  "projectCopy": {
+    "termal-otel-denizli": {
+      "name": "Termal Otel Projesi",
+      "body": "Denizli’de bir termal otelin lobi, koridor ve ıslak hacimlerinde honlu traverten uygulandı. Termal tesislerde yüzeyin kaygan olmaması kritik olduğu için cilalı yerine honlu bitiş tercih edildi."
+    },
+    "sahil-rezidansi-izmir": {
+      "name": "Sahil Rezidansı",
+      "body": "İzmir’de deniz kıyısına yakın bir rezidansta iç zemin ve teras kaplaması. Tuzlu havaya dayanım için su emme oranı düşük partiler seçildi."
+    },
+    "ofis-kulesi-istanbul": {
+      "name": "Ofis Kulesi",
+      "body": "İstanbul’da bir ofis kulesinin giriş lobisi ve asansör holleri. Beyaz mermer zemin ile siyah mermer bordür kombinasyonu uygulandı."
+    },
+    "butik-otel-mugla": {
+      "name": "Butik Otel Banyoları",
+      "body": "Muğla’da bir butik otelin banyo ve spa alanları. Oniks, arkadan aydınlatmalı duvar panelleri olarak kullanıldı."
+    },
+    "villa-bodrum": {
+      "name": "Villa Projesi",
+      "body": "Bodrum’da özel bir villada havuz çevresi ve iç zemin. Havuz çevresinde eskitme, iç mekânda honlu bitiş."
+    },
+    "kultur-merkezi-ankara": {
+      "name": "Kültür Merkezi",
+      "body": "Ankara’da bir kültür merkezinin fuaye ve merdiven uygulaması. Yüksek yoğunluklu yaya trafiği nedeniyle aşınma direnci yüksek partiler seçildi."
+    }
+  },
+  "contact": {
+    "eyebrow": "İLETİŞİM",
+    "title": "BİZE ULAŞIN",
+    "lede": "Teklif, numune ya da fason işleme talebiniz için formu doldurun; uzman ekibimiz 48 saat içinde dönüş yapsın. Acele işlerde telefon en hızlısı.",
+    "imageAlt": "Tesis dış görünüm",
+    "meta": "PAZARTESİ – CUMA · 08:00 – 17:00",
+    "channels": {
+      "phone": {
+        "label": "Telefon",
+        "value": "+90 542 660 80 85",
+        "note": "Hafta içi 08:00 – 17:00"
+      },
+      "email": {
+        "label": "E-posta",
+        "value": "info{'@'}mekmer.com",
+        "note": "48 saat içinde yanıt"
+      },
+      "address": {
+        "label": "Adres",
+        "value": "Akhan, Cafer Sadık Abalıoğlu Blv. No: 119",
+        "note": "20180 Pamukkale / Denizli"
+      }
+    },
+    "formEyebrow": "01 — FORM",
+    "formTitle": "Talebinizi İletin",
+    "form": {
+      "name": "Ad Soyad",
+      "company": "Firma",
+      "email": "E-posta",
+      "phone": "Telefon",
+      "location": "Ülke / Şehir",
+      "subject": "Konu",
+      "subjectPlaceholder": "Seçiniz",
+      "stone": "İlgilendiğiniz taş",
+      "stonePlaceholder": "Belirtmek isterseniz",
+      "message": "Mesajınız",
+      "messageHint": "Metrekare, ebat ve yüzey tercihinizi yazarsanız daha hızlı ve net teklif verebiliriz.",
+      "optional": "opsiyonel",
+      "consent": "Kişisel verilerimin talebimi yanıtlamak amacıyla işlenmesine onay veriyorum.",
+      "consentLink": "Aydınlatma Metni",
+      "submit": "Gönder",
+      "sending": "Gönderiliyor…",
+      "honeypotLabel": "Bu alanı boş bırakın"
+    },
+    "subjects": {
+      "quote": "Teklif talebi",
+      "sample": "Numune talebi",
+      "contract": "Fason işleme",
+      "visit": "Tesis ziyareti",
+      "career": "Kariyer",
+      "other": "Diğer"
+    },
+    "errors": {
+      "required": "Bu alan zorunlu.",
+      "email": "Geçerli bir e-posta adresi girin.",
+      "invalid": "Geçersiz seçim.",
+      "network": "Bağlantı kurulamadı. İnternetinizi kontrol edip tekrar deneyin.",
+      "ratelimit": "Çok fazla deneme yaptınız. Lütfen 15 dakika sonra tekrar deneyin.",
+      "unconfigured": "Form şu an devre dışı. Lütfen bize doğrudan e-posta ya da telefonla ulaşın.",
+      "server": "Bir hata oluştu. Lütfen telefonla ulaşın."
+    },
+    "success": {
+      "title": "Talebiniz alındı",
+      "body": "En kısa sürede, en geç 48 saat içinde dönüş yapacağız. Acil bir durum varsa +90 542 660 80 85 numarasından ulaşabilirsiniz.",
+      "again": "Yeni mesaj gönder"
+    },
+    "deptEyebrow": "02 — MUHATAPLAR",
+    "deptTitle": "Doğrudan Kime Yazabilirsiniz",
+    "deptBody": "Konunuz netse ilgili birime doğrudan yazmak en hızlısı.",
+    "dept": {
+      "sales": {
+        "title": "Satış ve Teklif",
+        "body": "Yurt içi satış, fiyat teklifi ve ebat/yüzey danışmanlığı."
+      },
+      "export": {
+        "title": "Sevkiyat ve Lojistik",
+        "body": "Yükleme planı, nakliye organizasyonu ve teslim takibi."
+      },
+      "sample": {
+        "title": "Numune",
+        "body": "Numune talebi ve kargo takibi. Numune ücretsiz, kargo bize ait."
+      }
+    },
+    "mapEyebrow": "03 — KONUM",
+    "mapTitle": "Tesisimiz",
+    "mapBody": "Pamukkale, Denizli’deyiz. Ziyaret öncesi randevu almanız iyi olur; hattı çalışırken gezdirmek daha anlamlı oluyor.",
+    "directions": "Yol Tarifi Al",
+    "mapFrameTitle": "MEKMER tesis konumu haritası",
+    "mapUnverified": "Haritadaki işaret yaklaşık konumu gösterir."
+  },
+  "privacy": {
+    "eyebrow": "KVKK",
+    "title": "AYDINLATMA METNİ",
+    "lede": "6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında, web sitemizdeki iletişim formu aracılığıyla ilettiğiniz kişisel verilerin nasıl işlendiğine dair bilgilendirme.",
+    "updated": "Son güncelleme: Kasım 2026",
+    "sections": [
+      {
+        "title": "Veri Sorumlusu",
+        "body": "Veri sorumlusu, Akhan, Cafer Sadık Abalıoğlu Blv. No: 119, 20180 Pamukkale / Denizli adresinde faaliyet gösteren MEKMER’dır. Başvurularınızı info{'@'}mekmer.com adresine ya da +90 542 660 80 85 numarasına iletebilirsiniz."
+      },
+      {
+        "title": "İşlenen Kişisel Veriler",
+        "body": "İletişim formu üzerinden yalnızca sizin girdiğiniz veriler işlenir: ad soyad ve e-posta adresi (zorunlu); firma adı, telefon numarası, ülke/şehir bilgisi, talep konusu, ilgilendiğiniz taş ve mesaj metni (isteğe bağlı). Teknik olarak ayrıca gönderim anındaki IP adresiniz ve gönderim zamanı kaydedilir."
+      },
+      {
+        "title": "İşleme Amacı",
+        "body": "Verileriniz yalnızca talebinizi yanıtlamak, teklif veya numune göndermek ve bu sürecin takibini yapmak amacıyla işlenir. IP adresi ve gönderim zamanı, formun otomatik yazılımlar tarafından kötüye kullanılmasını engellemek (spam ve hız sınırı) amacıyla tutulur. Verileriniz pazarlama amacıyla kullanılmaz ve üçüncü taraflara satılmaz."
+      },
+      {
+        "title": "Hukuki Sebep",
+        "body": "İşleme, KVKK m.5/2-c uyarınca sözleşmenin kurulması veya ifasıyla doğrudan ilgili olması ve m.5/2-f uyarınca veri sorumlusunun meşru menfaati hukuki sebeplerine dayanır. Formdaki açık onay kutusu, talebinizin yanıtlanması için verdiğiniz rızayı belgeler."
+      },
+      {
+        "title": "Aktarım",
+        "body": "Form gönderimleri, şirketin kendi e-posta altyapısı üzerinden ilgili birime iletilir. Talebiniz bir ocak ya da anlaşmalı kesim tesisiyle koordinasyon gerektiriyorsa yalnızca işin yürütülmesi için gereken asgari bilgi paylaşılır; iletişim bilgileriniz bu kapsamda paylaşılmaz. Kullanılan e-posta sağlayıcısının sunucuları yurt dışında bulunuyorsa bu durum yurt dışı aktarım sayılır ve açık rızanıza tabidir."
+      },
+      {
+        "title": "Saklama Süresi",
+        "body": "Form üzerinden ilettiğiniz veriler, talebinizin sonuçlanmasından itibaren ticari ilişki kurulmadıysa en fazla 2 yıl, ticari ilişki kurulduysa ilgili mevzuatta öngörülen yasal saklama süreleri boyunca saklanır. Süre sonunda silinir veya anonim hâle getirilir."
+      },
+      {
+        "title": "Haklarınız",
+        "body": "KVKK m.11 uyarınca; kişisel verilerinizin işlenip işlenmediğini öğrenme, işlenmişse buna ilişkin bilgi talep etme, işleme amacını öğrenme, yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme, eksik veya yanlış işlenmişse düzeltilmesini isteme, silinmesini veya yok edilmesini isteme ve işlemenin hukuka aykırı olması nedeniyle zarara uğramanız hâlinde zararın giderilmesini talep etme haklarına sahipsiniz."
+      },
+      {
+        "title": "Başvuru",
+        "body": "Haklarınızı kullanmak için yazılı olarak yukarıdaki adrese ya da info{'@'}mekmer.com adresine başvurabilirsiniz. Başvurunuz en kısa sürede ve en geç 30 gün içinde ücretsiz olarak sonuçlandırılır."
+      },
+      {
+        "title": "Çerezler",
+        "body": "Bu site pazarlama veya takip çerezi kullanmamaktadır. Dil tercihiniz, yalnızca siteyi seçtiğiniz dilde göstermek için tarayıcınızda bir çerezde tutulur. İletişim sayfasındaki harita OpenStreetMap üzerinden gömülüdür."
+      }
+    ]
+  }
+}

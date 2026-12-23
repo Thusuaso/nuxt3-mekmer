@@ -1,0 +1,30 @@
+{
+  "name": "Ürünün görünen adı",
+  "desc": "Ürün detay sayfasında çıkacak açıklama. 2-4 cümle yeter. Boş bırakırsan genel bir metin gösterilir, sayfa kırılmaz.",
+  "images": [
+    "https://ornek.com/foto-1.jpg",
+    "https://ornek.com/foto-2.jpg",
+    "https://ornek.com/foto-3.jpg"
+  ],
+  "color": "bej",
+  "finish": "honed",
+  "maxSize": "305×160 cm",
+  "stock": "instock",
+  "region": "Denizli",
+  "order": 1,
+  "finishes": [
+    "polished",
+    "honed",
+    "brushed",
+    "split",
+    "filled",
+    "unfilled"
+  ],
+  "edges": [
+    "tumbled",
+    "straight",
+    "chipped",
+    "beveled",
+    "bullnose"
+  ]
+}

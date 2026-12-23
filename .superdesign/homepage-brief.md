@@ -1,0 +1,35 @@
+Design the HOMEPAGE (Ana Sayfa) plus the global NAVBAR and FOOTER for MEKMER, a Turkish marble & natural stone factory that owns its own quarries, runs a cutting/processing plant and exports worldwide. One single self-contained HTML file: inline <style> + inline vanilla JS, no framework, no build step. Desktop-first, fully responsive down to 390px. ALL visible copy in Turkish (realistic marble-industry copy, absolutely no Lorem Ipsum and no English placeholder text).
+
+VISUAL DIRECTION: "Cinematic Industrial Premium" exactly as specified in the attached design system — near-black #070707 base, massive uppercase Archivo display type, Inter body, JetBrains Mono technical labels, 1px hairline borders instead of shadows, and warm travertine bronze (#D9A868 → #8E6531) as the single accent chroma. Stone photography is the hero of the page.
+
+PAGE STRUCTURE, top to bottom:
+
+1. NAVBAR — fixed, full width, transparent at top and turning to blurred glass (rgba(7,7,7,0.72) + backdrop-filter blur 14px + hairline bottom border, height 88px shrinking to 68px) once scrolled past 80px. Left: a small bronze square mark + wordmark MEKMER in Archivo 800 with 0.2em tracking. Center: Ana Sayfa · Ürünler · Üretim · Ocaklarımız · Kurumsal · Projeler · İletişim, each with a bronze underline that grows from the left on hover. "Ürünler" opens a glass mega-dropdown: a 3-column grid of stone families (Beyaz Mermerler, Bej & Traverten, Gri & Antrasit, Ekzotik Mermerler, Oniks, Granit) each with a thumbnail and a one-line mono spec. Right: a TR/EN switcher (mono type, active item in bronze) and the primary pill CTA "TEKLİF AL" with a trailing arrow that slides right on hover. Mobile: hamburger that opens a full-screen overlay panel whose links stagger in from the bottom 40ms apart.
+
+2. HERO — 100vh, full-bleed macro photograph of white marble veining with a dark bottom-up scrim. Mono eyebrow "EST. 1992 — DENİZLİ, TÜRKİYE". h1 in three mask-revealed lines: "TAŞI / ÜRETİME / DÖNÜŞTÜRÜYORUZ". A short Turkish lede paragraph about owning the quarry, processing in-house and shipping worldwide. Two CTAs: primary "ÜRÜN KATALOĞU" + secondary "FABRİKAYI GEZİN". Bottom edge of the hero carries a hairline row of four mono stats (Yıllık kapasite · Ocak sayısı · İhracat ülkesi · Kapalı alan). A small scroll-cue at the bottom center that gently loops.
+
+3. TRUST / CERTIFICATE MARQUEE — a slim hairline-bordered band with an infinitely scrolling row of certificate and reference marks (CE, ISO 9001, ISO 14001, TSE, Marble Association) that pauses on hover.
+
+4. ÜRETİM KABİLİYETİ (eyebrow "01 — ÜRETİM KABİLİYETİ") — asymmetric split: left is a sticky text column with the section h2 and body copy about the integrated production chain; right is a column of three hairline cards: Blok Kesim (ST/Gang saw), Plaka Hattı (ebatlama + reçine), Yüzey İşleme (polisaj, honlama, patinato, eskitme). Each card carries a mono spec row with real-sounding figures.
+
+5. ÜRÜN AİLELERİ (eyebrow "02 — ÜRÜN AİLELERİ") — a bento grid of six stone family cards, first one spanning two columns, each with grayscale-to-color stone imagery, Turkish name, and a mono row showing finish and slab size. Cards lift 4px with a brightening hairline on hover.
+
+6. ÜRETİM SÜRECİ (eyebrow "03 — ÜRETİM SÜRECİ") — a five-step horizontal timeline (Ocak · Blok Seçimi · Kesim · Yüzey İşleme · Paketleme & Sevkiyat) connected by a hairline that draws itself left to right when the section scrolls into view. Stacks vertically on mobile.
+
+7. OCAK & FABRİKA (eyebrow "04 — OCAK & FABRİKA") — a sticky, pinned showcase where two large stone/industrial photographs cross-fade as the visitor scrolls through the section, with an overlaid caption pair (the quarry, then the plant).
+
+8. SAYILARLA MEKMER — a hairline-divided row of four oversized tabular numbers that count up from zero when scrolled into view (ör. 180.000 m² yıllık plaka üretimi, 42 ihracat ülkesi, 3 kendi ocağımız, 31 yıl tecrübe).
+
+9. PROJELER / REFERANSLAR (eyebrow "05 — REFERANSLAR") — three editorial project cards (a hotel, an airport terminal, a residence) with image, Turkish project name, city, and the stone used.
+
+10. KAPANIŞ CTA — a full-width inverted band on marble off-white #F4F1EC with dark text, a short Turkish line inviting a quote, and two buttons ("TEKLİF ALIN", "NUMUNE İSTEYİN"). This is the one light section on the page.
+
+11. FOOTER — dark #0C0C0D with a hairline top border. First an oversized outlined MEKMER masthead (transparent fill, 1px white text-stroke, clamp(4rem,16vw,14rem)). Then a 4-column mono-headed link grid (Ürünler / Kurumsal / Üretim / İletişim), a contact block with the factory address in Pamukkale, Denizli, the working-hours line (open/closed status plus closing time), phone, export e-mail and a pill newsletter input with a bronze arrow submit. Bottom bar: © 2026 Mekmer, KVKK and Çerez Politikası links, the certificate badge strip, and four hairline-circle social icons that turn bronze on hover.
+
+MOTION — implement all ten patterns from the design system's Motion section: IntersectionObserver scroll reveals with 80ms stagger, per-line mask reveals on every heading, the 1600ms hero image scale-in, rAF-throttled hero parallax, left-to-right hairline draws, slow inverse Ken Burns plus grayscale lift on image hover, counting stats, the infinite marquee, the pinned cross-fade section, and a lagging bronze cursor dot that expands over product cards on pointer-fine devices. Use the design system's easing tokens and durations. Wrap every animation in @media (prefers-reduced-motion: no-preference) so reduced-motion visitors see the final state immediately.
+
+IMAGES — use real https://images.unsplash.com/ marble, stone-quarry and industrial photographs as placeholders. CRITICAL: every single <img> must also carry a data-img attribute naming the final file the client will later drop in, using exactly these names: hero-fabrika-genel.jpg, uretim-blok-kesim.jpg, uretim-plaka-hatti.jpg, uretim-yuzey-isleme.jpg, urun-beyaz-mermer.jpg, urun-bej-traverten.jpg, urun-gri-antrasit.jpg, urun-ekzotik-mermer.jpg, urun-oniks.jpg, urun-granit.jpg, ocak-genel-gorunum.jpg, fabrika-ic-mekan.jpg, proje-otel.jpg, proje-havalimani.jpg, proje-rezidans.jpg, and for the six mega-dropdown thumbnails nav-urun-beyaz.jpg, nav-urun-bej.jpg, nav-urun-gri.jpg, nav-urun-ekzotik.jpg, nav-urun-oniks.jpg, nav-urun-granit.jpg. All images except the hero get loading="lazy", and every one gets a descriptive Turkish alt.
+
+ACCESSIBILITY — semantic header/nav/main/section/footer landmarks, exactly one h1, WCAG AA text contrast throughout, and visible bronze focus rings on every interactive element.
+
+Use ONLY the fonts, colors, spacing, and component styles defined in the design system. Do not introduce any fonts, colors, or visual styles not in the design system. Keep Archivo for display, Inter for body, JetBrains Mono for technical labels; keep the near-black neutral palette with bronze as the sole accent; no blue, purple, cyan, pink or neon anywhere; depth from hairline borders and backdrop blur, not drop shadows.
