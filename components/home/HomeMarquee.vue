@@ -3,8 +3,13 @@ import { marqueeItems } from '~/data/site'
 
 const { t } = useI18n()
 
-/** Kesintisiz döngü için liste iki kez basılır, animasyon -%50'ye kayar. */
-const loop = [...marqueeItems, ...marqueeItems]
+/**
+ * Kesintisiz döngü için liste iki kez basılır, animasyon -%50'ye kayar.
+ * Az öğe varken yarısı geniş ekranı doldursun diye önce en az 12 öğeye çoğaltılır.
+ */
+const repeat = Math.max(1, Math.ceil(12 / marqueeItems.length))
+const half = Array.from({ length: repeat }, () => marqueeItems).flat()
+const loop = [...half, ...half]
 </script>
 
 <template>

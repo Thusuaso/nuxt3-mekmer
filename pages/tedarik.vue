@@ -18,10 +18,10 @@ const { src } = useImage()
 const regions = getSupplyRegions()
 
 useSeoMeta({
-  title: () => t('supply.title'),
-  description: () => t('supply.lede'),
-  ogTitle: () => `${t('supply.title')} — ${t('brand.name')}`,
-  ogDescription: () => t('supply.lede'),
+  title: () => t('seo.supply'),
+  description: () => t('seo.supplyDesc'),
+  ogTitle: () => `${t('seo.supply')} — ${t('brand.name')}`,
+  ogDescription: () => t('seo.supplyDesc'),
 })
 </script>
 

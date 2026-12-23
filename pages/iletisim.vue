@@ -20,10 +20,10 @@ const mapSrc = computed(() => {
 })
 
 useSeoMeta({
-  title: () => t('contact.title'),
-  description: () => t('contact.lede'),
-  ogTitle: () => `${t('contact.title')} — ${t('brand.name')}`,
-  ogDescription: () => t('contact.lede'),
+  title: () => t('seo.contact'),
+  description: () => t('seo.contactDesc'),
+  ogTitle: () => `${t('seo.contact')} — ${t('brand.name')}`,
+  ogDescription: () => t('seo.contactDesc'),
 })
 </script>
 

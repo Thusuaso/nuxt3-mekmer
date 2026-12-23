@@ -3,6 +3,18 @@
     "name": "MEKMER",
     "tagline": "Marble & Natural Stone Factory"
   },
+  "seo": {
+    "catalog": "Turkish Travertine Collection",
+    "production": "Travertine Finishing & Cut-to-Size Production",
+    "supply": "Natural Stone Sourcing from Turkish Quarries",
+    "corporate": "About Us — Natural Stone Company in Denizli",
+    "contact": "Contact & Quotation",
+    "catalogDesc": "Browse {count} Turkish travertine stones in polished, honed, brushed, split, filled and unfilled finishes, cut to project size at our plant in Denizli.",
+    "productionDesc": "Cut-to-size production, surface finishing and edge work for travertine and natural stone at our own plant in Denizli, plus contract processing.",
+    "supplyDesc": "We source natural stone from selected quarries across Türkiye and choose the vein each project needs from the quarry that yields it.",
+    "corporateDesc": "MEKMER is a natural stone processing and sales company in Pamukkale, Denizli, sizing and finishing stone at its own plant and shipping worldwide.",
+    "contactDesc": "Ask MEKMER for a quotation, a sample or contract processing. Our team in Denizli, Türkiye replies within 48 hours."
+  },
   "meta": {
     "title": "MEKMER — Marble & Natural Stone Factory",
     "description": "Sizing, surface finishing and edge work at our own plant: finished natural stone shipped worldwide, plus contract processing. Pamukkale, Denizli, Türkiye."
@@ -766,7 +778,7 @@
     "certNo": "Certificate no.",
     "certValid": "Valid until",
     "certOnRequest": "Shared on request",
-    "exportEyebrow": "04 — SHIPPING",
+    "exportEyebrow": "SHIPPING",
     "exportTitle": "How We Ship",
     "exportBody": "Finished product is packed on heat-treated wooden crates and pallets and shipped by truck, or by container on vessel. The loading plan, dispatch and customs paperwork and transport arrangements are ours; only unloading is left to the buyer.",
     "exportStats": {

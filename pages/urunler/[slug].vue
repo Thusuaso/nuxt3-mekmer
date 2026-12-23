@@ -108,11 +108,42 @@ const similar = computed(() => {
 /** ana sayfadaki referanslardan ilk ikisi */
 const refProjects = computed(() => projects.slice(0, 2))
 
+/** arama sonucunda kesilmesin: tam cümlelerle en fazla ~160 karakter */
+const metaDescription = computed(() => {
+  let out = ''
+  for (const s of description.value.split(/(?<=[.!?])\s+/)) {
+    if (out && out.length + s.length + 1 > 160) break
+    out = out ? `${out} ${s}` : s
+  }
+  return out
+})
+
+const absolute = (path: string) => (path.startsWith('/') ? siteUrl + path : path)
+
+useHead(() => ({
+  script: [
+    {
+      type: 'application/ld+json',
+      innerHTML: JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteUrl}/` },
+          { '@type': 'ListItem', position: 2, name: 'Products', item: `${siteUrl}/urunler` },
+          { '@type': 'ListItem', position: 3, name: item.value.name },
+        ],
+      }),
+    },
+  ],
+}))
+
 useSeoMeta({
   title: () => item.value.name,
-  description: () => description.value,
+  description: () => metaDescription.value,
+  ogImage: () => absolute(item.value.images[0] ?? '/og-mekmer.jpg'),
+  ogImageAlt: () => item.value.name,
   ogTitle: () => `${item.value.name} — ${t('brand.name')}`,
-  ogDescription: () => description.value,
+  ogDescription: () => metaDescription.value,
 })
 </script>
 

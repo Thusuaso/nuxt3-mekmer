@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { certificates, footerColumns, socials } from '~/data/site'
+import { certificates, footerColumns, showCertificates, socials } from '~/data/site'
 
 const { t } = useI18n()
 const localePath = useLocalePath()
@@ -107,7 +107,7 @@ const hoursDetail = computed(() => {
           </NuxtLink>
         </div>
 
-        <div class="certs">
+        <div v-if="showCertificates" class="certs">
           <span v-for="cert in certificates" :key="cert" class="cert-badge">
             <iconify-icon icon="lucide:check" />{{ cert }}
           </span>

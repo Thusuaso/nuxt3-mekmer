@@ -6,6 +6,7 @@ import {
   corporateHeaderImage,
   corporateTeamImage,
   exportStats,
+  showCertificates,
 } from '~/data/site'
 
 const { t } = useI18n()
@@ -18,10 +19,10 @@ const careerMail = computed(
 )
 
 useSeoMeta({
-  title: () => t('corporate.title'),
-  description: () => t('corporate.lede'),
-  ogTitle: () => `${t('corporate.title')} — ${t('brand.name')}`,
-  ogDescription: () => t('corporate.lede'),
+  title: () => t('seo.corporate'),
+  description: () => t('seo.corporateDesc'),
+  ogTitle: () => `${t('seo.corporate')} — ${t('brand.name')}`,
+  ogDescription: () => t('seo.corporateDesc'),
 })
 </script>
 
@@ -86,7 +87,7 @@ useSeoMeta({
     </section>
 
     <!-- ── 03 sertifikalar ────────────────────────────────────── -->
-    <section id="sertifikalar" class="cert-section">
+    <section v-if="showCertificates" id="sertifikalar" class="cert-section">
       <div class="cont">
         <div class="rev">
           <div class="eyebrow">
@@ -132,7 +133,7 @@ useSeoMeta({
       <div class="cont export-split">
         <div class="e-text rev">
           <div class="eyebrow">
-            <span class="mono">{{ t('corporate.exportEyebrow') }}</span>
+            <span class="mono">{{ `${showCertificates ? '04' : '03'} — ${t('corporate.exportEyebrow')}` }}</span>
             <span class="line" />
           </div>
 

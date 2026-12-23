@@ -34,6 +34,12 @@ export interface MediaItem {
  */
 export const showProjects: boolean = false
 
+/**
+ * Sertifika bilgileri (kayan şerit, footer rozetleri ve linki, Kurumsal'daki
+ * bölüm). Belgeler hazır olunca `true` yap, hepsi geri gelir.
+ */
+export const showCertificates: boolean = false
+
 const allNavLinks = [
   { id: 'home', to: '/' },
   { id: 'products', to: '/urunler', hasMega: true },
@@ -200,14 +206,20 @@ export const projects: MediaItem[] = [
 
 /* ── sertifika şeridi (marquee) ─────────────────────────────── */
 
-export const marqueeItems = [
+const CERTIFICATE_IDS: readonly string[] = ['ce', 'iso9001', 'iso14001', 'tse']
+
+const allMarqueeItems: { id: string; icon?: string }[] = [
   { id: 'ce', icon: 'lucide:badge-check' },
   { id: 'iso9001' },
   { id: 'iso14001' },
   { id: 'tse' },
   { id: 'birlik' },
   { id: 'export', icon: 'lucide:truck' },
-] as const
+]
+
+export const marqueeItems = allMarqueeItems.filter(
+  (item) => showCertificates || !CERTIFICATE_IDS.includes(item.id),
+)
 
 /* ── footer ─────────────────────────────────────────────────── */
 
@@ -229,7 +241,11 @@ export const footerColumns = [
       { id: 'certificates', to: '/kurumsal#sertifikalar' },
       { id: 'projects', to: '/projeler' },
       { id: 'career', to: '/kurumsal#kariyer' },
-    ].filter((link) => link.id !== 'projects' || showProjects),
+    ].filter(
+      (link) =>
+        (link.id !== 'projects' || showProjects) &&
+        (link.id !== 'certificates' || showCertificates),
+    ),
   },
   {
     id: 'production',

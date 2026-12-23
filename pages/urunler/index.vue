@@ -92,10 +92,10 @@ const filtered = computed(() => {
 })
 
 useSeoMeta({
-  title: () => t('catalog.title'),
-  description: () => t('catalog.lede'),
-  ogTitle: () => `${t('catalog.title')} — ${t('brand.name')}`,
-  ogDescription: () => t('catalog.lede'),
+  title: () => t('seo.catalog'),
+  description: () => t('seo.catalogDesc', { count: products.length }),
+  ogTitle: () => `${t('seo.catalog')} — ${t('brand.name')}`,
+  ogDescription: () => t('seo.catalogDesc', { count: products.length }),
 })
 </script>
 

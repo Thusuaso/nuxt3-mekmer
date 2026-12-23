@@ -29,6 +29,8 @@ export default defineNuxtConfig({
   },
 
   i18n: {
+    // canonical ve og:url adreslerinin tam (https://…) yazılması için
+    baseUrl: 'https://www.mekmer.com',
     // Site tek dilli: İngilizce. tr.json dosyası arşiv olarak duruyor,
     // yeniden iki dile dönmek istenirse buraya locales listesine eklenir.
     strategy: 'no_prefix',

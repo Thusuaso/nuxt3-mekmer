@@ -14,10 +14,10 @@ const localePath = useLocalePath()
 const { src } = useImage()
 
 useSeoMeta({
-  title: () => t('production.title'),
-  description: () => t('production.lede'),
-  ogTitle: () => `${t('production.title')} — ${t('brand.name')}`,
-  ogDescription: () => t('production.lede'),
+  title: () => t('seo.production'),
+  description: () => t('seo.productionDesc'),
+  ogTitle: () => `${t('seo.production')} — ${t('brand.name')}`,
+  ogDescription: () => t('seo.productionDesc'),
 })
 </script>
 
