@@ -7,7 +7,7 @@ const { src } = useImage()
 </script>
 
 <template>
-  <section id="urunler" class="products">
+  <section id="products" class="products">
     <div class="cont">
       <div class="rev">
         <div class="eyebrow">
@@ -22,7 +22,7 @@ const { src } = useImage()
         <NuxtLink
           v-for="family in productFamilies"
           :key="family.id"
-          :to="localePath({ path: '/urunler', query: { type: family.id } })"
+          :to="localePath({ path: '/products', query: { type: toQueryValue(family.id) } })"
           class="bento-card rev prod"
           :class="{ wide: family.wide }"
         >

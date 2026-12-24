@@ -75,7 +75,7 @@ onBeforeUnmount(() => {
 
         <div class="nav-right">
 
-          <NuxtLink :to="localePath('/iletisim')" class="btn btn-pri nav-cta">
+          <NuxtLink :to="localePath('/contact')" class="btn btn-pri nav-cta">
             {{ t('nav.cta') }}
             <span class="arw" aria-hidden="true">→</span>
           </NuxtLink>
@@ -103,7 +103,7 @@ onBeforeUnmount(() => {
           <NuxtLink
             v-for="family in productFamilies"
             :key="family.id"
-            :to="localePath({ path: '/urunler', query: { type: family.id } })"
+            :to="localePath({ path: '/products', query: { type: toQueryValue(family.id) } })"
             class="mega-item"
           >
             <div class="thumb">

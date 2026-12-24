@@ -20,7 +20,7 @@ const specLine = computed(() =>
 <template>
   <!-- .prod → bronz imleç noktası bu kartların üstünde büyür -->
   <NuxtLink
-    :to="localePath(`/urunler/${product.slug}`)"
+    :to="localePath(`/products/${product.slug}`)"
     class="p-card rev prod"
     :aria-label="`${product.name} — ${t('catalog.detailLink')}`"
   >

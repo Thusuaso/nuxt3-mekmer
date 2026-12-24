@@ -77,7 +77,7 @@ useSeoMeta({
             {{ t('project.breadcrumbHome') }}
           </NuxtLink>
           <span class="mono sep" aria-hidden="true">/</span>
-          <NuxtLink :to="localePath('/projeler')" class="mono">
+          <NuxtLink :to="localePath('/projects')" class="mono">
             {{ t('project.breadcrumbProjects') }}
           </NuxtLink>
         </nav>

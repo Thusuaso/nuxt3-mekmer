@@ -76,11 +76,11 @@ const parallax = computed(() =>
       <p class="hero-lede rev" :class="{ in: revealed }">{{ t('hero.lede') }}</p>
 
       <div class="hero-ctas rev" :class="{ in: revealed }" style="transition-delay: 80ms">
-        <NuxtLink :to="localePath('/urunler')" class="btn btn-pri">
+        <NuxtLink :to="localePath('/products')" class="btn btn-pri">
           {{ t('hero.ctaPrimary') }}
           <span class="arw" aria-hidden="true">→</span>
         </NuxtLink>
-        <NuxtLink :to="localePath('/uretim')" class="btn btn-sec">
+        <NuxtLink :to="localePath('/production')" class="btn btn-sec">
           {{ t('hero.ctaSecondary') }}
           <span class="arw" aria-hidden="true">→</span>
         </NuxtLink>

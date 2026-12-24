@@ -89,7 +89,7 @@ useSeoMeta({
               <NuxtLink
                 v-for="item in group.items"
                 :key="item.slug"
-                :to="localePath(`/urunler/${item.slug}`)"
+                :to="localePath(`/products/${item.slug}`)"
                 class="stone-chip"
               >
                 <span class="s-thumb">
@@ -169,11 +169,11 @@ useSeoMeta({
         <p class="s-body">{{ t('supply.ctaBody') }}</p>
 
         <div class="s-btns">
-          <NuxtLink :to="localePath('/iletisim')" class="btn btn-pri">
+          <NuxtLink :to="localePath('/contact')" class="btn btn-pri">
             {{ t('supply.ctaPrimary') }}
             <span class="arw" aria-hidden="true">→</span>
           </NuxtLink>
-          <NuxtLink :to="localePath('/urunler')" class="btn btn-sec">
+          <NuxtLink :to="localePath('/products')" class="btn btn-sec">
             {{ t('supply.ctaSecondary') }}
             <span class="arw" aria-hidden="true">→</span>
           </NuxtLink>

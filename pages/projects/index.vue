@@ -28,7 +28,7 @@ const chipLabel = (value: string) =>
     ? (countries.find((c) => c.id === value)?.label ?? value)
     : t(`projects.types.${value}`)
 
-const queryKey = hasSelections ? 'ulke' : 'tip'
+const queryKey = hasSelections ? 'country' : 'type'
 
 const selected = computed(() => {
   const raw = route.query[queryKey]
@@ -148,11 +148,11 @@ useSeoMeta({
         <p class="body-lg cta-body">{{ t('projects.cta.body') }}</p>
 
         <div class="cta-btns">
-          <NuxtLink :to="localePath('/iletisim')" class="btn btn-pri">
+          <NuxtLink :to="localePath('/contact')" class="btn btn-pri">
             {{ t('projects.cta.primary') }}
             <span class="arw" aria-hidden="true">→</span>
           </NuxtLink>
-          <NuxtLink :to="localePath('/urunler')" class="btn btn-sec">
+          <NuxtLink :to="localePath('/products')" class="btn btn-sec">
             {{ t('projects.cta.secondary') }}
             <span class="arw" aria-hidden="true">→</span>
           </NuxtLink>

@@ -17,7 +17,7 @@ const localePath = useLocalePath()
 <template>
   <!-- .prod → bronz imleç noktası bu kartların üstünde büyür -->
   <NuxtLink
-    :to="localePath(`/projeler/${selection.country}/${selection.slug}`)"
+    :to="localePath(`/projects/${selection.country}/${selection.slug}`)"
     class="s-card rev prod"
     :aria-label="`${selection.label} — ${selection.countryLabel}`"
   >

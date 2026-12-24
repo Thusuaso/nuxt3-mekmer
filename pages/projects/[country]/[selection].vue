@@ -2,7 +2,7 @@
 import { getCountrySelections, getSelection } from '~/data/selections'
 
 /**
- * Seleksiyon galerisi — /projeler/<ulke>/<seleksiyon>
+ * Seleksiyon galerisi — /projects/<ulke>/<seleksiyon>
  *
  * İçerik tamamen public/images/projeler/<ulke>/<seleksiyon>/ klasöründen
  * geliyor. Başlık/açıklama metni yok: ad klasör adından türüyor, sayfanın
@@ -14,8 +14,8 @@ const { t } = useI18n()
 const localePath = useLocalePath()
 const route = useRoute()
 
-const country = computed(() => String(route.params.ulke))
-const secim = computed(() => String(route.params.secim))
+const country = computed(() => String(route.params.country))
+const secim = computed(() => String(route.params.selection))
 
 const selection = computed(() => getSelection(country.value, secim.value))
 
@@ -62,12 +62,12 @@ useSeoMeta({
           {{ t('project.breadcrumbHome') }}
         </NuxtLink>
         <span class="mono sep" aria-hidden="true">/</span>
-        <NuxtLink :to="localePath('/projeler')" class="mono">
+        <NuxtLink :to="localePath('/projects')" class="mono">
           {{ t('nav.projects') }}
         </NuxtLink>
         <span class="mono sep" aria-hidden="true">/</span>
         <NuxtLink
-          :to="localePath({ path: '/projeler', query: { ulke: item.country } })"
+          :to="localePath({ path: '/projects', query: { country: item.country } })"
           class="mono"
         >
           {{ item.countryLabel }}
@@ -143,11 +143,11 @@ useSeoMeta({
         <p class="body-lg cta-body">{{ t('projects.cta.body') }}</p>
 
         <div class="cta-btns">
-          <NuxtLink :to="localePath('/iletisim')" class="btn btn-pri">
+          <NuxtLink :to="localePath('/contact')" class="btn btn-pri">
             {{ t('projects.cta.primary') }}
             <span class="arw" aria-hidden="true">→</span>
           </NuxtLink>
-          <NuxtLink :to="localePath('/projeler')" class="btn btn-sec">
+          <NuxtLink :to="localePath('/projects')" class="btn btn-sec">
             {{ t('projects.backToList') }}
             <span class="arw" aria-hidden="true">→</span>
           </NuxtLink>

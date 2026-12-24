@@ -87,7 +87,7 @@ useSeoMeta({
     </section>
 
     <!-- ── 03 sertifikalar ────────────────────────────────────── -->
-    <section v-if="showCertificates" id="sertifikalar" class="cert-section">
+    <section v-if="showCertificates" id="certificates" class="cert-section">
       <div class="cont">
         <div class="rev">
           <div class="eyebrow">
@@ -160,7 +160,7 @@ useSeoMeta({
     </section>
 
     <!-- ── kariyer (footer'daki Kariyer linki buraya iner) ────── -->
-    <section id="kariyer" class="career-section">
+    <section id="career" class="career-section">
       <div class="cont career-inner rev">
         <div>
           <p class="mono career-eyebrow">{{ t('corporate.careerEyebrow') }}</p>
@@ -183,11 +183,11 @@ useSeoMeta({
         <p class="m-body">{{ t('corporate.ctaBody') }}</p>
 
         <div class="m-btns">
-          <NuxtLink :to="localePath('/iletisim')" class="btn btn-pri">
+          <NuxtLink :to="localePath('/contact')" class="btn btn-pri">
             {{ t('corporate.ctaPrimary') }}
             <span class="arw" aria-hidden="true">→</span>
           </NuxtLink>
-          <NuxtLink :to="localePath('/iletisim')" class="btn btn-sec">
+          <NuxtLink :to="localePath('/contact')" class="btn btn-sec">
             {{ t('corporate.ctaSecondary') }}
             <span class="arw" aria-hidden="true">→</span>
           </NuxtLink>

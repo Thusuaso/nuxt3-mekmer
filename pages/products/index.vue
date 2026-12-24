@@ -27,7 +27,7 @@ const readQuery = (key: string) => {
 const selected = computed(() => {
   const out = {} as Record<FilterGroupId, string>
   for (const group of filterGroups) {
-    const value = readQuery(group.id)
+    const value = fromQueryValue(readQuery(group.id))
     // URL'de tanımsız bir değer varsa yok say — uydurma filtre uygulanmasın
     out[group.id] = (group.options as readonly string[]).includes(value) ? value : ''
   }
@@ -35,7 +35,7 @@ const selected = computed(() => {
 })
 
 const sort = computed(() => {
-  const value = readQuery('sirala')
+  const value = readQuery('sort')
   return (sortOptions as readonly string[]).includes(value) ? value : 'recommended'
 })
 
@@ -48,30 +48,28 @@ const pushQuery = (next: Record<string, string>) => {
 }
 
 const currentQuery = () => ({
-  ...Object.fromEntries(groupIds.map((id) => [id, selected.value[id]])),
-  sirala: sort.value === 'recommended' ? '' : sort.value,
+  ...Object.fromEntries(groupIds.map((id) => [id, toQueryValue(selected.value[id])])),
+  sort: sort.value === 'recommended' ? '' : sort.value,
 })
 
 const onPick = (group: FilterGroupId, value: string) => {
-  pushQuery({ ...currentQuery(), [group]: value })
+  pushQuery({ ...currentQuery(), [group]: toQueryValue(value) })
 }
 
 const onSort = (value: string) => {
-  pushQuery({ ...currentQuery(), sirala: value === 'recommended' ? '' : value })
+  pushQuery({ ...currentQuery(), sort: value === 'recommended' ? '' : value })
 }
 
-const onClear = () => pushQuery({ sirala: sort.value === 'recommended' ? '' : sort.value })
+const onClear = () => pushQuery({ sort: sort.value === 'recommended' ? '' : sort.value })
 
 /* ── filtreleme + sıralama ─────────────────────────────────────
-   Gruplar AND'le birleşir: tip VE renk VE yüzey. */
+   Gruplar AND'le birleşir: tip VE renk. */
 
 const filtered = computed(() => {
   const list = products.filter((product) => {
-    const { type, color, finish } = selected.value
+    const { type, color } = selected.value
     if (type && product.category !== type) return false
     if (color && product.color !== color) return false
-    // kartta yazan öne çıkan yüzeye değil, üründe sunulan TÜM yüzeylere bakar
-    if (finish && !(product.finishes as string[]).includes(finish)) return false
     return true
   })
 
@@ -153,11 +151,11 @@ useSeoMeta({
         <p class="body-lg cta-body">{{ t('catalog.cta.body') }}</p>
 
         <div class="cta-btns">
-          <NuxtLink :to="localePath('/iletisim')" class="btn btn-pri">
+          <NuxtLink :to="localePath('/contact')" class="btn btn-pri">
             {{ t('catalog.cta.primary') }}
             <span class="arw" aria-hidden="true">→</span>
           </NuxtLink>
-          <NuxtLink :to="localePath('/iletisim')" class="btn btn-sec">
+          <NuxtLink :to="localePath('/contact')" class="btn btn-sec">
             {{ t('catalog.cta.secondary') }}
             <span class="arw" aria-hidden="true">→</span>
           </NuxtLink>

@@ -42,7 +42,7 @@ const IMAGE_EXT = ['.webp', '.avif', '.jpg', '.jpeg', '.png']
 
 /** urun.json içinde kabul edilen enum değerleri — yanlış yazım sessizce geçmesin */
 const COLORS = ['beyaz', 'bej', 'gri', 'koyu', 'cokrenkli']
-// bushhammered ürünlerde sunulmuyor (sadece /uretim sayfasında işleme olarak geçer)
+// bushhammered ürünlerde sunulmuyor (sadece /production sayfasında işleme olarak geçer)
 const FINISHES = ['polished', 'honed', 'brushed', 'split', 'filled', 'unfilled']
 const EDGES = ['tumbled', 'straight', 'chipped', 'beveled', 'bullnose']
 const STOCKS = ['instock', 'onrequest']
@@ -434,7 +434,7 @@ export function scanCatalog(root: string): ScanResult {
          silver/
            1.webp
 
-   Seleksiyon sayfası: /projeler/turkey/vein-cut
+   Seleksiyon sayfası: /projects/turkey/vein-cut
    Aynı seleksiyon adı iki ülkede olabilir — adres ülkeyi içerdiği için
    çakışmaz.
 */

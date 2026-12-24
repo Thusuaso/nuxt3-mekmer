@@ -226,11 +226,11 @@ useSeoMeta({
         <p class="v-body">{{ t('production.ctaBody') }}</p>
 
         <div class="v-btns">
-          <NuxtLink :to="localePath('/iletisim')" class="btn btn-pri">
+          <NuxtLink :to="localePath('/contact')" class="btn btn-pri">
             {{ t('production.ctaPrimary') }}
             <span class="arw" aria-hidden="true">→</span>
           </NuxtLink>
-          <NuxtLink :to="localePath('/iletisim')" class="btn btn-sec">
+          <NuxtLink :to="localePath('/contact')" class="btn btn-sec">
             {{ t('production.ctaSecondary') }}
             <span class="arw" aria-hidden="true">→</span>
           </NuxtLink>

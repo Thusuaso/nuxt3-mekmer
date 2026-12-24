@@ -15,7 +15,7 @@ const metaLine = computed(() =>
 
 <template>
   <NuxtLink
-    :to="localePath(`/projeler/${project.slug}`)"
+    :to="localePath(`/projects/${project.slug}`)"
     class="pr-card rev prod"
   >
     <div class="img-wrap">

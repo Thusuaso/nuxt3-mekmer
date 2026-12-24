@@ -6,7 +6,7 @@ const localePath = useLocalePath()
 </script>
 
 <template>
-  <section id="uretim">
+  <section id="production">
     <div class="cont">
       <div class="split">
         <!-- sol kolon kartlar kayarken sabit durur -->
@@ -19,7 +19,7 @@ const localePath = useLocalePath()
           <h2 class="sec-h2">{{ t('capability.title') }}</h2>
           <p class="body-lg intro">{{ t('capability.body') }}</p>
 
-          <NuxtLink :to="localePath('/uretim')" class="btn btn-sec cta">
+          <NuxtLink :to="localePath('/production')" class="btn btn-sec cta">
             {{ t('capability.cta') }}
             <span class="arw" aria-hidden="true">→</span>
           </NuxtLink>

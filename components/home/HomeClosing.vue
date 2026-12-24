@@ -5,7 +5,7 @@ const localePath = useLocalePath()
 
 <template>
   <!-- sayfadaki tek açık bölüm: ritim kırıcı mermer beyazı band -->
-  <section id="iletisim" class="closing">
+  <section id="contact" class="closing">
     <div class="cont">
       <div class="rev">
         <p class="mono eyebrow-text">{{ t('closing.eyebrow') }}</p>
@@ -13,11 +13,11 @@ const localePath = useLocalePath()
         <p class="lede">{{ t('closing.body') }}</p>
 
         <div class="closing-ctas">
-          <NuxtLink :to="localePath('/iletisim')" class="btn btn-pri">
+          <NuxtLink :to="localePath('/contact')" class="btn btn-pri">
             {{ t('closing.ctaPrimary') }}
             <span class="arw" aria-hidden="true">→</span>
           </NuxtLink>
-          <NuxtLink :to="localePath('/iletisim')" class="btn btn-sec">
+          <NuxtLink :to="localePath('/contact')" class="btn btn-sec">
             {{ t('closing.ctaSecondary') }}
             <span class="arw" aria-hidden="true">→</span>
           </NuxtLink>

@@ -29,8 +29,8 @@ export interface MediaItem {
 /**
  * PROJELER BÖLÜMÜ ŞİMDİLİK KAPALI (2026-12-23) — eldeki projeler örnek veriydi.
  * Gerçek projeler gelince `true` yap: menü, footer, ana sayfa, ürün detayı ve
- * /projeler sayfaları geri gelir. Kapalıyken /projeler adresleri 404 döner
- * (middleware/projeler.global.ts).
+ * /projects sayfaları geri gelir. Kapalıyken /projects adresleri 404 döner
+ * (middleware/projects.global.ts).
  */
 export const showProjects: boolean = false
 
@@ -42,12 +42,12 @@ export const showCertificates: boolean = false
 
 const allNavLinks = [
   { id: 'home', to: '/' },
-  { id: 'products', to: '/urunler', hasMega: true },
-  { id: 'production', to: '/uretim' },
-  { id: 'supply', to: '/tedarik' },
-  { id: 'corporate', to: '/kurumsal' },
-  { id: 'projects', to: '/projeler' },
-  { id: 'contact', to: '/iletisim' },
+  { id: 'products', to: '/products', hasMega: true },
+  { id: 'production', to: '/production' },
+  { id: 'supply', to: '/sourcing' },
+  { id: 'corporate', to: '/about' },
+  { id: 'projects', to: '/projects' },
+  { id: 'contact', to: '/contact' },
 ] as const
 
 export const navLinks = allNavLinks.filter((link) => link.id !== 'projects' || showProjects)
@@ -227,20 +227,20 @@ export const footerColumns = [
   {
     id: 'products',
     links: [
-      { id: 'traverten', to: '/urunler' },
-      { id: 'mermer', to: '/urunler' },
-      { id: 'limestone', to: '/urunler' },
-      { id: 'slabs', to: '/urunler' },
-      { id: 'cnc', to: '/urunler' },
+      { id: 'traverten', to: '/products' },
+      { id: 'mermer', to: '/products' },
+      { id: 'limestone', to: '/products' },
+      { id: 'slabs', to: '/products' },
+      { id: 'cnc', to: '/products' },
     ].filter((link) => isActiveCategory(link.id)),
   },
   {
     id: 'corporate',
     links: [
-      { id: 'about', to: '/kurumsal' },
-      { id: 'certificates', to: '/kurumsal#sertifikalar' },
-      { id: 'projects', to: '/projeler' },
-      { id: 'career', to: '/kurumsal#kariyer' },
+      { id: 'about', to: '/about' },
+      { id: 'certificates', to: '/about#certificates' },
+      { id: 'projects', to: '/projects' },
+      { id: 'career', to: '/about#career' },
     ].filter(
       (link) =>
         (link.id !== 'projects' || showProjects) &&
@@ -250,19 +250,19 @@ export const footerColumns = [
   {
     id: 'production',
     links: [
-      { id: 'ebatlama', to: '/uretim' },
-      { id: 'yuzey', to: '/uretim' },
-      { id: 'fason', to: '/uretim' },
-      { id: 'supply', to: '/tedarik' },
+      { id: 'ebatlama', to: '/production' },
+      { id: 'yuzey', to: '/production' },
+      { id: 'fason', to: '/production' },
+      { id: 'supply', to: '/sourcing' },
     ],
   },
   {
     id: 'contact',
     links: [
-      { id: 'quote', to: '/iletisim' },
-      { id: 'sample', to: '/iletisim' },
-      { id: 'export', to: '/iletisim' },
-      { id: 'location', to: '/iletisim' },
+      { id: 'quote', to: '/contact' },
+      { id: 'sample', to: '/contact' },
+      { id: 'export', to: '/contact' },
+      { id: 'location', to: '/contact' },
     ],
   },
 ] as const
@@ -298,7 +298,7 @@ export const businessHours: Record<Weekday, { open: string; close: string } | nu
   sun: null,
 }
 
-/* ── /uretim sayfası ────────────────────────────────────────────
+/* ── /production sayfası ────────────────────────────────────────────
    Tüm işleme adımları kendi tesislerimizde yapılır; yalnızca taş
    temini dışarıdan (seçilmiş ocaklardan) gelir. */
 
@@ -330,7 +330,7 @@ export const productionLines = [
   },
 ] as const
 
-/** 03 — Tesisten kareler: /uretim sayfasındaki kaydırmalı galeri.
+/** 03 — Tesisten kareler: /production sayfasındaki kaydırmalı galeri.
     Fotoğraflar public/images/tesis-galeri/ altında; her birinin açıklaması
     i18n'de production.gallery.<id> anahtarında. Yeni fotoğraf eklemek:
     dosyayı klasöre at, buraya bir satır ekle, locale'e açıklamasını yaz. */
@@ -371,7 +371,7 @@ export const productionHeaderImage: MediaItem = {
   file: 'uretim-header.webp',
 }
 
-/* ── /kurumsal sayfası ──────────────────────────────────────────
+/* ── /about sayfası ──────────────────────────────────────────
    Buradaki her kayıt DOĞRULANABİLİR bir iddia üretiyor. Değerleri
    değiştirirken gerçeği yazdığından emin ol; kurumsal sayfada
    yanlış beyan ihracatta sorun açar. */

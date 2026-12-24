@@ -100,9 +100,9 @@ const hoursDetail = computed(() => {
       <div class="f-bottom">
         <div class="links">
           <span class="mono">{{ t('footer.copyright', { year }) }}</span>
-          <NuxtLink :to="localePath('/kvkk')" class="mono">{{ t('footer.kvkk') }}</NuxtLink>
+          <NuxtLink :to="localePath('/privacy')" class="mono">{{ t('footer.kvkk') }}</NuxtLink>
           <!-- takip çerezi yok; çerez bilgisi KVKK metninin son bölümünde -->
-          <NuxtLink :to="localePath('/kvkk')" class="mono">
+          <NuxtLink :to="localePath('/privacy')" class="mono">
             {{ t('footer.cookies') }}
           </NuxtLink>
         </div>

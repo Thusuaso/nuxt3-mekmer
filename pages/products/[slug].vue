@@ -129,7 +129,7 @@ useHead(() => ({
         '@type': 'BreadcrumbList',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteUrl}/` },
-          { '@type': 'ListItem', position: 2, name: 'Products', item: `${siteUrl}/urunler` },
+          { '@type': 'ListItem', position: 2, name: 'Products', item: `${siteUrl}/products` },
           { '@type': 'ListItem', position: 3, name: item.value.name },
         ],
       }),
@@ -153,7 +153,7 @@ useSeoMeta({
     <nav class="cont crumbs" aria-label="breadcrumb">
       <NuxtLink :to="localePath('/')" class="mono">{{ t('product.breadcrumbHome') }}</NuxtLink>
       <span class="mono sep" aria-hidden="true">/</span>
-      <NuxtLink :to="localePath('/urunler')" class="mono">
+      <NuxtLink :to="localePath('/products')" class="mono">
         {{ t('product.breadcrumbCatalog') }}
       </NuxtLink>
       <span class="mono sep" aria-hidden="true">/</span>
@@ -235,11 +235,11 @@ useSeoMeta({
             </dl>
 
             <div class="panel-btns">
-              <NuxtLink :to="localePath('/iletisim')" class="btn btn-pri">
+              <NuxtLink :to="localePath('/contact')" class="btn btn-pri">
                 {{ t('product.panel.primary') }}
                 <span class="arw" aria-hidden="true">→</span>
               </NuxtLink>
-              <NuxtLink :to="localePath('/iletisim')" class="btn btn-sec">
+              <NuxtLink :to="localePath('/contact')" class="btn btn-sec">
                 {{ t('product.panel.secondary') }}
                 <span class="arw" aria-hidden="true">→</span>
               </NuxtLink>
@@ -356,7 +356,7 @@ useSeoMeta({
           <NuxtLink
             v-for="project in refProjects"
             :key="project.id"
-            :to="localePath('/projeler')"
+            :to="localePath('/projects')"
             class="ref-card rev prod"
           >
             <div class="img-wrap">

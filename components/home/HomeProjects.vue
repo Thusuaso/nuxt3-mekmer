@@ -7,7 +7,7 @@ const { src } = useImage()
 </script>
 
 <template>
-  <section id="projeler" class="projects-section">
+  <section id="projects" class="projects-section">
     <div class="cont">
       <div class="rev">
         <div class="eyebrow">
@@ -21,7 +21,7 @@ const { src } = useImage()
         <NuxtLink
           v-for="project in projects"
           :key="project.id"
-          :to="localePath('/projeler')"
+          :to="localePath('/projects')"
           class="proj-card rev prod"
         >
           <div class="img-wrap">

@@ -2,7 +2,7 @@ import { products } from '~/data/products'
 import { siteUrl } from '~/utils/siteUrl'
 
 /** Ürünler katalogdan gelir: yeni ürün eklenince site haritasına kendiliğinden girer. */
-const PAGES = ['/', '/urunler', '/uretim', '/tedarik', '/kurumsal', '/iletisim']
+const PAGES = ['/', '/products', '/production', '/sourcing', '/about', '/contact']
 
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
 const abs = (p: string) => esc(p.startsWith('/') ? siteUrl + p : p)
@@ -14,7 +14,7 @@ export default defineEventHandler((event) => {
       const images = p.images
         .map((i) => `<image:image><image:loc>${abs(i)}</image:loc></image:image>`)
         .join('')
-      return `  <url><loc>${abs(`/urunler/${p.slug}`)}</loc>${images}</url>`
+      return `  <url><loc>${abs(`/products/${p.slug}`)}</loc>${images}</url>`
     }),
   ]
   setHeader(event, 'content-type', 'application/xml; charset=utf-8')

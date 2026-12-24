@@ -25,7 +25,7 @@ ve terminalde uyarı görürsün. Yeni bir kategori gerekiyorsa
 `data/categories.ts` içine eklenmeli — söyle eklerim.
 
 Ana sayfadaki ve menüdeki kategori kartlarına tıklanınca katalog o kategoriye
-filtrelenmiş açılır (`/urunler?type=traverten`). Yani bir kategoriye hangi
+filtrelenmiş açılır (`/products?type=travertine`). Yani bir kategoriye hangi
 ürünleri girdiysen, o karta basan ziyaretçi onları görür.
 
 ## Kural
@@ -42,7 +42,7 @@ public/images/urunler/
       urun.json
 ```
 
-`traverten/bej-traverten/` → `/urunler/bej-traverten`
+`traverten/bej-traverten/` → `/products/bej-traverten`
 
 Klasör adlarında **Türkçe harf, boşluk ve büyük harf kullanma**: `bej-traverten`
 olur, `Bej Traverten` ya da `bej_travertén` olmaz. Sitede görünen adı

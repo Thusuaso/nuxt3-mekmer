@@ -268,10 +268,9 @@ export const filterGroups = [
     ? [{ id: 'type' as const, options: categories.map((c) => c.id) }]
     : []),
   { id: 'color', options: ['beyaz', 'bej', 'gri', 'koyu', 'cokrenkli'] },
-  { id: 'finish', options: ['polished', 'honed', 'brushed', 'split', 'filled', 'unfilled'] },
 ] as const
 
-export type FilterGroupId = 'type' | 'color' | 'finish'
+export type FilterGroupId = 'type' | 'color'
 
 export const sortOptions: readonly string[] = hasManyCategories
   ? ['recommended', 'name', 'type']
@@ -347,7 +346,7 @@ export const finishOptions = [
   },
 ] as const
 
-/** kenar profili kartları — /uretim sayfasında bitişlerin hemen altında.
+/** kenar profili kartları — /production sayfasında bitişlerin hemen altında.
     Fotoğraflar public/images/kenar/ altında, aşağıdaki adlarla. */
 export const edgeOptions = [
   {
@@ -391,7 +390,7 @@ export const edgeOptions = [
 /**
  * Ürün detayındaki "Finish Options" kartları.
  * Split ürünlerde kenar değil YÜZEY seçeneği sayılıyor; fotoğrafı kenar
- * listesinden alınıyor. /uretim sayfası finishOptions / edgeOptions'ı aynen kullanır.
+ * listesinden alınıyor. /production sayfası finishOptions / edgeOptions'ı aynen kullanır.
  */
 export const productFinishOptions = [
   ...finishOptions,
@@ -427,7 +426,7 @@ export const catalogHeaderImage = {
   file: 'katalog-header.jpg',
 }
 
-/* ── /tedarik sayfası ───────────────────────────────────────────
+/* ── /sourcing sayfası ───────────────────────────────────────────
    Tedarik bölgeleri ÜRÜN VERİSİNDEN türetiliyor — ayrı liste tutmuyoruz
    ki yeni ürün eklenince tedarik sayfası kendiliğinden güncellensin. */
 

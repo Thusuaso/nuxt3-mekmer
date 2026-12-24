@@ -31,7 +31,7 @@ const activeKey = computed(() => (showProcessing.value ? 'processing' : 'supply'
 </script>
 
 <template>
-  <section id="tedarik" ref="section" class="showcase">
+  <section id="sourcing" ref="section" class="showcase">
     <div class="sc-pin">
       <div
         v-for="(image, i) in showcaseImages"

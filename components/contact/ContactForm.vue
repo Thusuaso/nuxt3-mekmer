@@ -240,7 +240,7 @@ const errorText = (field: string) =>
       <span v-else id="message-hint" class="mono hint">{{ t('contact.form.messageHint') }}</span>
     </div>
 
-    <!-- KVKK onayı — /kvkk sayfası henüz yok, metin eklenince bağlanacak -->
+    <!-- KVKK onayı — /privacy sayfası henüz yok, metin eklenince bağlanacak -->
     <div class="field consent-field">
       <label class="consent">
         <input
@@ -250,7 +250,7 @@ const errorText = (field: string) =>
         >
         <span>
           {{ t('contact.form.consent') }}
-          <NuxtLink :to="localePath('/kvkk')" class="consent-link">
+          <NuxtLink :to="localePath('/privacy')" class="consent-link">
             {{ t('contact.form.consentLink') }}
           </NuxtLink>
         </span>

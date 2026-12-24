@@ -19,7 +19,7 @@
 import scanJson from './proje-katalogu.generated.json'
 
 export interface Selection {
-  /** URL'in ikinci parçası — /projeler/<country>/<slug> */
+  /** URL'in ikinci parçası — /projects/<country>/<slug> */
   slug: string
   /** görünen ad */
   label: string
