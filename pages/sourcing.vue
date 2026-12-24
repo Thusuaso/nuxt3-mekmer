@@ -10,6 +10,7 @@ import {
 } from '~/data/products'
 
 const { t } = useI18n()
+const { productName, categoryName } = useProductText()
 const localePath = useLocalePath()
 const { src } = useImage()
 
@@ -100,8 +101,8 @@ useSeoMeta({
                     loading="lazy"
                   >
                 </span>
-                <span class="s-name">{{ item.name }}</span>
-                <span class="mono s-type">{{ item.categoryLabel }}</span>
+                <span class="s-name">{{ productName(item) }}</span>
+                <span class="mono s-type">{{ categoryName(item.category) }}</span>
               </NuxtLink>
             </div>
           </article>

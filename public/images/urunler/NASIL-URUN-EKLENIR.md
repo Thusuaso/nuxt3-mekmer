@@ -88,15 +88,17 @@ olur, `Bej Traverten` ya da `bej_travertén` olmaz. Sitede görünen adı
 |---|---|---|
 | `images` | **evet** | Fotoğraf linkleri, sırayla. İlki kart görseli ve galerinin ilk karesi olur. Kaç tane olduğu serbest. |
 | `name` | hayır | Kartta ve sayfa başlığında görünen ad. Yazmazsan klasör adından türetilir (`bej-traverten` → `Bej Traverten`). |
-| `desc` | hayır | Detay sayfasındaki açıklama paragrafı. Yazmazsan genel bir metin çıkar, sayfa kırılmaz. |
+| `desc` | hayır | Detay sayfasındaki **İngilizce** açıklama. Yazmazsan genel bir metin çıkar, sayfa kırılmaz. |
+| `descTr` | hayır | Aynı açıklamanın **Türkçesi**, `/tr` sayfalarında görünür. |
+| `nameTr` | hayır | Türkçe ad. Yazmazsan `name` kullanılır, sadece "Travertine" → "Traverten" olur. |
 | `color` | hayır | Renk filtresi. Varsayılan `bej`. |
 | `finish` | hayır | Kartta görünen öne çıkan yüzey. Varsayılan `honed`. |
 | `maxSize` | hayır | Katalog kartında görünen ebat (detaydaki "Available Size" listesi tüm ürünlerde ortaktır: `data/products.ts` → `sizeOptions`). Yazmazsan `—` görünür. |
 | `stock` | hayır | Stok etiketi. Varsayılan `instock`. |
-| `region` | hayır | Taşın geldiği yöre. `/tedarik` sayfası bu alana göre gruplar. Varsayılan `Denizli`. |
+| `region` | hayır | Taşın geldiği yöre. `/sourcing` sayfası bu alana göre gruplar. Varsayılan `Denizli`. |
 | `finishes` | hayır | Bu üründe sunulan yüzeylerin **tamamı**. Detay sayfasındaki panelde "Finishes" satırı ve "Finish Options" kartları buna göre çıkar. Yazmazsan altısı da (polished, honed, brushed, split, filled, unfilled) sunuluyor kabul edilir. |
 | `edges` | hayır | Bu üründe sunulan kenar profilleri. Panelde "Edges" satırı ve "Edge Profiles" kartları buna göre çıkar. Yazmazsan beşi de sunuluyor kabul edilir. |
-| `lead` | hayır | Teslim süresi, serbest metin (`"7 – 10 gün"`). Panelde "Lead time" satırında görünür. Yazmazsan genel değer (`10 – 15 days`) kullanılır. |
+| `lead` | hayır | Teslim süresi, serbest metin (`"7 – 10 days"`). Panelde "Lead time" satırında görünür. Yazmazsan genel değer (`10 – 15 days`) kullanılır. |
 | `specs` | hayır | Ürüne özel teknik değerler. Yazmazsan kategorinin genel tablosu kullanılır (bkz. aşağıda). |
 | `order` | hayır | Kategori içindeki sıra. Küçük olan önce. Yazmazsan ada göre alfabetik. |
 | `hidden` | hayır | `true` yazarsan ürün siteden kalkar, klasörü silmene gerek kalmaz. |

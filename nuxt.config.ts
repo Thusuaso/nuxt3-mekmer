@@ -1,3 +1,5 @@
+import { TR_PATHS as tr } from './utils/trPaths'
+
 export default defineNuxtConfig({
   compatibilityDate: '2025-01-01',
   devtools: { enabled: true },
@@ -31,13 +33,36 @@ export default defineNuxtConfig({
   i18n: {
     // canonical ve og:url adreslerinin tam (https://…) yazılması için
     baseUrl: 'https://www.mekmer.com',
-    // Site tek dilli: İngilizce. tr.json dosyası arşiv olarak duruyor,
-    // yeniden iki dile dönmek istenirse buraya locales listesine eklenir.
-    strategy: 'no_prefix',
+    // İngilizce kökte (/products), Türkçe /tr altında ve Türkçe adresle (/tr/urunler)
+    strategy: 'prefix_except_default',
+    customRoutes: 'config',
+    pages: {
+      'products/index': { tr: `/${tr.products}` },
+      'products/[slug]': { tr: `/${tr.products}/[slug]` },
+      production: { tr: `/${tr.production}` },
+      sourcing: { tr: `/${tr.sourcing}` },
+      about: { tr: `/${tr.about}` },
+      contact: { tr: `/${tr.contact}` },
+      privacy: { tr: `/${tr.privacy}` },
+      'projects/index': { tr: `/${tr.projects}` },
+      'projects/[slug]': { tr: `/${tr.projects}/[slug]` },
+      'projects/[country]/[selection]': { tr: `/${tr.projects}/[country]/[selection]` },
+    },
     defaultLocale: 'en',
     langDir: 'locales',
-    locales: [{ code: 'en', language: 'en-US', name: 'EN', file: 'en.json' }],
-    detectBrowserLanguage: false,
+    locales: [
+      { code: 'en', language: 'en-US', name: 'EN', file: 'en.json' },
+      { code: 'tr', language: 'tr-TR', name: 'TR', file: 'tr.json' },
+    ],
+    // Tarayıcısı Türkçe olan ziyaretçi İngilizce adresten Türkçe karşılığına
+    // yönlenir; diğer diller İngilizce görür. EN/TR düğmesiyle yapılan seçim
+    // çerezde tutulur ve tarayıcı dilinin önüne geçer. /tr adresleri değişmez.
+    detectBrowserLanguage: {
+      useCookie: true,
+      cookieKey: 'mekmer_lang',
+      redirectOn: 'no prefix',
+      fallbackLocale: 'en',
+    },
     bundle: { optimizeTranslationDirective: false },
   },
 

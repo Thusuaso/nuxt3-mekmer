@@ -159,6 +159,17 @@ const parallax = computed(() =>
   margin: 1.5rem 0;
 }
 
+/* Türkçe: Ö/Ü noktaları üst satıra değmesin, uzun satır telefona sığsın */
+.hero h1:lang(tr) {
+  line-height: 1.02;
+}
+
+@media (max-width: 600px) {
+  .hero h1:lang(tr) {
+    font-size: 8.5vw;
+  }
+}
+
 /* Her satır dikey maskede, alttan yukarı kayar.
    overflow:hidden KULLANILMIYOR: iki eksende kırptığı için satırın son
    harfini ("z") ve ö/ü üzerindeki noktaları yiyordu. clip-path sadece

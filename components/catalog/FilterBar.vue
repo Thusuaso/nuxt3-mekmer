@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { categoryLabels, filterGroups, sortOptions, type FilterGroupId } from '~/data/products'
+import { filterGroups, sortOptions, type FilterGroupId } from '~/data/products'
 
 /**
  * Navbar'ın altına yapışan filtre barı.
@@ -35,7 +35,7 @@ const hasActive = computed(() => Object.values(props.selected).some(Boolean))
  * sabit enum, onlar locale'den çözülüyor.
  */
 const optionLabel = (group: FilterGroupId, option: string) =>
-  group === 'type' ? (categoryLabels[option] ?? option) : t(`stone.${group}.${option}`)
+  group === 'type' ? t(`products.items.${option}.title`) : t(`stone.${group}.${option}`)
 </script>
 
 <template>

@@ -5,14 +5,15 @@ import type { Product } from '~/data/products'
 const props = defineProps<{ product: Product }>()
 
 const { t } = useI18n()
+const { productName, categoryName, sizeText } = useProductText()
 const localePath = useLocalePath()
 const { src } = useImage()
 
 const specLine = computed(() =>
   [
-    props.product.categoryLabel,
+    categoryName(props.product.category),
     t(`stone.finish.${props.product.finish}`),
-    props.product.maxSize,
+    sizeText(props.product.maxSize),
   ].join(' · '),
 )
 </script>
@@ -22,13 +23,13 @@ const specLine = computed(() =>
   <NuxtLink
     :to="localePath(`/products/${product.slug}`)"
     class="p-card rev prod"
-    :aria-label="`${product.name} — ${t('catalog.detailLink')}`"
+    :aria-label="`${productName(product)} — ${t('catalog.detailLink')}`"
   >
     <div class="img-wrap">
       <img
         :src="src(product.local, product.placeholder)"
         :data-img="product.file"
-        :alt="`${product.name} ${t('catalog.imageAlt')}`"
+        :alt="`${productName(product)} ${t('catalog.imageAlt')}`"
         loading="lazy"
       >
 
@@ -39,7 +40,7 @@ const specLine = computed(() =>
     </div>
 
     <div class="body">
-      <h3>{{ product.name }}</h3>
+      <h3>{{ productName(product) }}</h3>
       <span class="mono">{{ specLine }}</span>
     </div>
   </NuxtLink>

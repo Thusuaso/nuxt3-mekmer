@@ -13,6 +13,7 @@ import { products } from '~/data/products'
  */
 
 const { t, locale } = useI18n()
+const { productName } = useProductText()
 const localePath = useLocalePath()
 
 const form = reactive({
@@ -213,7 +214,7 @@ const errorText = (field: string) =>
         <select id="stone" v-model="form.stone">
           <option value="">{{ t('contact.form.stonePlaceholder') }}</option>
           <option v-for="item in products" :key="item.slug" :value="item.slug">
-            {{ item.name }}
+            {{ productName(item) }}
           </option>
         </select>
         <span class="chev" aria-hidden="true">

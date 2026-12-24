@@ -18,7 +18,7 @@ useSeoMeta({
   twitterCard: 'summary_large_image',
 })
 
-useHead({
+useHead(() => ({
   script: [
     {
       type: 'application/ld+json',
@@ -28,7 +28,7 @@ useHead({
         name: 'MEKMER',
         url: `${siteUrl}/`,
         email: 'info@mekmer.com',
-        telephone: '+905426608085',
+        telephone: t('footer.phoneHref'),
         address: {
           '@type': 'PostalAddress',
           streetAddress: 'Akhan, Cafer Sadık Abalıoğlu Blv. No: 119',
@@ -40,7 +40,7 @@ useHead({
       }),
     },
   ],
-})
+}))
 </script>
 
 <template>

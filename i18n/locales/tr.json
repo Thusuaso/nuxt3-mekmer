@@ -3,9 +3,21 @@
     "name": "MEKMER",
     "tagline": "Mermer & Doğal Taş Fabrikası"
   },
+  "seo": {
+    "catalog": "Traverten Koleksiyonu",
+    "production": "Traverten Ebatlama ve Yüzey İşleme",
+    "supply": "Seçilmiş Ocaklardan Doğal Taş Tedariki",
+    "corporate": "Hakkımızda — Denizli Doğal Taş Firması",
+    "contact": "İletişim ve Teklif",
+    "catalogDesc": "{count} çeşit traverten: cilalı, honlu, fırçalı, patlatma, dolgulu ve dolgusuz yüzeyler. Denizli’deki tesisimizde projeye özel ölçüde ebatlanır.",
+    "productionDesc": "Denizli’deki kendi tesisimizde traverten ve doğal taş için ebatlama, yüzey işleme ve kenar işlem; ayrıca fason işlem hizmeti.",
+    "supplyDesc": "Doğal taşı Türkiye’nin seçilmiş ocaklarından temin ediyor, projenin istediği damarı hangi ocak veriyorsa oradan alıyoruz.",
+    "corporateDesc": "MEKMER, Pamukkale Denizli’de kurulu doğal taş işleme ve satış firmasıdır. Taşı kendi tesisinde ebatlar, işler ve dünya geneline sevk eder.",
+    "contactDesc": "Teklif, numune ya da fason işlem talebiniz için MEKMER’e yazın. Denizli’deki ekibimiz 48 saat içinde dönüş yapar."
+  },
   "meta": {
     "title": "MEKMER — Mermer & Doğal Taş Fabrikası",
-    "description": "Kendi tesisimizde ebatlama, yüzey işleme ve kenar işlem: ebatlı doğal taş satışı ve fason işlem hizmeti. Pamukkale, Denizli."
+    "description": "Kendi tesisimizde ebatlama, yüzey işleme ve kenar işlem: dünya geneline sevk edilen ebatlı doğal taş ve fason işlem hizmeti. Pamukkale, Denizli."
   },
   "nav": {
     "home": "Ana Sayfa",
@@ -21,18 +33,18 @@
     "supply": "Tedarik"
   },
   "hero": {
-    "eyebrow": "EST. 2002 — DENİZLİ, TÜRKİYE",
+    "eyebrow": "KURULUŞ 2002 — DENİZLİ, TÜRKİYE",
     "line1": "Taşı",
     "line2": "Üretime",
     "line3": "Dönüştürüyoruz",
-    "lede": "Seçilmiş ocaklardan temin ettiğimiz taşı kendi tesisimizde ebatlayıp yüzey ve kenar işlemesini yapıyor, ebatlı ürün olarak Türkiye genelinde sevk ediyoruz. Aynı hatları fason işlem için de çalıştırıyoruz.",
+    "lede": "Seçilmiş ocaklardan temin ettiğimiz taşı kendi tesisimizde ebatlayıp yüzey ve kenar işlemesini yapıyor, ebatlı ürün olarak dünya geneline sevk ediyoruz. Aynı hatları fason işlem için de çalıştırıyoruz.",
     "ctaPrimary": "Ürün Kataloğu",
     "ctaSecondary": "Fabrikayı Gezin",
     "imageAlt": "Beyaz mermer damar makro görünümü",
     "scrollCue": "Kaydır",
     "stats": {
       "capacity": {
-        "value": "180.000 m²",
+        "value": "120.000 m²",
         "label": "Yıllık Kapasite"
       },
       "products": {
@@ -44,7 +56,7 @@
         "label": "Ölçü Toleransı"
       },
       "area": {
-        "value": "38.000 m²",
+        "value": "4.000 m²",
         "label": "Kapalı Alan"
       }
     }
@@ -55,7 +67,7 @@
     "iso14001": "ISO 14001",
     "tse": "TSE",
     "birlik": "Türkiye Mermer Birliği",
-    "export": "Türkiye Geneli Sevkiyat"
+    "export": "Uluslararası Sevkiyat"
   },
   "capability": {
     "eyebrow": "01 — Üretim Kabiliyeti",
@@ -65,19 +77,15 @@
     "items": {
       "ebatlama": {
         "title": "Ebatlama",
-        "body": "Otomatik ebatlama köprüleri ve kalibrasyon ile stripler 10 cm'den 150 cm'ye kadar standart ya da projeye uygun ölçülerde üretilir. Hassas tolerans, düzgün kenar, gönyeli ebatlama.",
+        "body": "Otomatik kesim ve kalibrasyon ile standart ya da projeye özel her ölçüde üretim yapılır. Hassas tolerans, düzgün kenar, gönyeli ebatlama.",
         "specs": {
           "thickness": {
-            "value": "1,2 cm",
-            "label": "Std. Kalınlık"
+            "value": "1–5 cm",
+            "label": "Kalınlık"
           },
-          "minSize": {
-            "value": "10 cm",
-            "label": "Min. Ebat"
-          },
-          "maxSize": {
-            "value": "150 cm",
-            "label": "Maks. Ebat"
+          "sizes": {
+            "value": "Her Ölçü",
+            "label": "Ebat"
           },
           "tolerance": {
             "value": "±1 mm",
@@ -105,7 +113,7 @@
       },
       "yuzey": {
         "title": "Yüzey İşleme ve Kenar İşlem",
-        "body": "Dolgu — çimento. Yüzey — cila, polisaj, honlu, patinato. Kenar — eskitme, kırma, düz, pah, bulnoz. Her taş kategorisine uygun bitişlerle mimari gereksinimleri tam karşılar.",
+        "body": "Dolgu — çimento. Yüzey — cilalı, honlu, fırçalı, çekiçli. Kenar — eskitme, patlatma, düz, kırma, pah, bulnoz. Her taş kategorisine uygun bitişlerle mimari gereksinimleri tam karşılar.",
         "specs": {
           "finishes": {
             "value": "Çimento",
@@ -115,8 +123,8 @@
             "value": "4 Bitiş",
             "label": "Yüzey"
           },
-          "antique": {
-            "value": "5 Profil",
+          "edge": {
+            "value": "6 Profil",
             "label": "Kenar"
           }
         }
@@ -128,7 +136,7 @@
     "title": "Doğal Taş Koleksiyonu",
     "items": {
       "traverten": {
-        "title": "Travertine",
+        "title": "Traverten",
         "spec": "Bej · Noce · Sarı · Gri",
         "thumbSpec": "Bej · Noce · Sarı · Gri",
         "alt": "Bej traverten yüzey dokusu"
@@ -168,8 +176,8 @@
         "body": "Seçilmiş ocaklardan, damar ve renk tutarlılığına göre blok, strip ve plaka temin edilir."
       },
       "fason": {
-        "title": "Anlaşmalı Tesiste Kesim",
-        "body": "Blokların strip ve plakaya kesimi anlaşmalı tesislerde yapılır; kalınlık ve kesim planını biz veririz."
+        "title": "Kesim",
+        "body": "Bloklar tesislerimizde, belirlediğimiz kalınlık ve kesim planına göre strip ve plakaya kesilir."
       },
       "ebatlama": {
         "title": "Ebatlama",
@@ -177,7 +185,7 @@
       },
       "yuzey": {
         "title": "Yüzey İşleme",
-        "body": "Dolgu — çimento; yüzey — cila, polisaj, honlu, patinato; kenar — eskitme, kırma, düz, pah, bulnoz."
+        "body": "Dolgu — çimento; yüzey — cilalı, honlu, fırçalı, çekiçli; kenar — eskitme, patlatma, düz, kırma, pah, bulnoz."
       },
       "seleksiyon": {
         "title": "Seleksiyon",
@@ -185,7 +193,7 @@
       },
       "sevkiyat": {
         "title": "Paketleme & Sevkiyat",
-        "body": "Isıl işlem görmüş ahşap kasa ve/veya palet üzerine sıralı ve düzgün şekilde paketlenir; tır ile Türkiye genelinde sevk edilir."
+        "body": "Isıl işlem görmüş ahşap kasa ve/veya palet üzerine sıralı şekilde paketlenir; tır ve gemi konteyneri ile dünya geneline sevk edilir."
       }
     }
   },
@@ -198,7 +206,7 @@
     },
     "processing": {
       "title": "Tesiste İşleme",
-      "body": "38.000 m² kapalı alanda ebatlama ve yüzey işleme hatlarımızda stripler projeye hazır hâle getiriliyor.",
+      "body": "4.000 m² kapalı alanda ebatlama ve yüzey işleme hatlarımız, stripleri projeye hazır hâle getiriyor.",
       "alt": "Fabrika iç mekan ebatlama hattı"
     }
   },
@@ -270,8 +278,8 @@
   },
   "footer": {
     "address": "Akhan, Cafer Sadık Abalıoğlu Blv. No: 119",
-    "city": "20180 Pamukkale / Denizli",
-    "phone": "+90 542 660 80 85",
+    "city": "20180 Pamukkale / Denizli, Türkiye",
+    "phone": "+90 533 623 90 00",
     "email": "info{'@'}mekmer.com",
     "newsletterPlaceholder": "E-posta adresiniz",
     "newsletterLabel": "E-posta adresi",
@@ -283,7 +291,7 @@
       "products": {
         "title": "Ürünler",
         "links": {
-          "traverten": "Travertine",
+          "traverten": "Traverten",
           "mermer": "Mermer",
           "limestone": "Limestone-Myra",
           "slabs": "Slabs",
@@ -318,7 +326,7 @@
         }
       }
     },
-    "phoneHref": "+905426608085",
+    "phoneHref": "+905336239000",
     "hoursLabel": "Çalışma Saatleri",
     "hoursOpen": "Açık",
     "hoursClosed": "Kapalı",
@@ -385,10 +393,13 @@
       "cokrenkli": "Çok Renkli"
     },
     "finish": {
-      "cilali": "Cilalı",
-      "honlu": "Honlu",
-      "patinato": "Patinato",
-      "eskitme": "Eskitme"
+      "polished": "Cilalı",
+      "honed": "Honlu",
+      "brushed": "Fırçalı",
+      "split": "Patlatma",
+      "filled": "Dolgulu",
+      "unfilled": "Dolgusuz",
+      "bushhammered": "Çekiçli"
     },
     "stock": {
       "instock": "Stokta",
@@ -418,28 +429,24 @@
       "frost": "Don sonrası basınç kaybı",
       "abrasion": "Aşınma direnci"
     },
-    "sizesEyebrow": "02 — EBATLAR VE YÜZEYLER",
+    "sizesEyebrow": "01 — EBATLAR VE YÜZEYLER",
     "sizesTitle": "Ebatlar ve Yüzeyler",
-    "sizesHeading": "Ebatlar",
-    "sizesNote": "Ebatlama kendi tesisimizde yapılır, projeye özel ölçü verilebilir.",
+    "sizesHeading": "Mevcut Ebatlar",
+    "sizesNote": "Ebatlama kendi fabrikamızda yapıldığı için projeye özel ölçü mümkündür.",
     "sizes": {
-      "slab": "Strip {max}",
-      "thickness": "1,2 cm / 2 cm / 3 cm",
-      "tile3060": "Fayans 30×60 cm",
-      "tile6060": "Fayans 60×60 cm",
-      "tile60120": "Fayans 60×120 cm",
-      "custom": "Özel ebat (projeye göre)"
+      "thickness": "1–5 cm kalınlık"
     },
     "finishHeading": "Yüzey Seçenekleri",
     "edgeHeading": "Kenar Profilleri",
     "finishDesc": {
-      "cilali": "Parlak, yansımalı",
-      "honlu": "Mat, pürüzsüz",
-      "patinato": "Hafif dokulu, mat",
-      "eskitme": "Antik görünüm"
+      "polished": "Parlak, yansıtıcı",
+      "honed": "Mat, pürüzsüz",
+      "brushed": "Hafif dokulu, mat",
+      "split": "Doğal kırık yüzey",
+      "bushhammered": "Kaba dokulu, kaymaz"
     },
     "finishAlt": "{finish} yüzey dokusu",
-    "usageEyebrow": "03 — KULLANIM ALANLARI",
+    "usageEyebrow": "02 — KULLANIM ALANLARI",
     "usageTitle": "Kullanım Alanları",
     "usage": {
       "floor": "İç Zemin",
@@ -448,14 +455,14 @@
       "facade": "Cephe",
       "pool": "Havuz Çevresi"
     },
-    "projectsEyebrow": "04 — REFERANSLAR",
+    "projectsEyebrow": "03 — REFERANSLAR",
     "projectsTitle": "Bu Taşla Yapılan Projeler",
-    "similarEyebrow": "05 — BENZER ÜRÜNLER",
+    "similarEyebrow": "BENZER ÜRÜNLER",
     "similarTitle": "Benzer Ürünler",
     "panel": {
       "thickness": "Kalınlık",
-      "maxSlab": "Maks. strip",
-      "finishes": "Yüzey",
+      "availableSize": "Mevcut Ebatlar",
+      "finishes": "Yüzeyler",
       "edges": "Kenarlar",
       "lead": "Temin süresi",
       "leadValue": "10 – 15 gün",
@@ -465,60 +472,52 @@
     },
     "notFound": "Ürün bulunamadı",
     "notFoundBody": "Aradığınız ürün kaldırılmış ya da adresi değişmiş olabilir.",
-    "backToCatalog": "Katalog’a dön"
+    "backToCatalog": "Kataloğa dön"
   },
   "production": {
     "eyebrow": "ÜRETİM & TESİS",
-    "title": "EBATLAMA VE YÜZEY İŞLEME",
+    "title": "YÜZEY İŞLEME VE EBATLAMA",
     "lede": "Tesisimiz ebatlama ve yüzey işleme hatları üzerine kurulu. Gelen stripi projenin istediği ölçü, yüzey ve kenara getiriyoruz — kendi ürünümüzde de, fason işlem için gönderilen malzemede de aynı hat çalışıyor.",
     "imageAlt": "Ebatlama hattı genel görünüm",
-    "meta": "38.000 m² KAPALI ALAN",
+    "meta": "4.000 m² KAPALI ALAN",
     "flowEyebrow": "01 — ÜRETİM AKIŞI",
     "flowTitle": "Taş Hangi Aşamalardan Geçiyor",
-    "flowBody": "Aşağıdaki akışta hangi adımın kendi tesisimizde, hangisinin anlaşmalı tesislerde yapıldığını açıkça işaretledik. Süreci olduğu gibi anlatmayı tercih ediyoruz: her adımda işi kimin yaptığını baştan bilirsiniz.",
+    "flowBody": "Aşağıdaki akış, taşı tedarikten sevkiyata kadar tesislerimizde adım adım izler; böylece her aşamada ne yapıldığını bilirsiniz.",
     "owner": {
       "inhouse": "Tesiste",
-      "outsourced": "Anlaşmalı Tesis",
+      "outsourced": "Tesisimiz",
       "supply": "Tedarik"
     },
     "ownerNote": {
       "inhouse": "Kendi tesisimizde, kendi ekibimizle.",
-      "outsourced": "Anlaşmalı tesislerde, bizim kontrolümüzde.",
+      "outsourced": "Tesislerimizde, kendi ekibimizle.",
       "supply": "Seçilmiş ocaklardan temin edilir."
     },
     "linesEyebrow": "02 — HATLARIMIZ",
-    "linesTitle": "İki Üretim Hattı",
+    "linesTitle": "Üretim Hattımız",
     "lines": {
       "ebatlama": {
         "title": "Ebatlama Hattı",
-        "body": "Otomatik köprü kesme ve kalibrasyon ile stripler standart ölçülere ya da projeye özel ebatlara getirilir. Kenar düzgünlüğü ve ölçü toleransı her partide kontrol edilir.",
+        "body": "Otomatik kesim ve kalibrasyon ile stripler standart ölçülere ya da projeye özel ebatlara getirilir. Kenar düzgünlüğü ve ölçü toleransı her partide kontrol edilir.",
         "specs": {
-          "bridges": {
-            "value": "4",
-            "label": "Ebatlama Köprüsü"
-          },
           "thickness": {
-            "value": "1,2 / 2 / 3 cm",
+            "value": "1–5 cm",
             "label": "Kalınlık"
           },
-          "minSize": {
-            "value": "10 cm",
-            "label": "Min. Ebat"
-          },
-          "maxSize": {
-            "value": "150 cm",
-            "label": "Maks. Ebat"
+          "sizes": {
+            "value": "Her Ölçü",
+            "label": "Ebat"
           },
           "tolerance": {
             "value": "±1 mm",
             "label": "Tolerans"
           }
         },
-        "imageAlt": "Otomatik ebatlama köprüsü çalışırken"
+        "imageAlt": "Ebatlama hattı çalışırken"
       },
       "yuzey": {
         "title": "Yüzey İşleme Hattı",
-        "body": "Dolgu (çimento), yüzey (cila, polisaj, honlu, patinato) ve kenar (eskitme, kırma, düz, pah, bulnoz) işlemleri aynı tesiste uygulanır. Her taş kategorisine uygun aşındırıcı ve devir ayarıyla, mimari projenin istediği dokuya göre çalışılır.",
+        "body": "Dolgu (çimento), yüzey (cilalı, honlu, fırçalı, çekiçli) ve kenar (eskitme, patlatma, düz, kırma, pah, bulnoz) işlemlerinin tamamı aynı tesiste uygulanır. Aşındırıcı ve devir, her taş kategorisine ve projenin istediği dokuya göre ayarlanır.",
         "specs": {
           "finishes": {
             "value": "4",
@@ -529,7 +528,7 @@
             "label": "Polisaj Hattı"
           },
           "capacity": {
-            "value": "180.000 m²",
+            "value": "120.000 m²",
             "label": "Yıllık Kapasite"
           },
           "calibration": {
@@ -543,6 +542,26 @@
     "finishEyebrow": "03 — YÜZEY SEÇENEKLERİ",
     "finishTitle": "Dört Bitiş",
     "finishBody": "Aynı taş, yüzey işlemesine göre bambaşka görünür. Projenize hangisinin uyduğundan emin değilseniz dört bitişi birlikte numune olarak gönderiyoruz.",
+    "edgeEyebrow": "03b — KENAR PROFİLLERİ",
+    "edgeTitle": "Altı Kenar Profili",
+    "edgeBody": "Kenar, karonun zeminde ve duvar birleşiminde nasıl göründüğünü yüzey kadar değiştirir. Altı profilin tamamını kendi hattımızda, aynı ±1 mm toleransla işliyoruz.",
+    "edgeAlt": "{edge} kenar profili",
+    "edge": {
+      "tumbled": "Eskitme",
+      "split": "Patlatma",
+      "straight": "Düz",
+      "chipped": "Kırma",
+      "beveled": "Pah",
+      "bullnose": "Bulnoz"
+    },
+    "edgeDesc": {
+      "tumbled": "Eskitilmiş, yumuşatılmış köşe",
+      "split": "Doğal kırık yüzey",
+      "straight": "Gönyeli kesim, keskin kenar",
+      "chipped": "Elle kırılmış, rustik kenar",
+      "beveled": "Açılı, pahlı kenar",
+      "bullnose": "Yuvarlatılmış, tam radyus"
+    },
     "qualityEyebrow": "04 — KALİTE KONTROL",
     "qualityTitle": "Her Parti Kontrol Edilir",
     "quality": {
@@ -556,13 +575,40 @@
       },
       "packing": {
         "title": "Paketleme Standardı",
-        "body": "Isıl işlem görmüş ahşap kasa ve palet, köşe koruma ve ara ayırıcı ile nakliyeye uygun paketleme; sevkiyat öncesi fotoğraflı kayıt."
+        "body": "Isıl işlem görmüş ahşap kasa ve palet, köşe koruma ve ara ayırıcı ile konteyner taşımasına uygun paketleme; sevkiyat öncesi fotoğraflı kayıt."
       }
+    },
+    "galleryEyebrow": "03 — TESİSİN İÇİNDEN",
+    "galleryTitle": "Üretim Alanından Kareler",
+    "galleryBody": "Kendi tesisimizden on yedi kare: kesim, yüzey işleme, kenar işlem, seleksiyon ve paketleme — taşın tesiste izlediği gerçek yol.",
+    "galleryOpen": "Fotoğrafı tam ekran aç",
+    "galleryClose": "Kapat",
+    "galleryHint": "Yakınlaştırmak için tıklayın · kaydırmak için sürükleyin · kapatmak için Esc",
+    "galleryPrev": "Önceki fotoğraf",
+    "galleryNext": "Sonraki fotoğraf",
+    "gallery": {
+      "s01": "Sevkiyat alanında bekleyen paketli kasalar",
+      "s02": "İşleme holünün genel görünümü",
+      "s03": "Çok kafalı yüzey işleme hattı çalışırken",
+      "s04": "Stripi hatta taşıyan kalibrasyon merdaneleri",
+      "s05": "Cila hattı — operatör biten karoyu banttan alırken",
+      "s06": "Kenar işlem: ebatlı karolar makineden çıkıp istiflenirken",
+      "s07": "Uzun cila hattı, motor motor",
+      "s08": "Paketleme öncesi son kontrol: traverten karo elle inceleniyor",
+      "s09": "Toz emişli kenar profil makinesi",
+      "s10": "Seleksiyon ve kasalama alanı",
+      "s11": "Çift diskli makine karoları ölçüye getirirken",
+      "s12": "Su soğutmalı blok kesimi",
+      "s13": "Köprü kesme stripi boya keserken",
+      "s14": "Kesimde plakalara açılmış bir blok",
+      "s15": "Kapalı depo, sevkiyata hazır kasalar",
+      "s16": "Sahada yükleme — tıra yüklenen paletler",
+      "s17": "Ebatlama ve yüzey işleme holünün geniş görünümü"
     },
     "statsEyebrow": "— TESİS",
     "stats": {
       "area": {
-        "value": "38.000 m²",
+        "value": "4.000 m²",
         "label": "Kapalı Alan"
       },
       "lines": {
@@ -570,7 +616,7 @@
         "label": "Üretim Hattı"
       },
       "capacity": {
-        "value": "180.000 m²",
+        "value": "120.000 m²",
         "label": "Yıllık Kapasite"
       },
       "tolerance": {
@@ -629,12 +675,12 @@
         "body": "Uygun ocakları belirleyip blokları yerinde değerlendiriyoruz. Gerekirse numune için küçük parti çıkarıyoruz."
       },
       "coordinate": {
-        "title": "Kesim Koordinasyonu",
-        "body": "Blokların strip ve plakaya kesimini anlaşmalı tesiste organize ediyor, kalınlık ve kesim planını biz veriyoruz."
+        "title": "Tesisimizde Kesim",
+        "body": "Bloklar tesislerimizde, belirlediğimiz kalınlık ve kesim planına göre strip ve plakaya kesilir."
       },
       "intake": {
         "title": "Tesise Giriş ve Kontrol",
-        "body": "Gelen stripler tesisimizde sayım ve yüzey kontrolünden geçiyor; uygun olanlar ebatlama hattına alınıyor."
+        "body": "Tesise gelen blok ve stripler sayım ve yüzey kontrolünden geçiyor; uygun olanlar yüzey işleme ve ebatlama hatlarına alınıyor."
       }
     },
     "whyEyebrow": "04 — SEÇİLMİŞ OCAKLARLA TEDARİK",
@@ -663,13 +709,13 @@
   "corporate": {
     "eyebrow": "KURUMSAL",
     "title": "MEKMER HAKKINDA",
-    "lede": "Pamukkale, Denizli’de kurulu bir doğal taş işleme ve satış firmasıyız. Seçilmiş ocaklardan temin ettiğimiz taşı kendi tesisimizde ebatlayıp yüzey ve kenar işlemesinden geçiriyor, ebatlı ürün olarak yurt içi pazara satıyoruz; aynı hatlarda fason işlem hizmeti veriyoruz.",
+    "lede": "Pamukkale, Denizli’de kurulu bir doğal taş işleme ve satış firmasıyız. Seçilmiş ocaklardan temin ettiğimiz taşı kendi tesisimizde ebatlayıp yüzey ve kenar işlemesinden geçiriyor, bitmiş ürünü dünya geneline satıyoruz; aynı hatlarda fason işlem hizmeti de veriyoruz.",
     "imageAlt": "Tesis iç mekân genel görünüm",
-    "meta": "PAMUKKALE · DENİZLİ",
+    "meta": "PAMUKKALE · DENİZLİ, TÜRKİYE",
     "whoEyebrow": "01 — BİZ KİMİZ",
     "whoTitle": "Neler Yapıyoruz",
     "whoBody1": "Doğal taş sektöründe iş parçalı yürür: ocak işletmek, blok kesmek, ebatlamak ve satmak birbirinden ayrı uzmanlıklar. Biz zincirin bitmiş ürüne en yakın halkasında uzmanlaştık — ebatlama, yüzey işleme ve kenar işlem. Mimarın projede gördüğü ölçü, doku ve kenar burada şekilleniyor.",
-    "whoBody2": "Seçilmiş ocaklardan damar ve renk tutarlılığına göre blok, strip ve plaka temin ediyor, kalınlık ve kesim planını kendimiz çıkarıyoruz. Kendi tesisimizde ebatlama, yüzey işleme ve kenar işlemlerini yapıyor; taşı tek tek seleksiyondan geçirip paketliyor ve yurt içine sevk ediyoruz. Aynı hattı fason işlem için de çalıştırıyoruz: müşterinin gönderdiği stripi istenen ebat, yüzey ve kenarda işleyip teslim ediyoruz.",
+    "whoBody2": "Seçilmiş ocaklardan damar ve renk tutarlılığına göre blok, strip ve plaka temin ediyor, kalınlık ve kesim planını kendimiz çıkarıyoruz. Ebatlama, yüzey işleme ve kenar işlemlerini kendi tesisimizde yapıyor; taşı tek tek seleksiyondan geçirip paketliyor ve dünya genelindeki müşterilerimize sevk ediyoruz. Aynı hattı fason işlem için de çalıştırıyoruz: müşterinin gönderdiği stripi istenen ebat, yüzey ve kenarda işleyip teslim ediyoruz.",
     "facts": {
       "what": {
         "label": "Ne yapıyoruz",
@@ -680,12 +726,12 @@
         "value": "Pamukkale, Denizli"
       },
       "model": {
-        "label": "Model",
-        "value": "Fason işlem + ebatlı ürün satışı"
+        "label": "Çalışma modeli",
+        "value": "Ürün satışı + fason işlem"
       },
       "scale": {
         "label": "Tesis",
-        "value": "38.000 m² kapalı alan"
+        "value": "4.000 m² kapalı alan"
       }
     },
     "principlesEyebrow": "02 — ÇALIŞMA İLKELERİMİZ",
@@ -732,12 +778,12 @@
     "certNo": "Belge no",
     "certValid": "Geçerlilik",
     "certOnRequest": "Talep üzerine paylaşılır",
-    "exportEyebrow": "04 — SEVKİYAT",
+    "exportEyebrow": "SEVKİYAT",
     "exportTitle": "Nasıl Sevk Ediyoruz",
-    "exportBody": "Ebatlı ürünü ısıl işlem görmüş ahşap kasa ve palet üzerinde paketleyip tır ile Türkiye genelinde sevk ediyoruz. Yükleme planı, sevk evrakı ve nakliye organizasyonu bizde; alıcı tarafta sadece boşaltma kalır.",
+    "exportBody": "Bitmiş ürünü ısıl işlem görmüş ahşap kasa ve palet üzerinde paketleyip tır ya da gemi konteyneri ile sevk ediyoruz. Yükleme planı, sevk ve gümrük evrakı ile nakliye organizasyonu bizde; alıcı tarafta sadece boşaltma kalır.",
     "exportStats": {
       "countries": {
-        "value": "Türkiye",
+        "value": "Uluslararası",
         "label": "Sevkiyat Ağı"
       },
       "continents": {
@@ -745,8 +791,8 @@
         "label": "Paketleme"
       },
       "container": {
-        "value": "Tır",
-        "label": "Araç"
+        "value": "Tır · Konteyner · Gemi",
+        "label": "Taşıma"
       }
     },
     "careerEyebrow": "— KARİYER",
@@ -769,7 +815,7 @@
     "factArea": "Uygulama alanı",
     "stonesEyebrow": "02 — KULLANILAN TAŞLAR",
     "stonesTitle": "Bu Projede Kullanılan Taşlar",
-    "stonesBody": "Taşa tıklayarak teknik özelliklerini, mevcut ebatlarını ve yüzey seçeneklerini görebilirsiniz.",
+    "stonesBody": "Taşa tıklayarak mevcut ebatlarını ve yüzey seçeneklerini görebilirsiniz.",
     "appEyebrow": "03 — UYGULAMA",
     "appTitle": "Nerede Ne Kullanıldı",
     "app": {
@@ -835,7 +881,7 @@
     "channels": {
       "phone": {
         "label": "Telefon",
-        "value": "+90 542 660 80 85",
+        "value": "+90 533 623 90 00",
         "note": "Hafta içi 08:00 – 17:00"
       },
       "email": {
@@ -846,7 +892,7 @@
       "address": {
         "label": "Adres",
         "value": "Akhan, Cafer Sadık Abalıoğlu Blv. No: 119",
-        "note": "20180 Pamukkale / Denizli"
+        "note": "20180 Pamukkale / Denizli, Türkiye"
       }
     },
     "formEyebrow": "01 — FORM",
@@ -889,7 +935,7 @@
     },
     "success": {
       "title": "Talebiniz alındı",
-      "body": "En kısa sürede, en geç 48 saat içinde dönüş yapacağız. Acil bir durum varsa +90 542 660 80 85 numarasından ulaşabilirsiniz.",
+      "body": "En kısa sürede, en geç 48 saat içinde dönüş yapacağız. Acil bir durum varsa +90 533 623 90 00 numarasından ulaşabilirsiniz.",
       "again": "Yeni mesaj gönder"
     },
     "deptEyebrow": "02 — MUHATAPLAR",
@@ -898,11 +944,11 @@
     "dept": {
       "sales": {
         "title": "Satış ve Teklif",
-        "body": "Yurt içi satış, fiyat teklifi ve ebat/yüzey danışmanlığı."
+        "body": "Satış, fiyat teklifi ve ebat/yüzey danışmanlığı."
       },
       "export": {
         "title": "Sevkiyat ve Lojistik",
-        "body": "Yükleme planı, nakliye organizasyonu ve teslim takibi."
+        "body": "Yükleme planı, nakliye ve gümrük evrakı, teslim takibi."
       },
       "sample": {
         "title": "Numune",
@@ -924,7 +970,7 @@
     "sections": [
       {
         "title": "Veri Sorumlusu",
-        "body": "Veri sorumlusu, Akhan, Cafer Sadık Abalıoğlu Blv. No: 119, 20180 Pamukkale / Denizli adresinde faaliyet gösteren MEKMER’dır. Başvurularınızı info{'@'}mekmer.com adresine ya da +90 542 660 80 85 numarasına iletebilirsiniz."
+        "body": "Veri sorumlusu, Akhan, Cafer Sadık Abalıoğlu Blv. No: 119, 20180 Pamukkale / Denizli adresinde faaliyet gösteren MEKMER’dir. Başvurularınızı info{'@'}mekmer.com adresine ya da +90 533 623 90 00 numarasına iletebilirsiniz."
       },
       {
         "title": "İşlenen Kişisel Veriler",
@@ -940,7 +986,7 @@
       },
       {
         "title": "Aktarım",
-        "body": "Form gönderimleri, şirketin kendi e-posta altyapısı üzerinden ilgili birime iletilir. Talebiniz bir ocak ya da anlaşmalı kesim tesisiyle koordinasyon gerektiriyorsa yalnızca işin yürütülmesi için gereken asgari bilgi paylaşılır; iletişim bilgileriniz bu kapsamda paylaşılmaz. Kullanılan e-posta sağlayıcısının sunucuları yurt dışında bulunuyorsa bu durum yurt dışı aktarım sayılır ve açık rızanıza tabidir."
+        "body": "Form gönderimleri, şirketin kendi e-posta altyapısı üzerinden ilgili birime iletilir. Talebiniz bir ocakla koordinasyon gerektiriyorsa yalnızca işin yürütülmesi için gereken asgari bilgi paylaşılır; iletişim bilgileriniz bu kapsamda paylaşılmaz. Kullanılan e-posta sağlayıcısının sunucuları yurt dışında bulunuyorsa bu durum yurt dışı aktarım sayılır ve açık rızanıza tabidir."
       },
       {
         "title": "Saklama Süresi",

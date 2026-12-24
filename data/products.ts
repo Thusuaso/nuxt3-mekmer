@@ -36,6 +36,8 @@ interface ScannedCatalog {
     categoryLabel: string
     name: string
     desc: string
+    nameTr: string
+    descTr: string
     color: string
     finish: string
     finishes: string[]
@@ -71,6 +73,9 @@ export interface Product {
   categoryLabel: string
   /** urun.json → desc. Boşsa detay sayfası genel metne düşer, sayfa kırılmaz. */
   desc: string
+  /** urun.json → nameTr / descTr; okumak için useProductText() kullan */
+  nameTr: string
+  descTr: string
   /**
    * Detay sayfasındaki teknik değer tablosunun anahtarı.
    * null ise o bölüm hiç gösterilmez — tanımadığımız bir taş grubuna
@@ -180,6 +185,8 @@ const demoProducts: Product[] = demoSeeds.filter((seed) => isActiveCategory(seed
   category: seed.category,
   categoryLabel: seed.categoryLabel,
   desc: '',
+  nameTr: '',
+  descTr: '',
   specsType: seed.category as StoneType,
   color: seed.color,
   finish: seed.finish,
@@ -207,6 +214,8 @@ const scannedProducts: Product[] = catalogData.products.map((entry) => ({
   category: entry.category,
   categoryLabel: categoryLabel(entry.category),
   desc: entry.desc,
+  nameTr: entry.nameTr,
+  descTr: entry.descTr,
   specsType: (entry.specsType as StoneType | null) ?? null,
   color: entry.color as StoneColor,
   finish: entry.finish as StoneFinish,

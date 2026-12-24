@@ -7,7 +7,8 @@
 
 /** üstteki 3 iletişim kanalı kartı */
 export const contactChannels = [
-  { id: 'phone', icon: 'lucide:phone', href: 'tel:+905426608085' },
+  // numara dile göre değişir: locale → footer.phoneHref (contact.vue tel: linkini kurar)
+  { id: 'phone', icon: 'lucide:phone', href: 'tel:' },
   { id: 'email', icon: 'lucide:mail', href: 'mailto:info@mekmer.com' },
   { id: 'address', icon: 'lucide:map-pin', href: '' },
 ] as const

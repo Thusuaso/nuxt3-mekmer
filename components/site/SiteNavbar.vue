@@ -74,6 +74,7 @@ onBeforeUnmount(() => {
         </div>
 
         <div class="nav-right">
+          <SiteLangSwitch />
 
           <NuxtLink :to="localePath('/contact')" class="btn btn-pri nav-cta">
             {{ t('nav.cta') }}
@@ -428,6 +429,17 @@ onBeforeUnmount(() => {
 
   .burger {
     display: block;
+  }
+}
+
+.nav-cta {
+  white-space: nowrap;
+}
+
+/* telefonda yer dar: teklif butonu gizlenir, dil seçici ve menü ikonu kalır */
+@media (max-width: 560px) {
+  .nav-right .nav-cta {
+    display: none;
   }
 }
 

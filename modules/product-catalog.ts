@@ -64,6 +64,9 @@ export interface ScannedProduct {
   categoryLabel: string
   name: string
   desc: string
+  /** Türkçe sayfa için; boşsa ad İngilizceden türetilir, açıklama genel metne düşer */
+  nameTr: string
+  descTr: string
   color: string
   /** kartta gösterilen öne çıkan yüzey */
   finish: string
@@ -373,6 +376,8 @@ export function scanCatalog(root: string): ScanResult {
         categoryLabel: def.label,
         name: str(meta.name, prettify(slug)),
         desc: str(meta.desc ?? meta.description),
+        nameTr: str(meta.nameTr),
+        descTr: str(meta.descTr),
         color: pick(meta.color, COLORS, 'bej', 'color', where, warnings),
         finish: pick(meta.finish, FINISHES, finishes[0], 'finish', where, warnings),
         finishes,

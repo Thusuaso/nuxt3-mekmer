@@ -45,7 +45,7 @@ useSeoMeta({
           :is="channel.href ? 'a' : 'div'"
           v-for="channel in contactChannels"
           :key="channel.id"
-          :href="channel.href || undefined"
+          :href="channel.id === 'phone' ? `tel:${t('footer.phoneHref')}` : channel.href || undefined"
           class="channel card rev"
         >
           <iconify-icon :icon="channel.icon" class="ch-icon" />

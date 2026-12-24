@@ -9,7 +9,8 @@ import {
 } from '~/data/products'
 import { projects, showProjects } from '~/data/site'
 
-const { t, te } = useI18n()
+const { t, te, locale } = useI18n()
+const { productName, productDesc, categoryName, sizeText } = useProductText()
 const localePath = useLocalePath()
 const route = useRoute()
 const { src } = useImage()
@@ -55,7 +56,8 @@ watch(slug, () => (activeShot.value = 0))
    her ürün için metin yazılmasını beklemeden sayfa anlamlı kalır. */
 
 const description = computed(() => {
-  if (item.value.desc) return item.value.desc
+  const own = productDesc(item.value)
+  if (own) return own
 
   const specific = `productCopy.${item.value.slug}.body`
   if (te(specific)) return t(specific)
@@ -64,8 +66,8 @@ const description = computed(() => {
   if (item.value.specsType && te(byType)) return t(byType)
 
   return t('product.bodyFallback', {
-    name: item.value.name,
-    type: item.value.categoryLabel.toLocaleLowerCase('tr'),
+    name: productName(item.value),
+    type: categoryName(item.value.category).toLocaleLowerCase(locale.value),
     region: item.value.region,
   })
 })
@@ -128,9 +130,9 @@ useHead(() => ({
         '@context': 'https://schema.org',
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteUrl}/` },
-          { '@type': 'ListItem', position: 2, name: 'Products', item: `${siteUrl}/products` },
-          { '@type': 'ListItem', position: 3, name: item.value.name },
+          { '@type': 'ListItem', position: 1, name: t('product.breadcrumbHome'), item: siteUrl + localePath('/') },
+          { '@type': 'ListItem', position: 2, name: t('product.breadcrumbCatalog'), item: siteUrl + localePath('/products') },
+          { '@type': 'ListItem', position: 3, name: productName(item.value) },
         ],
       }),
     },
@@ -138,11 +140,11 @@ useHead(() => ({
 }))
 
 useSeoMeta({
-  title: () => item.value.name,
+  title: () => productName(item.value),
   description: () => metaDescription.value,
   ogImage: () => absolute(item.value.images[0] ?? '/og-mekmer.jpg'),
-  ogImageAlt: () => item.value.name,
-  ogTitle: () => `${item.value.name} — ${t('brand.name')}`,
+  ogImageAlt: () => productName(item.value),
+  ogTitle: () => `${productName(item.value)} — ${t('brand.name')}`,
   ogDescription: () => metaDescription.value,
 })
 </script>
@@ -157,7 +159,7 @@ useSeoMeta({
         {{ t('product.breadcrumbCatalog') }}
       </NuxtLink>
       <span class="mono sep" aria-hidden="true">/</span>
-      <span class="mono current" aria-current="page">{{ item.name }}</span>
+      <span class="mono current" aria-current="page">{{ productName(item) }}</span>
     </nav>
 
     <!-- ── galeri + yapışkan bilgi paneli ───────────────────── -->
@@ -171,7 +173,7 @@ useSeoMeta({
               :key="shot.file"
               :src="src(shot.local, shot.placeholder)"
               :data-img="shot.file"
-              :alt="`${item.name} — ${t('catalog.imageAlt')}`"
+              :alt="`${productName(item)} — ${t('catalog.imageAlt')}`"
               :fetchpriority="i === 0 ? 'high' : undefined"
               :loading="i === 0 ? undefined : 'lazy'"
             >
@@ -184,7 +186,7 @@ useSeoMeta({
               type="button"
               class="thumb"
               :class="{ active: i === activeShot }"
-              :aria-label="t('product.galleryThumbLabel', { name: item.name, n: shot.n })"
+              :aria-label="t('product.galleryThumbLabel', { name: productName(item), n: shot.n })"
               :aria-current="i === activeShot ? 'true' : undefined"
               @click="activeShot = i"
             >
@@ -203,10 +205,10 @@ useSeoMeta({
         <aside class="panel rev">
           <div class="panel-card">
             <p class="mono meta">
-              {{ item.categoryLabel }} · {{ item.region }}
+              {{ categoryName(item.category) }} · {{ item.region }}
             </p>
 
-            <h1>{{ item.name }}</h1>
+            <h1>{{ productName(item) }}</h1>
 
             <span class="stock" :class="{ 'is-in': item.stock === 'instock' }">
               <span class="dot" aria-hidden="true" />
@@ -222,7 +224,7 @@ useSeoMeta({
               </div>
               <div>
                 <dt class="mono">{{ t('product.panel.availableSize') }}</dt>
-                <dd>{{ sizeOptions.join(' · ') }}</dd>
+                <dd>{{ sizeOptions.map(sizeText).join(' · ') }}</dd>
               </div>
               <div>
                 <dt class="mono">{{ t('product.panel.finishes') }}</dt>
@@ -268,7 +270,7 @@ useSeoMeta({
 
             <ul class="size-list">
               <li v-for="size in sizeOptions" :key="size">
-                <span>{{ size }}</span>
+                <span>{{ sizeText(size) }}</span>
               </li>
             </ul>
 

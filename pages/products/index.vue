@@ -8,6 +8,7 @@ import {
 } from '~/data/products'
 
 const { t } = useI18n()
+const { categoryName } = useProductText()
 const localePath = useLocalePath()
 const route = useRoute()
 const router = useRouter()
@@ -81,7 +82,7 @@ const filtered = computed(() => {
   if (sort.value === 'type') {
     return [...list].sort(
       (a, b) =>
-        a.categoryLabel.localeCompare(b.categoryLabel, 'tr') ||
+        categoryName(a.category).localeCompare(categoryName(b.category), 'tr') ||
         a.name.localeCompare(b.name, 'tr'),
     )
   }

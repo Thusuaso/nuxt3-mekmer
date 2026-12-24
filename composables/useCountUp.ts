@@ -1,6 +1,6 @@
 /**
  * Sayaç animasyonu — eleman görünür alana girdiğinde 0'dan hedefe sayar.
- * 1800ms, ease-out (cubic), tr-TR binlik ayracıyla formatlanır.
+ * 1800ms, ease-out (cubic), dile göre binlik ayracıyla formatlanır.
  *
  * Kullanım:
  *   const el = ref<HTMLElement | null>(null)
@@ -11,7 +11,11 @@ export function useCountUp(
   to: number,
   duration = 1800,
 ) {
-  const display = ref(prefersReducedMotion() ? to.toLocaleString('tr-TR') : '0')
+  // İngilizcede 120,000 — Türkçede 120.000
+  const { locale } = useI18n()
+  const format = (n: number) => n.toLocaleString(locale.value === 'tr' ? 'tr-TR' : 'en-US')
+
+  const display = ref(prefersReducedMotion() ? format(to) : '0')
 
   onMounted(() => {
     // hareket azaltma: son değer baştan yazılı, animasyon kurma
@@ -28,10 +32,10 @@ export function useCountUp(
             const linear = Math.min((now - start) / duration, 1)
             const eased = 1 - Math.pow(1 - linear, 3)
 
-            display.value = Math.floor(to * eased).toLocaleString('tr-TR')
+            display.value = format(Math.floor(to * eased))
 
             if (linear < 1) requestAnimationFrame(step)
-            else display.value = to.toLocaleString('tr-TR')
+            else display.value = format(to)
           }
           requestAnimationFrame(step)
         })

@@ -1,6 +1,7 @@
 {
   "name": "Ürünün görünen adı",
-  "desc": "Ürün detay sayfasında çıkacak açıklama. 2-4 cümle yeter. Boş bırakırsan genel bir metin gösterilir, sayfa kırılmaz.",
+  "desc": "İngilizce açıklama. 2-4 cümle yeter. Boş bırakırsan genel bir metin gösterilir, sayfa kırılmaz.",
+  "descTr": "Aynı açıklamanın Türkçesi (site iki dilli). Boş bırakırsan Türkçe sayfada genel bir metin gösterilir.",
   "images": [
     "https://ornek.com/foto-1.jpg",
     "https://ornek.com/foto-2.jpg",
