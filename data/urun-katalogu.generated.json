@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T09:22:02.824Z",
+  "generatedAt": "2026-12-28T10:33:43.733Z",
   "categories": [
     {
       "id": "traverten",
       "label": "Travertine",
       "desc": "",
       "order": 0,
-      "count": 27
+      "count": 28
     }
   ],
   "products": [
@@ -87,7 +87,19 @@
         "/images/urunler/traverten/silver/silver-3.webp",
         "/images/urunler/traverten/silver/silver-4.webp",
         "/images/urunler/traverten/silver/silver-5.webp",
-        "/images/urunler/traverten/silver/silver-6.webp"
+        "/images/urunler/traverten/silver/silver-6.webp",
+        "/images/urunler/traverten/silver/silver-7.webp",
+        "/images/urunler/traverten/silver/silver-8.webp",
+        "/images/urunler/traverten/silver/silver-9.webp",
+        "/images/urunler/traverten/silver/silver-10.webp",
+        "/images/urunler/traverten/silver/silver-11.webp",
+        "/images/urunler/traverten/silver/silver-12.webp",
+        "/images/urunler/traverten/silver/silver-13.webp",
+        "/images/urunler/traverten/silver/silver-14.webp",
+        "/images/urunler/traverten/silver/silver-15.webp",
+        "/images/urunler/traverten/silver/silver-16.webp",
+        "/images/urunler/traverten/silver/silver-17.webp",
+        "/images/urunler/traverten/silver/silver-18.webp"
       ],
       "specsType": "traverten",
       "order": 2
@@ -128,7 +140,18 @@
         "/images/urunler/traverten/silver-grey/silver-grey-3.webp",
         "/images/urunler/traverten/silver-grey/silver-grey-4.webp",
         "/images/urunler/traverten/silver-grey/silver-grey-5.webp",
-        "/images/urunler/traverten/silver-grey/silver-grey-6.webp"
+        "/images/urunler/traverten/silver-grey/silver-grey-6.webp",
+        "/images/urunler/traverten/silver-grey/silver-grey-7.webp",
+        "/images/urunler/traverten/silver-grey/silver-grey-8.webp",
+        "/images/urunler/traverten/silver-grey/silver-grey-9.webp",
+        "/images/urunler/traverten/silver-grey/silver-grey-10.webp",
+        "/images/urunler/traverten/silver-grey/silver-grey-11.webp",
+        "/images/urunler/traverten/silver-grey/silver-grey-12.webp",
+        "/images/urunler/traverten/silver-grey/silver-grey-13.webp",
+        "/images/urunler/traverten/silver-grey/silver-grey-14.webp",
+        "/images/urunler/traverten/silver-grey/silver-grey-15.webp",
+        "/images/urunler/traverten/silver-grey/silver-grey-16.webp",
+        "/images/urunler/traverten/silver-grey/silver-grey-17.webp"
       ],
       "specsType": "traverten",
       "order": 3
@@ -170,7 +193,9 @@
         "/images/urunler/traverten/silverelo/silverelo-4.webp",
         "/images/urunler/traverten/silverelo/silverelo-5.webp",
         "/images/urunler/traverten/silverelo/silverelo-6.webp",
-        "/images/urunler/traverten/silverelo/silverelo-7.webp"
+        "/images/urunler/traverten/silverelo/silverelo-7.webp",
+        "/images/urunler/traverten/silverelo/silverelo-8.webp",
+        "/images/urunler/traverten/silverelo/silverelo-9.webp"
       ],
       "specsType": "traverten",
       "order": 4
@@ -911,9 +936,12 @@
         "/images/urunler/traverten/scabos/scabos-1.webp",
         "/images/urunler/traverten/scabos/scabos-2.webp",
         "/images/urunler/traverten/scabos/scabos-3.webp",
-        "/images/urunler/traverten/scabos/scabos-4.webp",
-        "/images/urunler/traverten/scabos/scabos-5.webp",
-        "/images/urunler/traverten/scabos/scabos-6.webp"
+        "/images/urunler/traverten/scabos/scabos-7.webp",
+        "/images/urunler/traverten/scabos/scabos-8.webp",
+        "/images/urunler/traverten/scabos/scabos-9.webp",
+        "/images/urunler/traverten/scabos/scabos-10.webp",
+        "/images/urunler/traverten/scabos/scabos-11.webp",
+        "/images/urunler/traverten/scabos/scabos-12.webp"
       ],
       "specsType": "traverten",
       "order": 22
@@ -1037,13 +1065,64 @@
       "images": [
         "/images/urunler/traverten/yellow/yellow-1.webp",
         "/images/urunler/traverten/yellow/yellow-2.webp",
-        "/images/urunler/traverten/yellow/yellow-3.webp",
-        "/images/urunler/traverten/yellow/yellow-4.webp",
         "/images/urunler/traverten/yellow/yellow-5.webp",
-        "/images/urunler/traverten/yellow/yellow-6.webp"
+        "/images/urunler/traverten/yellow/yellow-7.webp",
+        "/images/urunler/traverten/yellow/yellow-8.webp",
+        "/images/urunler/traverten/yellow/yellow-9.webp",
+        "/images/urunler/traverten/yellow/yellow-10.webp",
+        "/images/urunler/traverten/yellow/yellow-11.webp",
+        "/images/urunler/traverten/yellow/yellow-12.webp",
+        "/images/urunler/traverten/yellow/yellow-13.webp"
       ],
       "specsType": "traverten",
       "order": 25
+    },
+    {
+      "slug": "yellow-gold",
+      "category": "traverten",
+      "categoryLabel": "Travertine",
+      "name": "Yellow Gold Travertine",
+      "desc": "Yellow Gold Travertine carries deep golden, honey and amber tones with natural brown movement. Its rich colour warms pool surrounds, terraces, kitchens and living areas, and it works just as well on bathroom walls. Laid as a pattern set or in a single size, it gives large floors a sunlit, Mediterranean character.",
+      "nameTr": "",
+      "descTr": "Yellow Gold Traverten, derin altın, bal ve kehribar tonlarını doğal kahve hareketlerle bir araya getirir. Zengin rengi havuz çevresine, teraslara, mutfaklara ve yaşam alanlarına sıcaklık katar; banyo duvarlarında da aynı ölçüde iyi durur. Desen set ya da tek ebat olarak döşendiğinde geniş zeminlere güneşli bir Akdeniz karakteri verir.",
+      "color": "cokrenkli",
+      "finish": "honed",
+      "finishes": [
+        "polished",
+        "honed",
+        "brushed",
+        "split",
+        "filled",
+        "unfilled"
+      ],
+      "edges": [
+        "tumbled",
+        "straight",
+        "chipped",
+        "beveled",
+        "bullnose"
+      ],
+      "lead": "",
+      "specs": [],
+      "maxSize": "30.5×61.0 cm",
+      "stock": "instock",
+      "region": "Denizli",
+      "images": [
+        "/images/urunler/traverten/yellow-gold/yellow-gold-1.webp",
+        "/images/urunler/traverten/yellow-gold/yellow-gold-2.webp",
+        "/images/urunler/traverten/yellow-gold/yellow-gold-3.webp",
+        "/images/urunler/traverten/yellow-gold/yellow-gold-4.webp",
+        "/images/urunler/traverten/yellow-gold/yellow-gold-5.webp",
+        "/images/urunler/traverten/yellow-gold/yellow-gold-6.webp",
+        "/images/urunler/traverten/yellow-gold/yellow-gold-7.webp",
+        "/images/urunler/traverten/yellow-gold/yellow-gold-8.webp",
+        "/images/urunler/traverten/yellow-gold/yellow-gold-9.webp",
+        "/images/urunler/traverten/yellow-gold/yellow-gold-10.webp",
+        "/images/urunler/traverten/yellow-gold/yellow-gold-11.webp",
+        "/images/urunler/traverten/yellow-gold/yellow-gold-12.webp"
+      ],
+      "specsType": "traverten",
+      "order": 26
     },
     {
       "slug": "yellow-vein-cut",
@@ -1084,7 +1163,7 @@
         "/images/urunler/traverten/yellow-vein-cut/yellow-vein-cut-6.webp"
       ],
       "specsType": "traverten",
-      "order": 26
+      "order": 27
     },
     {
       "slug": "red",
@@ -1126,7 +1205,7 @@
         "/images/urunler/traverten/red/red-7.webp"
       ],
       "specsType": "traverten",
-      "order": 27
+      "order": 28
     }
   ],
   "warnings": []
