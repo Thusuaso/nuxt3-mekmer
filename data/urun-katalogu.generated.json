@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T10:33:43.733Z",
+  "generatedAt": "2026-12-28T15:45:10.136Z",
   "categories": [
     {
       "id": "traverten",
@@ -92,14 +92,14 @@
         "/images/urunler/traverten/silver/silver-8.webp",
         "/images/urunler/traverten/silver/silver-9.webp",
         "/images/urunler/traverten/silver/silver-10.webp",
-        "/images/urunler/traverten/silver/silver-11.webp",
         "/images/urunler/traverten/silver/silver-12.webp",
         "/images/urunler/traverten/silver/silver-13.webp",
         "/images/urunler/traverten/silver/silver-14.webp",
         "/images/urunler/traverten/silver/silver-15.webp",
         "/images/urunler/traverten/silver/silver-16.webp",
         "/images/urunler/traverten/silver/silver-17.webp",
-        "/images/urunler/traverten/silver/silver-18.webp"
+        "/images/urunler/traverten/silver/silver-18.webp",
+        "/images/urunler/traverten/silver/silver-19.webp"
       ],
       "specsType": "traverten",
       "order": 2
@@ -140,18 +140,17 @@
         "/images/urunler/traverten/silver-grey/silver-grey-3.webp",
         "/images/urunler/traverten/silver-grey/silver-grey-4.webp",
         "/images/urunler/traverten/silver-grey/silver-grey-5.webp",
-        "/images/urunler/traverten/silver-grey/silver-grey-6.webp",
         "/images/urunler/traverten/silver-grey/silver-grey-7.webp",
         "/images/urunler/traverten/silver-grey/silver-grey-8.webp",
-        "/images/urunler/traverten/silver-grey/silver-grey-9.webp",
         "/images/urunler/traverten/silver-grey/silver-grey-10.webp",
         "/images/urunler/traverten/silver-grey/silver-grey-11.webp",
         "/images/urunler/traverten/silver-grey/silver-grey-12.webp",
         "/images/urunler/traverten/silver-grey/silver-grey-13.webp",
         "/images/urunler/traverten/silver-grey/silver-grey-14.webp",
         "/images/urunler/traverten/silver-grey/silver-grey-15.webp",
-        "/images/urunler/traverten/silver-grey/silver-grey-16.webp",
-        "/images/urunler/traverten/silver-grey/silver-grey-17.webp"
+        "/images/urunler/traverten/silver-grey/silver-grey-17.webp",
+        "/images/urunler/traverten/silver-grey/silver-grey-18.webp",
+        "/images/urunler/traverten/silver-grey/silver-grey-19.webp"
       ],
       "specsType": "traverten",
       "order": 3
